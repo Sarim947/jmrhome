@@ -6,6 +6,36 @@ const nextConfig = {
     return [
       // Known image-like React keys discovered as URLs; keep recovery exact.
       {
+        source: "/assets/images/products/details/jmr-2103-02-workshop.webp-0",
+        destination: `${SITE}/assets/images/products/details/jmr-2103-02-workshop.webp`,
+        permanent: true
+      },
+      {
+        source: "/assets/images/products/details/jmr-3107-product-view.webp-0",
+        destination: `${SITE}/assets/images/products/details/jmr-3107-product-view.webp`,
+        permanent: true
+      },
+      {
+        source: "/assets/images/products/details/j-5496-product-view.webp-0",
+        destination: `${SITE}/assets/images/products/details/j-5496-product-view.webp`,
+        permanent: true
+      },
+      {
+        source: "/assets/images/products/details/jmr-018-product-view.webp-0",
+        destination: `${SITE}/assets/images/products/details/jmr-018-product-view.webp`,
+        permanent: true
+      },
+      {
+        source: "/assets/images/products/ht-02/real-06.webp-5",
+        destination: `${SITE}/assets/images/products/ht-02/real-06.webp`,
+        permanent: true
+      },
+      {
+        source: "/assets/images/products/j-2218/real-04.webp-3",
+        destination: `${SITE}/assets/images/products/j-2218/real-04.webp`,
+        permanent: true
+      },
+      {
         source: "/assets/images/products/mh-01/scene-square.webp-4",
         destination: `${SITE}/assets/images/products/mh-01/scene-square.webp`,
         permanent: true
