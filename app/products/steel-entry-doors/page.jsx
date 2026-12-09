@@ -51,6 +51,9 @@ const designs = doorDesigns
   .map(({ name, img, altText, shortDesc, slug }) => ({ name, img: catalogImages[slug]?.src ?? img, alt: catalogImages[slug]?.alt ?? altText, desc: shortDesc, slug }));
 
 const faqs = [
+{"question":"Can you supply custom size steel doors as well as stock-range models?","answer":"Custom steel entry doors are reviewed against your opening dimensions and selected construction. Stock-range models require confirmation of current sizes, handing, finish and quantity. A construction-family maximum size is not a stock-size list."},
+{"question":"Is a wood-look steel front door made from solid timber?","answer":"No. Wood-look describes a decorative finish on the steel door. Compare the model photographs and approve the grain direction and finish sample before ordering."},
+{"question":"What should I send for a steel entry door quotation?","answer":"Provide the structural opening width and height, units, wall depth, finished floor level, project country and reference model. Note the leaf arrangement, opening direction, finish and any proposed glazing, sidelights or transom. Confirm the final frame dimensions on the project drawing."},
   {
     question: "Can steel entry doors be custom sized?",
     answer: "Custom models can be made to project dimensions. For stock-range models, confirm available sizes and quantities before ordering."
@@ -143,8 +146,7 @@ export default function SteelEntryDoorsPage() {
             <span className={shared.eyebrow}>Built to Your Project</span>
             <h2 className={shared.heading}>Custom Steel Entry Doors</h2>
             <p className={shared.lead} style={{ marginTop: "0.75rem" }}>
-              Send us your opening dimensions, drawings or reference images. We manufacture steel entry doors around
-              the size, material and design requirements of your project.
+              Send the opening width and height, units, wall depth, finished floor level and project country. Include a reference model, opening direction and preferred finish. Show any glass, sidelights or transom separately so the quoted assembly matches the opening.
             </p>
             <ul className={styles.compactFeatureList}>
               {customizations.map((item) => (

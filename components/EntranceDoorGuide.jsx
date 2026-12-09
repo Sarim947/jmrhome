@@ -16,7 +16,7 @@ export default function EntranceDoorGuide({ topic }) {
         <div className={guideStyles.grid}>
           {guide.items.map((item) => (
             <article className={styles.capability} key={item.title}>
-              <h3>{item.title}</h3>
+              <h3>{item.href ? <Link href={item.href} className={styles.inlineLink}>{item.title}</Link> : item.title}</h3>
               <p>{item.body}</p>
             </article>
           ))}

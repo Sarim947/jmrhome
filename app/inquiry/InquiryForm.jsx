@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { createClient } from "@supabase/supabase-js";
 import { trackEvent } from "@/lib/analytics";
 
@@ -86,6 +86,12 @@ async function uploadReferenceFiles(selectedFiles) {
 }
 
 export default function InquiryForm() {
+  const [referenceModel, setReferenceModel] = useState("");
+  useEffect(() => {
+    const model = new URLSearchParams(window.location.search).get("model");
+    if (model && /^[a-z0-9-]{1,50}$/.test(model)) setReferenceModel(model.toUpperCase());
+  }, []);
+
   const [status, setStatus] = useState("idle");
   const [feedback, setFeedback] = useState("");
   const [messageLength, setMessageLength] = useState(0);
@@ -119,6 +125,7 @@ export default function InquiryForm() {
         `Email: ${email || "Not provided"}`,
         `I am a/an: ${form.get("customerType") || "Not provided"}`,
         `Door type: ${getCheckedValues(form, "doorType")}`,
+        `Reference model: ${form.get("referenceModel") || "Not provided"}`,
         `Customization needed: ${getCheckedValues(form, "customNeed")}`,
         `Size requirement: ${form.get("sizeRequirement") || "Not provided"}`,
         `Material preference: ${form.get("materialPreference") || "Not provided"}`,
@@ -179,6 +186,11 @@ export default function InquiryForm() {
           <h2>Custom Entrance Door Inquiry</h2>
           <p>Please fill in the form below. Our sales team will contact you with the next step.</p>
         </div>
+      </div>
+
+      <div className="form-group inquiry-wide">
+        <label htmlFor="referenceModel">Reference Door Model</label>
+        <input id="referenceModel" name="referenceModel" type="text" value={referenceModel} maxLength={80} onChange={(event) => setReferenceModel(event.target.value)} placeholder="e.g. HT-01, JT-6005 or JMR-5801" />
       </div>
 
       <div className="form-group inquiry-wide">

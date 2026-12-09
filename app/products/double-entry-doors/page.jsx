@@ -35,11 +35,17 @@ const customizations = [
   { label: "Finish", text: "Wood-look, powder-coated and custom colors." }
 ];
 
+const catalogImages = {
+  "jmr-5801": "/assets/images/products/jmr-5801/card-01-jmr-5801-studio.webp"
+};
+
 const designs = doorDesigns
   .filter((design) => design.collections.includes("double-entry-doors"))
-  .map(({ name, img, altText, shortDesc, slug }) => ({ name, img, alt: altText, desc: shortDesc, slug }));
+  .map(({ name, img, altText, shortDesc, slug }) => ({ name, img: catalogImages[slug] ?? img, alt: altText, desc: shortDesc, slug }));
 
 const faqs = [
+{"question":"Is a door with a fixed sidelight the same as an unequal double door?","answer":"No. An unequal double door has a wider active leaf and a narrower opening secondary leaf. A sidelight is fixed glazing beside the opening door. Identify each part of the proposed layout on the drawing."},
+{"question":"How should I measure a double entry door opening?","answer":"Send the total structural opening width and height, wall depth and finished floor level. Identify the active leaf, preferred leaf split and required clear passage. Show sidelights and any transom separately. Dimensions on the final quotation refer to the agreed assembly, not an assumed split of the rough opening."},
   {
     question: "Can double front doors be custom sized?",
     answer: "Yes. The complete double-door system can be manufactured around the project opening dimensions."
@@ -49,8 +55,8 @@ const faqs = [
     answer: "No. Double entry doors can use equal leaves, or a wider primary leaf with a narrower secondary leaf."
   },
   {
-    question: "Can double front doors include glass?",
-    answer: "Yes. Double front doors with glass can be custom made. Glass build-up, leaf proportions and frame dimensions are confirmed for the selected project, rather than inferred from a solid-panel reference image."
+    question: "Can I order double front doors with glass?",
+    answer: "Yes. We can review a glazed double-door design for your project. Choose where the glass sits, then confirm the glass specification, leaf proportions and overall frame dimensions on the approved drawing."
   },
   {
     question: "What materials are available for double entry doors?",
@@ -58,7 +64,7 @@ const faqs = [
   },
   {
     question: "Can you make modern double front doors?",
-    answer: "Modern double front doors can use clean panels and coordinated finishes. Confirm any proposed glazed configuration separately for the selected model."
+    answer: "Yes. Compare geometric panels, textured faces and paired pulls, then choose the finish and leaf arrangement for your entrance."
   }
 ];
 
@@ -132,8 +138,7 @@ export default function DoubleEntryDoorsPage() {
             <span className={shared.eyebrow}>Built to Your Project</span>
             <h2 className={shared.heading}>Custom Double Entry Doors</h2>
             <p className={shared.lead} style={{ marginTop: "0.75rem" }}>
-              Send us your opening dimensions, drawings or reference images. We manufacture double entry doors around
-              the size, proportions and design requirements of your project.
+              Send the total opening width and height, units, wall depth, finished floor level and project country. Include a reference model, active-leaf preference and any glass, sidelight or transom layout. We confirm the frame dimensions and scope of supply on the project drawing.
             </p>
             <ul className={styles.compactFeatureList}>
               {customizations.map((item) => (

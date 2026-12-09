@@ -106,10 +106,7 @@ export default function SiteShell({ children }) {
                     </button>
                     <div className="nav-dropdown-menu">
                       <Link href="/products" className={pathname === "/products" ? "active" : ""} onClick={closeNavigation}>
-                        All Products
-                      </Link>
-                      <Link href="/door-designs" className={isActive("/door-designs") ? "active" : ""} onClick={closeNavigation}>
-                        All Door Designs
+                        Browse by Category
                       </Link>
                       {productCategories
                         .filter((category) => category.href)
@@ -123,6 +120,17 @@ export default function SiteShell({ children }) {
                             {category.title}
                           </Link>
                         ))}
+                      <div className="nav-all-designs-wrap">
+                        <Link
+                          href="/door-designs"
+                          className={`nav-all-designs ${isActive("/door-designs") ? "active" : ""}`}
+                          onClick={closeNavigation}
+                        >
+                          <span className="nav-all-designs-title">Not sure where to start?</span>
+                          <span className="nav-all-designs-link">See all our door designs <span aria-hidden="true">→</span></span>
+                          <span className="nav-all-designs-note">Compare every style in one place.</span>
+                        </Link>
+                      </div>
                     </div>
                   </li>
                 );

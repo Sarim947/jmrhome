@@ -22,6 +22,10 @@ export const metadata = createPageMetadata({
  * design removed from the data disappears with it. Nothing on this page needs
  * editing when the range changes.
  */
+const indexImages = {
+  "jt-6005": { src: "/assets/images/products/jt-6005/index-jt-6005-white-cropped.webp", w: 726, h: 1600 }
+};
+
 export default function DoorDesignsIndexPage() {
   const designs = doorDesigns.map((design) => {
     const candidate = cutoutImages[design.slug];
@@ -31,6 +35,7 @@ export default function DoorDesignsIndexPage() {
     const cutout = candidate?.src === `/assets/images/products/cutouts/${design.slug}.webp`
       ? candidate
       : null;
+    const indexImage = indexImages[design.slug] ?? cutout;
     const meta = metaForDesign(design.slug);
 
     return {
@@ -39,9 +44,9 @@ export default function DoorDesignsIndexPage() {
       // The cutout is the door on transparency, so the grid shows the leaf itself
       // and not the studio wall. A design added elsewhere in the data but not
       // cut yet falls back to its published photo rather than showing a gap.
-      img: cutout?.src ?? design.img,
-      imgWidth: cutout?.w,
-      imgHeight: cutout?.h,
+      img: indexImage?.src ?? design.img,
+      imgWidth: indexImage?.w,
+      imgHeight: indexImage?.h,
       // The model is the label a customer would quote back to us; `name` mixes
       // "Jmr-2003" and "Fusion #5843" styles, so the normalised model is used.
       model: meta?.model ?? design.name,

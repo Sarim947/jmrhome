@@ -68,14 +68,24 @@ export default async function DoorDesignPage({ params }) {
   const primaryCollection = categoryForSlug(design.collections[0]);
   const specSeries = design.specSeries ?? resolveSpecSeries(design.collections);
   const relatedCollections = design.collections.map(categoryForSlug).filter(Boolean);
+  const samePrimary = doorDesigns.filter((item) => item.slug !== design.slug && item.collections.includes(design.collections[0]));
   const relatedDesigns = [
+    ...samePrimary,
     ...doorDesigns.filter(
-      (item) => item.slug !== design.slug && item.collections.some((c) => design.collections.includes(c))
+      (item) => item.slug !== design.slug && !samePrimary.includes(item) && item.collections.some((c) => design.collections.includes(c))
     ),
     ...doorDesigns.filter(
       (item) => item.slug !== design.slug && !item.collections.some((c) => design.collections.includes(c))
     )
   ].slice(0, 3);
+  const comparisonSlugs = {
+    "ht-01": ["ht-02", "jt-6008", "j-0555"],
+    "jt-6005": ["jt-6006", "jt-6007", "j-2245"],
+    "jmr-5801": ["mh-01", "jmr-2662", "jmr-3670"]
+  };
+  const displayedRelated = comparisonSlugs[design.slug]
+    ? comparisonSlugs[design.slug].map((slug) => doorDesigns.find((item) => item.slug === slug)).filter(Boolean)
+    : relatedDesigns;
   const details = [
     ["Style", design.params.style],
     ["Material / system", design.params.material],
@@ -170,7 +180,7 @@ export default async function DoorDesignPage({ params }) {
                 <h1>{design.heading ?? design.altText}</h1>
                 <p className={styles.lead}>{paragraphs[0] ?? design.description}</p>
                 <p className={styles.customNote}>{design.supplyNote ?? specLine}</p>
-                <Link href="/inquiry" className={styles.cta}>Discuss This Design</Link>
+                <Link href={`/inquiry?model=${encodeURIComponent(design.slug)}`} className={styles.cta}>Discuss This Design</Link>
               </div>
               <figure className={`${styles.heroImage} ${story ? styles.photographicHero : ""}`}>
                 <ProductImage
@@ -297,7 +307,7 @@ export default async function DoorDesignPage({ params }) {
           <div className="container">
             <h2>Related designs</h2>
             <div className={styles.designGrid}>
-              {relatedDesigns.map((item) => (
+              {displayedRelated.map((item) => (
                 <Link key={item.slug} href={`/door-designs/${item.slug}`} className={styles.designCard}>
                   <img
                     src={item.img}
@@ -317,8 +327,8 @@ export default async function DoorDesignPage({ params }) {
         <section className={styles.ctaSection}>
           <div className="container">
             <h2>Planning an entrance around this design?</h2>
-            <p>Share your opening dimensions, finish preferences and configuration needs with our team.</p>
-            <Link href="/inquiry" className={styles.cta}>Start an inquiry</Link>
+            <p>Send the structural opening width and height with units, wall depth, finished floor level, project country and preferred configuration. Include this reference model and mark any proposed sidelights or transom on your sketch.</p>
+            <Link href={`/inquiry?model=${encodeURIComponent(design.slug)}`} className={styles.cta}>Start an inquiry</Link>
           </div>
         </section>
       </main>

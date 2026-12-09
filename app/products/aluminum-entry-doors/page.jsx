@@ -26,7 +26,7 @@ const configurations = [
 ];
 
 const customizations = [
-  { label: "Size", text: "Custom-built to your opening dimensions." },
+  { label: "Size", text: "Custom models to approved dimensions; stock-range sizes subject to confirmation." },
   { label: "Door System", text: "Single, double or pivot configurations." },
   { label: "Material", text: "Aluminum systems." },
   { label: "Glass", text: "Clear, Low-E, frosted or laminated options." },
@@ -39,9 +39,12 @@ const designs = doorDesigns
   .map(({ name, img, altText, shortDesc, slug }) => ({ name, img, alt: altText, desc: shortDesc, slug }));
 
 const faqs = [
+{"question":"How do I choose between glass lites and sidelights?","answer":"HT-01 shows glass within the moving leaf. A sidelight is a separate fixed glazed panel beside the door. Choose the arrangement first, then confirm privacy texture, glazing build-up and overall frame dimensions for the selected model."},
+{"question":"Are all aluminum entry doors thermally broken?","answer":"No. Aluminum describes the material, not a verified thermal-break specification. Confirm the frame and leaf system for the selected model and provide any project performance requirements before quotation."},
+{"question":"What measurements are needed for a custom aluminum door quote?","answer":"Send structural opening width and height, wall depth and finished floor level, marked in millimetres or inches. Include the project country, reference model, opening direction and any glass, sidelight or transom layout. Final frame dimensions and installation allowances are agreed on the drawing."},
   {
     question: "Can aluminum entry doors be custom sized?",
-    answer: "Yes. Each aluminum entry door is built to your opening dimensions."
+    answer: "Custom models can be reviewed for your opening dimensions. For stock-range designs, confirm available dimensions and quantities before ordering."
   },
   {
     question: "Can aluminum front doors include glass?",
@@ -109,6 +112,7 @@ export default function AluminumEntryDoorsPage() {
         </section>
 
         {/* SECTION 2 — Configurations */}
+        <div className="container"><p className={shared.helper}>Construction varies by model. The technical discussion below explains system choices; confirm the quoted profile and thermal-break construction for your selected design.</p></div>
         <SeriesEditorial series="aluminum-entry-doors" part="anatomy" />
         <section className={styles.sectionTight}>
           <div className="container">
@@ -131,8 +135,7 @@ export default function AluminumEntryDoorsPage() {
             <span className={shared.eyebrow}>Built to Your Project</span>
             <h2 className={shared.heading}>Custom Aluminum Entry Doors</h2>
             <p className={shared.lead} style={{ marginTop: "0.75rem" }}>
-              Send us your opening dimensions, drawings or reference images. We manufacture aluminum entry doors around
-              the dimensions, finish and design requirements of your project.
+              Send the opening width and height, units, wall depth, finished floor level and project country. Include a reference model, opening direction and preferred finish. Show any glass, sidelights or transom separately so the quoted assembly matches the opening.
             </p>
             <ul className={styles.compactFeatureList}>
               {customizations.map((item) => (
@@ -155,7 +158,7 @@ export default function AluminumEntryDoorsPage() {
         {/* SECTION 4 — Designs */}
         <EntranceDoorGuide topic="aluminum-entry-doors" />
 
-        <ProcurementSpec series="aluminum-entry-doors" />
+        <ProcurementSpec series="aluminum-project" sizeFamily="aluminumUnspecified" />
 
         <section className={shared.sectionBlock}>
           <div className="container">
