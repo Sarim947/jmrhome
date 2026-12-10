@@ -12,10 +12,10 @@ import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema, collectionServiceSchema, faqPageSchema } from "@/lib/schema";
 
 export const metadata = createPageMetadata({
-  title: "Double Front Doors in Custom Sizes",
+  title: "Double Entrance Doors in Custom Sizes",
   description:
-    "Double front doors made to your opening. Compare modern double front doors, equal or unequal leaves, steel or aluminum systems and project glazing options.",
-  keywords: ["double front doors", "double entry doors", "modern double front doors", "custom double front doors", "double front doors with glass", "unequal double front door"],
+    "Double entrance doors (double front doors) made to your opening: equal or unequal leaves up to 2300 x 3500 mm in aluminum, steel or aluminum systems, glass options, factory-direct from Wuyi, China since 2012.",
+  keywords: ["double entrance door", "double entrance doors", "double front doors", "double entry doors", "modern double front doors", "custom double front doors", "double front doors with glass", "unequal double front door"],
   path: "/products/double-entry-doors"
 });
 
@@ -44,6 +44,9 @@ const designs = doorDesigns
   .map(({ name, img, altText, shortDesc, slug }) => ({ name, img: catalogImages[slug] ?? img, alt: altText, desc: shortDesc, slug }));
 
 const faqs = [
+{"question":"What is a double entrance door?","answer":"A double entrance door is an entrance made of two hinged leaves in a single frame, opening at the centre. The leaves can be equal width or unequal, with a wider active leaf for everyday use and a narrower secondary leaf opened for furniture and oversize loads. It is also called double front doors or double entry doors."},
+{"question":"What sizes do double entrance doors come in?","answer":"JMR Habitat builds double entrance doors to project dimensions within construction limits: equal-leaf frames up to 2180 x 2500 mm in steel entry construction, 2200 x 3000 mm in steel-core armored and 2300 x 3500 mm in aluminum. Unequal pairs run to 1580-1600 mm overall width depending on construction. Confirm clear passage and leaf split on the project drawing."},
+{"question":"How much does a double entrance door cost?","answer":"Prices are quoted per project rather than published, because material, overall size, leaf split, glazing and finish change the build. Send the opening dimensions, material preference and destination country and we quote the complete assembly; most series start from 1 door for custom orders, sample lead time 25 days, production 30-45 days."},
 {"question":"Is a door with a fixed sidelight the same as an unequal double door?","answer":"No. An unequal double door has a wider active leaf and a narrower opening secondary leaf. A sidelight is fixed glazing beside the opening door. Identify each part of the proposed layout on the drawing."},
 {"question":"How should I measure a double entry door opening?","answer":"Send the total structural opening width and height, wall depth and finished floor level. Identify the active leaf, preferred leaf split and required clear passage. Show sidelights and any transom separately. Dimensions on the final quotation refer to the agreed assembly, not an assumed split of the rough opening."},
   {
@@ -93,10 +96,12 @@ export default function DoubleEntryDoorsPage() {
           <div className="container">
             <div className={shared.split}>
               <div>
-                <h1 className={styles.heroTitle}>Double Front Doors in Custom Sizes</h1>
+                <h1 className={styles.heroTitle}>Double Entrance Doors in Custom Sizes</h1>
                 <p className={shared.lead}>
-                  Custom double front doors built for wider entrance openings, with project-specific dimensions,
-                  materials, finishes and configurations.
+                  A double entrance door is a pair of hinged leaves in one frame - also called double front
+                  doors or double entry doors. JMR Habitat builds them to your opening in steel and aluminum:
+                  equal leaves up to 2300 x 3500 mm, or an unequal split with a wide everyday leaf and a narrow
+                  secondary leaf for oversize loads.
                 </p>
                 <p className={styles.heroAux}>Custom sizes · Aluminum and steel systems · Glass options · Custom finishes</p>
                 <div className={shared.ctaActions}>
