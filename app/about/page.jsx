@@ -126,6 +126,12 @@ export default function AboutPage() {
               <p>
                 We create architectural entrance and living systems that combine engineering, customization and timeless design—helping architects, designers and builders transform ideas into buildings people remember.
               </p>
+              <p>
+                JMR Habitat is the brand of Jinhua Jumeira Smart Home Co., Ltd.,
+                manufacturing in Wuyi, Jinhua, Zhejiang, China since 2012. Our
+                15,000 m² factory and 300+ team produce about 2,000 custom doors
+                a month for projects in 30+ countries.
+              </p>
             </div>
           </div>
 

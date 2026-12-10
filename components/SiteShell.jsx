@@ -165,10 +165,14 @@ export default function SiteShell({ children }) {
           </div>
           <div className="contact-email-area">
             <span>
-              <i className="fas fa-envelope" /> huan@jmrhome.life
+              <i className="fas fa-envelope" /> info@jmrhabitat.com
             </span>
             <button onClick={() => setContactOpen(true)}>Send message</button>
           </div>
+          <p>
+            Jinhua Jumeira Smart Home Co., Ltd. · No. 3 Yulan Road, Wuyi, Jinhua,
+            Zhejiang, China 321200 · Manufacturing since 2012
+          </p>
           <p>&copy; 2026 JMR Habitat</p>
         </div>
       </footer>

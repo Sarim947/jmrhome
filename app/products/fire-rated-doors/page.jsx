@@ -12,7 +12,7 @@ import styles from "../modern-front-doors/page.module.css";
 export const metadata = createPageMetadata({
   title: "Fire Rated Entrance Doors for Projects",
   description:
-    "Discuss fire rated entrance doors for hotel and apartment projects. Confirm the required rating, test standard, assembly and documentation before quotation.",
+    "Steel fire rated entrance doors certified to UL 10C for 120 minutes, for hotel and apartment projects. Other ratings and standards can be discussed for project testing.",
   keywords: ["fire rated entrance doors", "fire rated apartment entrance doors", "fire rated steel entrance doors", "fire door project specification"],
   path: "/products/fire-rated-doors"
 });
@@ -82,12 +82,12 @@ const faqs = [
   {
     question: "What fire rating can you supply?",
     answer:
-      "The rating comes from your project documents, not from a fixed catalogue. Send the required period and the test standard your specification cites, and we confirm what we can build and document before the order is released."
+      "Our steel fire doors hold a UL 10C 120-minute certificate, built with a 1.6 mm frame and 1.0 mm leaf. If your project needs a different rating or standard, send the requirement and we can discuss arranging the fire test and certification your project needs."
   },
   {
     question: "Are your fire rated doors certified?",
     answer:
-      "Certification is project-specific. Some projects require a tested assembly listed by an accredited laboratory; others accept a manufacturer declaration with the build-up documented. Tell us which applies to your project and we will confirm before quotation whether we can meet it."
+      "Yes. Our steel fire door assembly is certified to UL 10C for 120 minutes. The certificate is not published on this site; send your project details and, once the requirement is confirmed suitable, we share the certificate during quotation. For other standards or ratings, we can discuss arranging the required test." 
   },
   {
     question: "Can fire rated entrance doors include glass?",
