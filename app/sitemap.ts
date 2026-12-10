@@ -21,7 +21,9 @@ function absoluteUrl(path: string) {
  * 不必等它自己从页面里爬到。没有图片时返回 undefined，避免输出空数组。
  */
 function imageEntries(paths: Array<string | undefined>): string[] | undefined {
-  const urls = paths.filter((value): value is string => Boolean(value)).map(absoluteUrl);
+  const urls = paths
+    .filter((value): value is string => Boolean(value))
+    .map((path) => encodeURI(absoluteUrl(path)));
   const unique = Array.from(new Set(urls));
   return unique.length ? unique : undefined;
 }
