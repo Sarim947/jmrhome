@@ -40,12 +40,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/inquiry",
     "/blog",
     "/daily",
-    "/inspiration"
+    "/inspiration",
+    "/guides"
   ].map((path, index) => ({
     url: absoluteUrl(path),
     lastModified: lastModifiedFor(path),
-    changeFrequency: (["weekly", "yearly", "weekly", "monthly", "weekly", "weekly", "weekly"] as const)[index],
-    priority: [1, 0.5, 0.9, 0.7, 0.8, 0.7, 0.8][index],
+    changeFrequency: (["weekly", "yearly", "weekly", "monthly", "weekly", "weekly", "weekly", "monthly"] as const)[index],
+    priority: [1, 0.5, 0.9, 0.7, 0.8, 0.7, 0.8, 0.6][index],
     images: path === "/inspiration" ? imageEntries(inspirationImages.map((item) => item.src)) : undefined
   }));
 

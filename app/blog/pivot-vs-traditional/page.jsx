@@ -1,135 +1,35 @@
 import Link from "next/link";
-import SiteShell from "@/components/SiteShell";
-import { createPageMetadata } from "@/lib/metadata";
-import JsonLd from "@/components/JsonLd";
-import { blogPostingSchema, breadcrumbSchema } from "@/lib/schema";
-import { sizeAttrs } from "@/lib/imageSizes";
-
-export const metadata = createPageMetadata({
-  title: "Pivot Door vs Hinged Door: Pros, Cons & Cost",
-  description:
-    "What is a pivot door, and how does it compare with a hinged front door? Review sizes, swing clearance, sealing, installation and pivot door cost factors.",
-  keywords: ["what is a pivot door", "pivot door vs hinged door", "pivot door pros and cons", "pivot door cost", "pivot door dimensions"],
-  path: "/blog/pivot-vs-traditional",
-  openGraph: {
-    type: "article"
-  }
-});
-
-export default function PivotArticlePage() {
-  return (
-    <SiteShell>
-
-      <JsonLd
-        data={[
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Journal", path: "/blog" },
-            { name: "Pivot vs Traditional Front Door", path: "/blog/pivot-vs-traditional" }
-          ]),
-          blogPostingSchema({
-            headline: "Pivot Door vs Hinged Door: Pros, Cons and Cost",
-            description: "Comparing pivot doors and traditional hinged front doors from design and engineering perspectives to help you choose the right solution.",
-            image: "/assets/images/blog/pivot-hero.jpg",
-            path: "/blog/pivot-vs-traditional",
-            datePublished: "2026-04-01"
-          })
-        ]}
-      />
-
-      <main>
-        <div className="container section">
-          <article className="blog-article">
-            <header className="article-header">
-              <h1>Pivot Door vs Hinged Door: Pros, Cons and Cost</h1>
-              <div className="article-meta">
-                <span>
-                  <i className="far fa-calendar-alt" style={{ marginRight: "0.3em" }} /> April 1, 2026
-                </span>
-              </div>
-            </header>
-
-            <img className="article-hero-img" width={2918} height={1876} src="/assets/images/blog/pivot-hero.jpg" alt="Modern luxury villa with oversized pivot door entrance" loading="eager" />
-
-            <div className="article-content">
-              <p>Modern luxury homes are increasingly using pivot doors as a centerpiece of exterior design. Their oversized appearance, clean lines, and architectural impact make them one of the most requested entrance styles in high-end residential projects.</p>
-              <p>But many homeowners, builders, and architects still ask an important question:</p>
-              <p><strong>Is a pivot door actually better than a traditional hinged front door?</strong></p>
-              <p>The answer depends on several factors, including aesthetics, structural performance, insulation, installation requirements, and budget.</p>
-              <p>In this guide, we&apos;ll compare pivot doors and traditional front doors from both a design and engineering perspective to help you choose the right solution for your project.</p>
-              <hr />
-
-              <h2>What Is a Pivot Door?</h2>
-              <p>Unlike a traditional hinged door that rotates on side hinges, a pivot door rotates on a pivot system installed at the top and bottom of the door panel. See the range of <Link href="/products/pivot-doors">large-format pivot entrance doors</Link>.</p>
-              <p>This system shifts the weight differently and allows the door to support much larger and heavier panels than conventional hinges.</p>
-              <p>Pivot doors are commonly used in modern luxury homes, large-scale residential entrances, contemporary villas, and custom architectural projects.</p>
-              <p>Because the pivot point is offset from the edge, the door creates a dramatic floating effect when opened.</p>
-              <ArticleImage src="/assets/images/blog/pivot-closeup.jpg" alt="Oversized pivot door rotating on pivot hinge system" />
-
-              <h2>What Is a Traditional Hinged Front Door?</h2>
-              <p>A traditional front door uses side-mounted hinges attached directly to the door frame.</p>
-              <p>This is the most common entrance system used in residential homes because it is simple, cost-effective, easy to install, and suitable for standard door sizes.</p>
-              <p>Traditional doors remain a practical and reliable option for many projects, especially when oversized dimensions are not required.</p>
-              <ArticleImage src="/assets/images/blog/comparison-traditional-vs-pivot.jpg" alt="Side-by-side comparison: traditional hinged door vs modern pivot door" />
-              <hr />
-
-              <h2>1. Aesthetic Differences</h2>
-              <p>One of the biggest reasons homeowners choose pivot doors is visual impact. Pivot doors create a minimalist and architectural appearance that works especially well with modern homes, glass facades, concrete exteriors, and large entry openings.</p>
-              <p>Traditional hinged doors often suit classic homes, transitional styles, traditional architecture, and smaller entryways.</p>
-
-              <h2>2. Structural Performance and Stability</h2>
-              <p>Traditional side hinges concentrate weight along one vertical edge. As door size and weight increase, this can lead to hinge stress, door sagging, and alignment problems over time.</p>
-              <p>Pivot systems distribute weight differently by transferring load vertically into the floor and header structure. This makes pivot doors better suited for oversized dimensions, thick metal panels, heavy glass inserts, and tall entrance systems.</p>
-              <ArticleImage src="/assets/images/blog/pivot-structure-detail.jpg" alt="Pivot door structural cross-section showing steel frame and reinforcement" />
-
-              <h2>3. Insulation and Weather Performance</h2>
-              <p>Sealing and thermal performance depend on the particular leaf, frame, threshold and glass assembly, not on the pivot opening method alone. Check the <Link href="/products/pivot-doors">proposed pivot door specification</Link> for the selected model and project. Confirm any required performance against the quoted assembly rather than assuming all pivot doors are thermally broken.</p>
-              <p>Weather performance depends heavily on manufacturing quality and installation accuracy. For coastal areas or extreme climates, proper engineering becomes especially important.</p>
-              <ArticleImage src="/assets/images/blog/pivot-sealing-system.jpg" alt="Pivot door multi-point sealing system showing gasket and weather seal" />
-
-              <h2>4. Size Capabilities</h2>
-              <p>Traditional hinged doors are usually limited by hinge load capacity and long-term structural stress. Pivot systems allow much larger panels, including extra tall doors, wide single panels, heavy bronze doors, and steel and glass combinations. Compare the <Link href="/products/pivot-doors">oversized pivot door specification</Link> with the usable passage and the supporting structure for your opening.</p>
-
-              <h2>5. Installation Complexity</h2>
-              <p>Pivot doors require more planning and precision during installation. Floor preparation, structural reinforcement, pivot placement, weight calculations, and alignment tolerance all affect final performance. Wider openings usually move to <Link href="/products/double-entry-doors">double entrance door configurations</Link>.</p>
-
-              <h2>6. Pivot Door Cost: What Changes the Quote?</h2>
-              <p>Pivot doors are usually more expensive because they involve larger materials, heavier construction, specialized hardware, more engineering, and custom fabrication. For a figure rather than a range, <Link href="/inquiry">get a project-specific quote</Link>.</p>
-              <p>For luxury residential projects, the entrance door is often considered a signature architectural element rather than simply a functional component.</p>
-              <hr />
-
-              <h2>Pivot Door Pros and Cons: What to Check</h2>
-              <p>The main benefit is the ability to plan a wide entrance leaf around an offset pivot. The trade-offs are the space swept on both sides of that pivot, the supporting structure and the need to coordinate the threshold and seals. Pivot door problems such as scraping or poor closing should be investigated against alignment, floor levels and the hardware specification rather than treated as an unavoidable feature.</p>
-              <h3>Pivot Door Dimensions and Clear Opening</h3>
-              <p>Overall leaf width is not the same as clear passage width. Mark the pivot offset and the finished floor level on the drawing, and check the usable opening with the door open. Compare the <Link href="/products/pivot-doors">custom pivot door sizes and current construction specification</Link> before selecting a model.</p>
-              <h3>Comparing Pivot Door Prices</h3>
-              <p>Ask each quote to identify the door and frame, pivot hardware, finish, glazing, packing and delivery scope. Installation and any structural work should be identified separately. A project-specific pivot door price is more useful than a generic starting figure that leaves out those items.</p>
-              <h2>When a Traditional Door May Be the Better Choice</h2>
-              <p>Traditional hinged doors may be a better solution if the entry opening is small, the budget is limited, the project uses traditional architecture, or structural modifications are not possible.</p>
-
-              <h2>Final Thoughts</h2>
-              <p>Both pivot doors and traditional front doors have their advantages. For modern luxury homes, oversized entrances, and architectural statement designs, pivot doors often provide superior visual impact and structural capability. The same shift is happening in hardware: <Link href="/blog/smart-entry-door-future">smart entry hardware and digital access</Link>.</p>
-              <p>For more conventional residential applications, traditional hinged doors remain a practical and reliable choice.</p>
-              <ArticleImage src="/assets/images/blog/factory.jpg" alt="Custom door manufacturing at factory" />
-              <hr />
-
-              <div className="article-footer-cta">
-                <h3>Planning a Luxury Entrance Project?</h3>
-                <p>We manufacture custom oversized entry doors for modern residential projects, including pivot doors, bronze doors, steel entrance systems, and architectural front doors.</p>
-                <p style={{ marginTop: "0.75rem" }}>Contact us for custom door sizing, material consultation, shop drawings, hardware recommendations, and surface finish samples.</p>
-              </div>
-            </div>
-
-            <Link href="/blog" className="back-link" style={{ marginTop: "2.5rem" }}>
-              <i className="fas fa-arrow-left" /> Back to Blog
-            </Link>
-          </article>
-        </div>
-      </main>
-    </SiteShell>
-  );
-}
-
-function ArticleImage({ src, alt }) {
-  return <img {...sizeAttrs(src)} src={src} alt={alt} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: 20, margin: "2rem 0" }} />;
-}
+import DoorGuideArticle,{GuideFigure} from "@/components/DoorGuideArticle";
+import styles from "@/components/DoorGuideArticle.module.css";
+import {createPageMetadata} from "@/lib/metadata";
+const title="Pivot Door vs Hinged Door: Pros, Cons and Cost";
+const description="What is a pivot door? Compare its offset axis, clear passage, swing space, installation and cost factors with a side-hinged front door.";
+const path="/blog/pivot-vs-traditional";
+export const metadata=createPageMetadata({title,description,path,image:"/assets/images/blog/pivot-hero.jpg",openGraph:{type:"article"}});
+export default function Page(){return <DoorGuideArticle {...{title,description,path}} published="2026-04-01" image="/assets/images/blog/pivot-hero.jpg">
+<p>A pivot door turns around a vertical axis supported at the bottom and located at the top of the leaf. A side-hinged door turns at hinges attached along one edge of the frame. The difference changes the opening geometry; it does not, by itself, establish better insulation, security or weather performance.</p>
+<h2>What is a pivot door?</h2>
+<p>On an offset pivot door, the turning axis sits inside the width of the leaf. The larger portion opens toward one side while a shorter tail sweeps toward the other. The top and bottom hardware must be selected for the door dimensions, weight and movement. Compare the <Link href="/products/pivot-doors">JMR pivot front door collection</Link> and its model-specific specifications.</p>
+<GuideFigure src="/assets/images/guides/pivot-axis-plan.svg" alt="Plan comparison showing an edge hinge and an offset pivot, with the short pivot tail extending to the opposite side" caption="Original JMR plan schematic, not to scale. The blue line represents the open leaf; the grey line is its closed position."/>
+<h2>Leaf width is not clear passage width</h2>
+<p>The tail behind the pivot axis is part of the full leaf width, but it is not part of the main walking passage. Hardware, frame, leaf thickness and opening angle also affect the usable space. Ask for the clear passage to be dimensioned on the open-position drawing; do not treat overall frame width as the accessible opening.</p>
+<p>For J-5496 and Pivot Prime 5893, the confirmed maximum is 2440 × 3550 mm measured to the outside of the frame, subject to project review. This is neither the leaf size nor a promised clear passage. Other designs require their own confirmation. JMR pivot doors have one opening leaf only; <Link href="/products/double-entry-doors">equal and unequal double doors</Link> are separate hinged configurations.</p>
+<h2>Compare the layout before the appearance</h2>
+<div className={styles.tableWrap}><table><thead><tr><th>Decision</th><th>Offset pivot</th><th>Side-hinged entrance</th></tr></thead><tbody>
+<tr><td>Opening geometry</td><td>Check the sweep on both sides of the axis.</td><td>Check the leaf sweep about the hinged edge.</td></tr>
+<tr><td>Passage</td><td>Account for the pivot offset and the open leaf.</td><td>Account for the open leaf, frame and hardware.</td></tr>
+<tr><td>Supporting structure</td><td>Coordinate the floor and top pivot locations with the selected system.</td><td>Coordinate the hinge-side frame fixings and supporting construction.</td></tr>
+<tr><td>Performance</td><td colSpan={2}>Compare the specified leaf, frame, threshold, glazing and seals, with supporting evidence for any required rating.</td></tr>
+</tbody></table></div>
+<h2>Swing space and everyday use</h2>
+<p>Draw the open leaf beside the entrance furniture, landing, walls and approach route. The short pivot tail can conflict with a return wall or a person standing near the frame. Show the handle projection too. Review the intended opening limits, closing behaviour and clearances rather than assuming a pivot door opens freely through every angle.</p>
+<p>A side-hinged leaf can be simpler to fit into an existing entrance layout. A pivot may suit a broad architectural leaf, provided the site and selected hardware support it. Use the <Link href="/blog/entry-door-swing-and-handing">swing and handing guide</Link> to label inside and outside on the plan.</p>
+<h2>Installation: decide the system before preparing the floor</h2>
+<p>Confirm finished floor levels, top support, fixing locations, threshold and drainage details with the installer. Check for underfloor services before locating floor-mounted hardware. The selected hardware manual determines its fixing and adjustment procedure; a technique shown for one system should not be copied to another.</p>
+<p>For example, <a href="https://www.fritsjurgens.com/pivot-door-installation-video-manual">FritsJurgens’ installation documentation</a> distinguishes floor and top connections and the adjustment steps for particular systems. It is a reference for those systems, not a claim that every JMR door uses them. The quotation must identify the proposed hardware.</p>
+<h2>What affects pivot door cost?</h2>
+<p>Compare quotations for the same overall frame size, leaf construction, finish, glass layout and hardware. Packing, transport, local handling, installation and structural preparation can change the total project cost. Ask whether each item is included. There is no useful universal price premium without defining that scope.</p>
+<h2>Questions to resolve before ordering</h2>
+<ul><li>What are the rough opening, finished floor level and wall depth?</li><li>Where is the pivot axis, and what clear passage is required?</li><li>What opens into each side of the entrance?</li><li>Which hardware and structural connections are proposed?</li><li>Which thermal, weather or other performance requirements need documented confirmation?</li></ul>
+<p><Link href="/blog/how-to-measure-an-entry-door">Prepare a measured opening sketch</Link>, compare <Link href="/door-designs/j-5496">J-5496</Link> and <Link href="/door-designs/pivot-prime-5893">Pivot Prime 5893</Link>, then use the selected product’s inquiry button to send its model with your dimensions and project country.</p>
+</DoorGuideArticle>}

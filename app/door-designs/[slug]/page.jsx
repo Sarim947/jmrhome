@@ -93,7 +93,7 @@ export default async function DoorDesignPage({ params }) {
     ["Availability", design.params.availability],
     ["Door leaf thickness", design.params.leaf],
     ["Frame depth", design.params.frame],
-    ["Maximum frame sizes by configuration", design.params.size],
+    [design.frameSizeNote ? "Overall frame dimensions" : "Maximum frame sizes by configuration", design.params.size],
     ["Core filling", design.params.core],
     ["Thermal break", design.params.thermalBreak],
     ["Glass", design.params.glass ?? (design.collections.includes("front-doors-with-glass") ? "Integrated glass configuration" : null)],

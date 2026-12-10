@@ -30,7 +30,7 @@ function getBlogPostTime(post) {
   return new Date(year || 0, (month || 1) - 1, day || 1).getTime();
 }
 
-const latestBlogPosts = [...blogPosts]
+const latestBlogPosts = blogPosts.filter((post) => post.section !== "guides")
   .sort((current, next) => getBlogPostTime(next) - getBlogPostTime(current))
   .slice(0, 3);
 
