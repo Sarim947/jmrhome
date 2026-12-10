@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { ProductCard } from "@/components/Cards";
 import { productCollections, designSlugFor } from "@/lib/data";
+import { collectionIntros, factoryLine } from "@/lib/collectionIntros";
 import Modal from "@/components/Modal";
 import { ProductDetail } from "@/components/ModalContent";
 import SiteShell from "@/components/SiteShell";
@@ -11,6 +12,7 @@ import styles from "./collection.module.css";
 
 export default function ProductCollectionClient({ collection, specSlot, faqs = [] }) {
   const [selected, setSelected] = useState(null);
+  const intro = collectionIntros[collection.slug];
 
   return (
     <SiteShell>
@@ -25,6 +27,7 @@ export default function ProductCollectionClient({ collection, specSlot, faqs = [
           </nav>
 
           <h1 className="page-heading">{collection.h1 ?? collection.title}</h1>
+          {intro ? <p style={{ maxWidth: "72ch", lineHeight: 1.7 }}>{intro.definition}</p> : null}
           <div className="grid">
             {collection.items.map((product) => {
               const designSlug = designSlugFor(product);
@@ -39,6 +42,22 @@ export default function ProductCollectionClient({ collection, specSlot, faqs = [
             })}
           </div>
           {specSlot}
+
+          {intro ? (
+            <section style={{ marginTop: "3rem", maxWidth: "72ch" }}>
+              <h2 className="page-heading" style={{ fontSize: "1.5rem" }}>{intro.guideHeading}</h2>
+              <ul style={{ lineHeight: 1.7, paddingLeft: "1.25rem" }}>
+                {intro.guide.map((line) => (
+                  <li key={line}>{line}</li>
+                ))}
+              </ul>
+              <p style={{ lineHeight: 1.7 }}>{factoryLine}</p>
+              <p style={{ lineHeight: 1.7 }}>
+                Before ordering, see <Link href="/guides">entrance door guides</Link> for measuring and
+                handing, or <Link href="/inquiry">send your dimensions for a quotation</Link>.
+              </p>
+            </section>
+          ) : null}
 
           {faqs.length > 0 ? (
             <section className={styles.faqSection}>
