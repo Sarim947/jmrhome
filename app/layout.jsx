@@ -61,13 +61,37 @@ export default function RootLayout({ children }) {
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossOrigin="" />
+        {/* Non-critical CSS (webfont + icons) loads async via media="print"
+            swapped to "all" on load, so it no longer blocks first render/LCP.
+            Inter already uses display=swap with system-font fallback. */}
         <link
+          id="jmr-fonts-css"
           href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
           rel="stylesheet"
+          media="print"
         />
         <link
+          id="jmr-fa-css"
           rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+          media="print"
+        />
+        <noscript>
+          <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+          />
+          <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+          />
+        </noscript>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(){['jmr-fonts-css','jmr-fa-css'].forEach(function(id){var l=document.getElementById(id);if(!l)return;var a=function(){l.media='all'};l.addEventListener('load',a);window.addEventListener('load',a)})})()"
+          }}
         />
         <JsonLd data={[organizationSchema(), webSiteSchema()]} />
         <Script id="consent-default" strategy="beforeInteractive">

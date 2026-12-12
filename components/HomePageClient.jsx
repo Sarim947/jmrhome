@@ -46,12 +46,24 @@ export default function HomePageClient() {
               <h1>Custom Front Doors for Modern Architecture</h1>
               <p>JMR Habitat makes custom front doors in aluminum and steel, with pivot, hinged, glass and sidelight configurations. Each entrance is built to your project dimensions, finish and hardware.</p>
               <div className="hero-img" style={{ height: 400 }}>
-                <img
-                  width={1950} height={800} src="/assets/images/hero/hero-main.webp"
-                  alt="Custom pivot entrance door on a modern architectural villa"
-                  loading="eager"
-                  fetchPriority="high"
-                />
+                <picture>
+                  {/* Mobile hero box is ~364x400 (cover-cropped center), so serve
+                      a center-cropped variant instead of the full 1950px image. */}
+                  <source
+                    media="(max-width: 640px)"
+                    srcSet="/assets/images/hero/hero-main-mobile-546.webp 546w, /assets/images/hero/hero-main-mobile.webp 728w"
+                    sizes="calc(100vw - 48px)"
+                  />
+                  <img
+                    width={1950} height={800} src="/assets/images/hero/hero-main.webp"
+                    srcSet="/assets/images/hero/hero-main-960.webp 960w, /assets/images/hero/hero-main-1280.webp 1280w, /assets/images/hero/hero-main.webp 1950w"
+                    sizes="(max-width: 1148px) calc(100vw - 48px), 1100px"
+                    alt="Custom pivot entrance door on a modern architectural villa"
+                    loading="eager"
+                    fetchPriority="high"
+                    decoding="async"
+                  />
+                </picture>
               </div>
             </div>
           </div>
