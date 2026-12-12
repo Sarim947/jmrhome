@@ -2,29 +2,33 @@ import Link from "next/link";
 import { BlogCard } from "@/components/Cards";
 import JournalSections from "@/components/JournalSections";
 import SiteShell from "@/components/SiteShell";
-import { blogPosts } from "@/lib/data";
+import { blogCategories, blogPosts } from "@/lib/data";
 import { createPageMetadata } from "@/lib/metadata";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema, itemListSchema } from "@/lib/schema";
 
 export const metadata = createPageMetadata({
-  title: "Entrance Door Journal: Design & Projects",
+  title: "Entrance Door Journal: Company News, Industry & Guides",
   description:
-    "Explore entrance door design, materials and project stories, with photographs of custom doors, finishes and architectural details.",
-  keywords: ["entrance door guides", "pivot door vs hinged door", "wood look aluminum doors", "front door design advice"],
+    "Company news, industry analysis and practical entrance door guides from JMR Habitat, covering materials, sizes, security and custom door planning.",
+  keywords: ["entrance door guides", "door industry", "JMR Habitat company news", "front door design advice"],
   path: "/blog"
 });
 
-export default function BlogPage() {
+export default async function BlogPage({ searchParams }) {
+  const params = await searchParams;
+  const active = blogCategories.some((c) => c.id === params?.category) ? params.category : "guides";
+  const posts = blogPosts.filter((post) => post.category === active);
+  const activeLabel = blogCategories.find((c) => c.id === active).label;
   return (
     <SiteShell>
-      <JsonLd data={[breadcrumbSchema([{name:"Home",path:"/"},{name:"Journal",path:"/blog"}]), itemListSchema({name:"Entrance door journal and guides", items: blogPosts.filter(p=>p.section!=="guides").map(p=>({name:p.title,url:p.href}))})]} />
+      <JsonLd data={[breadcrumbSchema([{name:"Home",path:"/"},{name:"Journal",path:"/blog"}]), itemListSchema({name:`Entrance door journal: ${activeLabel}`, items: posts.map(p=>({name:p.title,url:p.href}))})]} />
       <main>
         <div className="container section">
-          <h1 className="page-heading">Entrance Door Insights & Project Journal</h1>
-          <JournalSections active="journal" />
+          <h1 className="page-heading">Entrance Door Journal</h1>
+          <JournalSections active={active} />
           <div className="grid">
-            {blogPosts.filter((post) => post.section !== "guides").map((post) => (
+            {posts.map((post) => (
               <BlogCard key={post.id} post={post} />
             ))}
           </div>

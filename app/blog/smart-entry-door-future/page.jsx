@@ -35,7 +35,7 @@ export default function SmartEntryDoorFuturePage() {
         data={[
           breadcrumbSchema([
             { name: "Home", path: "/" },
-            { name: "Journal", path: "/blog" },
+            { name: "Industry", path: "/blog?category=industry" },
             { name: "Future of Smart Entry Doors", path: "/blog/smart-entry-door-future" }
           ]),
           blogPostingSchema({
@@ -43,6 +43,7 @@ export default function SmartEntryDoorFuturePage() {
             description: "Two smart entry door paths are shaping the future: stronger biometric identity verification and seamless ecosystem-based digital access.",
             image: `${imageBase}/jmr-smart-entry-door-hero.webp`,
             path: "/blog/smart-entry-door-future",
+            articleSection: "Industry",
             datePublished: "2026-07-31"
           })
         ]}

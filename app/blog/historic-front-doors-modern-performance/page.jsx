@@ -34,7 +34,7 @@ export default function HistoricFrontDoorsArticlePage() {
         data={[
           breadcrumbSchema([
             { name: "Home", path: "/" },
-            { name: "Journal", path: "/blog" },
+            { name: "Guides", path: "/blog?category=guides" },
             { name: "Historic Front Door Replacement", path: "/blog/historic-front-doors-modern-performance" }
           ]),
           blogPostingSchema({
@@ -42,6 +42,7 @@ export default function HistoricFrontDoorsArticlePage() {
             description: "How historic front doors can retain traditional proportions, panels, glass and hardware while adding modern insulation, sealing and security.",
             image: `${imageBase}/larimer-square-historic-district.webp`,
             path: "/blog/historic-front-doors-modern-performance",
+            articleSection: "Guides",
             datePublished: "2026-10-02"
           })
         ]}

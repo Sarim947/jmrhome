@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { sizeAttrs } from "@/lib/imageSizes";
+import { blogCategories } from "@/lib/data";
 
 export function ProductCard({ product, href, onClick }) {
   const title = product.name ?? product.title;
@@ -52,7 +53,7 @@ export function BlogCard({ post }) {
       <img {...sizeAttrs(post.img)} src={post.img} alt={post.cardAlt ?? post.title} loading="lazy" />
       <div className="blog-content">
         <h3>{post.title}</h3>
-        <small>{post.date}</small>
+        <small>{blogCategories.find((c) => c.id === post.category)?.label} · {post.date}</small>
         <p>{post.excerpt}</p>
         {post.href ? <span className="read-more">Read full article -&gt;</span> : null}
       </div>

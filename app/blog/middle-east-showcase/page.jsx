@@ -26,7 +26,7 @@ export default function MiddleEastShowcaseArticle() {
         data={[
           breadcrumbSchema([
             { name: "Home", path: "/" },
-            { name: "Journal", path: "/blog" },
+            { name: "Company News", path: "/blog?category=company-news" },
             { name: "Middle East Showcase", path: "/blog/middle-east-showcase" }
           ]),
           blogPostingSchema({
@@ -34,6 +34,7 @@ export default function MiddleEastShowcaseArticle() {
             description: "JMR Habitat at HOMELIFE UAE (Dubai) and SAUDI ARABIA BDEXPO (Riyadh), December 2025: two 18 sqm booths, four entrance door systems, 200+ visitors per show, and a place on UAE developers' procurement lists.",
             image: "/assets/images/blog/middle-east-showcase/showcase-1.jpg",
             path: "/blog/middle-east-showcase",
+            articleSection: "Company News",
             datePublished: "2026-01-12"
           })
         ]}

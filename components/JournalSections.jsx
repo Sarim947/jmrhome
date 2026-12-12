@@ -1,9 +1,19 @@
 import Link from "next/link";
+import { blogCategories } from "@/lib/data";
 import styles from "./JournalSections.module.css";
 
-export default function JournalSections({active="journal"}) {
-  return <nav className={styles.nav} aria-label="Journal sections">
-    <Link href="/blog" aria-current={active === "journal" ? "page" : undefined} className={active === "journal" ? styles.active : undefined}>Journal <span>Stories &amp; inspiration</span></Link>
-    <Link href="/guides" aria-current={active === "guides" ? "page" : undefined} className={active === "guides" ? styles.active : undefined}>Practical Guides <span>Measuring &amp; planning</span></Link>
+const hints = {
+  "company-news": "Factory & projects",
+  industry: "Market & trends",
+  guides: "Materials & planning"
+};
+
+export default function JournalSections({active="guides"}) {
+  return <nav className={styles.nav} aria-label="Journal categories">
+    {blogCategories.map((category) => (
+      <Link key={category.id} href={`/blog?category=${category.id}`} aria-current={active === category.id ? "page" : undefined} className={active === category.id ? styles.active : undefined}>
+        {category.label} <span>{hints[category.id]}</span>
+      </Link>
+    ))}
   </nav>;
 }
