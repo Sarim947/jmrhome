@@ -24,6 +24,8 @@ export default function GuidesPage(){return <SiteShell>
       <div><span className={styles.topic}>{post.guideTopic}</span><h2>{post.title}</h2><p>{post.excerpt}</p></div>
       <span className={styles.arrow} aria-hidden="true">↗</span>
     </Link>)}</div>
+    <h2 className="page-heading" style={{fontSize:"1.5rem",marginTop:"3rem"}}>Materials, sizes and security guides</h2>
+    <div className={styles.list}>{blogPosts.filter(post=>post.id>=208).map((post,index)=><Link className={styles.guide} key={post.id} href={post.href}><span className={styles.number} aria-hidden="true">{String(index+1).padStart(2,"0")}</span><div><span className={styles.topic}>Guide</span><h2>{post.title}</h2><p>{post.excerpt}</p></div><span className={styles.arrow} aria-hidden="true">↗</span></Link>)}</div>
     <p className={styles.footer}>Looking for entrance photographs, materials and project stories? <Link href="/blog">Explore the Journal →</Link></p>
   </div></main>
 </SiteShell>}

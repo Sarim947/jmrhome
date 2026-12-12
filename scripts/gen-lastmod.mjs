@@ -126,7 +126,7 @@ function arrayRange(lines, name) {
 function entries(lines, range) {
   const starts = [];
   for (let i = range.start + 1; i < range.end; i++) {
-    if (/^\s{2}\{\s*$/.test(lines[i])) starts.push(i);
+    if (/^\s{2}\{/.test(lines[i])) starts.push(i);
   }
   return starts.map((s, idx) => ({
     start: s,
@@ -160,6 +160,7 @@ function main() {
     "/products": fileDate("app/products/page.jsx"),
     "/inquiry": fileDate("app/inquiry/page.jsx"),
     "/blog": fileDate("app/blog/page.jsx"),
+    "/guides": fileDate("app/guides/page.jsx"),
     "/daily": fileDate("app/daily/page.jsx"),
     "/inspiration": fileDate("app/inspiration/page.jsx")
   };
@@ -212,8 +213,8 @@ function main() {
       let href = null;
       let declared = null;
       for (let i = entry.start; i <= entry.end; i++) {
-        const h = lines[i].match(/^\s*href:\s*"([^"]+)"/);
-        const t = lines[i].match(/^\s*date:\s*"([^"]+)"/);
+        const h = lines[i].match(/href:\s*"([^"]+)"/);
+        const t = lines[i].match(/date:\s*"([^"]+)"/);
         if (h) href = h[1];
         if (t) declared = toIso(t[1]);
       }

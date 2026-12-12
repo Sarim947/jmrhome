@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { ProductCard } from "@/components/Cards";
 import { productCollections, designSlugFor } from "@/lib/data";
-import { collectionIntros, factoryLine } from "@/lib/collectionIntros";
+import { collectionIntros, factoryLine, relatedGuides, defaultGuides } from "@/lib/collectionIntros";
 import Modal from "@/components/Modal";
 import { ProductDetail } from "@/components/ModalContent";
 import SiteShell from "@/components/SiteShell";
@@ -58,6 +58,15 @@ export default function ProductCollectionClient({ collection, specSlot, faqs = [
               </p>
             </section>
           ) : null}
+
+          <section style={{ marginTop: "3rem", maxWidth: "72ch" }}>
+            <h2 className="page-heading" style={{ fontSize: "1.5rem" }}>Related entrance door guides</h2>
+            <ul style={{ lineHeight: 1.9, paddingLeft: "1.25rem" }}>
+              {(relatedGuides[collection.slug] ?? defaultGuides).map(([name, href]) => (
+                <li key={href}><Link href={href}>{name}</Link></li>
+              ))}
+            </ul>
+          </section>
 
           {faqs.length > 0 ? (
             <section className={styles.faqSection}>

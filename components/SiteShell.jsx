@@ -153,9 +153,6 @@ export default function SiteShell({ children }) {
       <footer className="footer">
         <div className="container">
           <div className="social-icons">
-            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
-              <i className="fab fa-instagram" />
-            </a>
             <a href="https://www.facebook.com/profile.php?id=61589389575097" target="_blank" rel="noopener noreferrer">
               <i className="fab fa-facebook-f" />
             </a>
@@ -173,6 +170,7 @@ export default function SiteShell({ children }) {
             Jinhua Jumeira Smart Home Co., Ltd. · No. 3 Yulan Road, Wuyi, Jinhua,
             Zhejiang, China 321200 · Manufacturing since 2012
           </p>
+          <p><Link href="/guides">Entrance Door Guides</Link> · <Link href="/blog">Blog</Link> · <Link href="/products">Products</Link></p>
           <p>&copy; 2026 JMR Habitat</p>
         </div>
       </footer>
