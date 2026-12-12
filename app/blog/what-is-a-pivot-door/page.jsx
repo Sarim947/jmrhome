@@ -20,7 +20,6 @@ export default function Page(){return <DoorGuideArticle {...{title,description,p
 <p>Leaf stiffness matters as much as hardware strength. A tall pivot leaf must stay flat so the seals meet the frame evenly and the lock aligns. Glass position, panel material and internal reinforcement should be reviewed together, not chosen only from a reference image.</p>
 <h2>Clearance, sealing and daily use</h2>
 <p>Check the open position, not only the closed elevation. Mark the pivot axis, the swing of both leaf sections, the required clear passage and the finished floor level on plan. Threshold and drainage details also need attention because the bottom pivot and seal line meet at the floor.</p>
-<p>JMR Habitat is the brand of Jinhua Jumeira Smart Home Co., Ltd., manufacturing custom entrance doors in Wuyi, Jinhua, Zhejiang, China since 2012. Our 15,000 sqm factory and 300+ team produce about 2,000 doors per month for projects in 30+ countries. Most series start from 1 door, with samples in about 25 days and production in about 30–45 days.</p>
 <h2>FAQ</h2>
 <p><strong>Does a pivot door give a wider clear opening?</strong> Not automatically. The offset section reduces usable passage, so a very wide pivot leaf may provide less clear width than expected.</p>
 <p><strong>Can a pivot door be used as a front door?</strong> Yes, when the pivot system, seals, lock, threshold and supporting structure are designed as a complete exterior entrance assembly.</p>
