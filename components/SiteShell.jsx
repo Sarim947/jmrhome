@@ -159,6 +159,9 @@ export default function SiteShell({ children }) {
             <a href="https://www.linkedin.com/in/huansteels" target="_blank" rel="noopener noreferrer">
               <i className="fab fa-linkedin-in" />
             </a>
+            <a href="https://www.youtube.com/@JMRHabitat" target="_blank" rel="noopener noreferrer" aria-label="JMR Habitat on YouTube">
+              <i className="fab fa-youtube" />
+            </a>
           </div>
           <div className="contact-email-area">
             <span>
