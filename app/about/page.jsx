@@ -9,7 +9,8 @@ const beliefImage = "/assets/images/daily/Walnut Accent Elite render.jpg";
 const visionImage = "/assets/images/inspiration/20260613_10_final.webp";
 
 export const metadata = createPageMetadata({
-  title: "Custom Entrance Door Manufacturer | About Us",
+  title: "About JMR Habitat | Custom Entrance Door Manufacturer",
+  absoluteTitle: true,
   description:
     "Meet JMR Habitat, a China-based custom entrance door manufacturer. See the workshop, production steps, inspection and packaging behind our project door systems.",
   keywords: ["JMR Habitat", "custom entrance door manufacturer", "custom door factory", "architectural door manufacturer"],
@@ -121,8 +122,8 @@ export default function AboutPage() {
         <section className={styles.hero}>
           <div className="container">
             <div className={styles.heroIntro}>
-              <span className={styles.eyebrow}>JMR Habitat</span>
-              <h1>Architectural Door & Living Systems</h1>
+              <span className={styles.eyebrow}>Architectural Door & Living Systems</span>
+              <h1>About JMR Habitat</h1>
               <p>
                 We create architectural entrance and living systems that combine engineering, customization and timeless design—helping architects, designers and builders transform ideas into buildings people remember.
               </p>
@@ -136,7 +137,7 @@ export default function AboutPage() {
           </div>
 
           <figure className={styles.heroImage}>
-            <img {...sizeAttrs(heroImage)} src={heroImage} alt="Modern architectural villa entrance with glass doors and landscaped outdoor living space" loading="eager" fetchPriority="high" />
+            <img {...sizeAttrs(heroImage)} src={heroImage} alt="JMR Habitat custom entrance door on a modern villa" loading="eager" fetchPriority="high" />
           </figure>
 
           <div className="container">
@@ -153,6 +154,21 @@ export default function AboutPage() {
                 </Link>
               </div>
             </div>
+          </div>
+        </section>
+
+        <section className={styles.storySection}>
+          <div className="container">
+            <h2>JMR Habitat at a Glance</h2>
+            <ul>
+              <li><strong>Founded:</strong> 2012</li>
+              <li><strong>Factory:</strong> No. 3 Yulan Road, Wuyi, Jinhua, Zhejiang, China 321200</li>
+              <li><strong>Factory area:</strong> 15,000 m²</li>
+              <li><strong>Team:</strong> 300+</li>
+              <li><strong>Output:</strong> about 2,000 custom doors per month</li>
+              <li><strong>Projects:</strong> 30+ countries</li>
+              <li><strong>Email:</strong> info@jmrhabitat.com</li>
+            </ul>
           </div>
         </section>
 

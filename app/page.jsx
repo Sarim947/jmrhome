@@ -3,11 +3,11 @@ import HomePageClient from "@/components/HomePageClient";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata = createPageMetadata({
-  title: "Custom Front Doors & Entrance Systems | JMR Habitat",
+  title: "JMR Habitat | Custom Entrance Door Manufacturer in China",
   absoluteTitle: true,
   description:
-    "Custom front doors made to your project dimensions. Explore pivot, aluminum, steel and glass entrance doors with finish, glazing and hardware options.",
-  keywords: ["custom front doors", "custom entrance doors", "architectural entrance doors", "custom entry doors"],
+    "JMR Habitat is a custom entrance door manufacturer in Wuyi, Jinhua, China since 2012. Steel, aluminum, armored and pivot front doors built to project dimensions.",
+  keywords: ["JMR Habitat", "custom front doors", "custom entrance doors", "architectural entrance doors", "custom entry doors"],
   path: "/"
 });
 

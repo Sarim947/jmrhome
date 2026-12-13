@@ -43,7 +43,9 @@ export default function HomePageClient() {
         <section className="section">
           <div className="hero">
             <div className="container">
-              <h1>Custom Front Doors for Modern Architecture</h1>
+              <p className="eyebrow">JMR HABITAT — ENTRANCE DOOR MANUFACTURER</p>
+              <h1>JMR Habitat Custom Front Doors</h1>
+              <h2>Custom Front Doors for Modern Architecture</h2>
               <p>JMR Habitat makes custom front doors in aluminum and steel, with pivot, hinged, glass and sidelight configurations. Each entrance is built to your project dimensions, finish and hardware.</p>
               <div className="hero-img" style={{ height: 400 }}>
                 <picture>
@@ -58,7 +60,7 @@ export default function HomePageClient() {
                     width={1950} height={800} src="/assets/images/hero/hero-main.webp"
                     srcSet="/assets/images/hero/hero-main-960.webp 960w, /assets/images/hero/hero-main-1280.webp 1280w, /assets/images/hero/hero-main.webp 1950w"
                     sizes="(max-width: 1148px) calc(100vw - 48px), 1100px"
-                    alt="Custom pivot entrance door on a modern architectural villa"
+                    alt="JMR Habitat custom pivot entrance door on a modern architectural villa"
                     loading="eager"
                     fetchPriority="high"
                     decoding="async"
@@ -99,6 +101,11 @@ export default function HomePageClient() {
             <Link href="/daily" className="back-link" style={{ marginTop: "1.5rem" }}>
               <i className="fas fa-arrow-right" /> View All Daily Works
             </Link>
+          </div>
+          <div className="container" style={{ marginTop: "3rem" }}>
+            <h2>About JMR Habitat</h2>
+            <p>JMR Habitat is the entrance door brand of Jinhua Jumeira Smart Home Co., Ltd. in Wuyi, Jinhua, Zhejiang, China. Since 2012 our factory has built custom steel, aluminum, armored and pivot entrance doors for projects in 30+ countries.</p>
+            <Link href="/about" className="back-link"><i className="fas fa-arrow-right" /> About JMR Habitat</Link>
           </div>
           <CustomerReviews />
           <ProjectCases cases={projectCases} />
