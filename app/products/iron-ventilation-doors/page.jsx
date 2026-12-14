@@ -22,6 +22,9 @@ const images = [
 
 const features = [
   { label: "Airflow", text: "Screened panels let air pass through while the door leaf remains closed and locked." },
+  { label: "Carved aluminum panel", text: "Carved aluminum patterns repeat accurately and do not produce red rust like wrought iron." },
+  { label: "Openable panel", text: "The ventilation panel can be opened for airflow and access to the screen mesh." },
+  { label: "Removable washable mesh", text: "The ventilation screen mesh is removable, so it can be taken out, washed, dried and refitted." },
   { label: "Screen pattern", text: "Geometric bars and mesh areas can be adapted to the door design and opening size." },
   { label: "Custom size", text: "Single and wider entrance configurations are made to measured project dimensions." },
   { label: "Finish", text: "Dark powder-coated finishes and other project colours are available by specification." },
@@ -112,7 +115,7 @@ export default function IronVentilationDoorsPage() {
               ))}
             </div>
             <p className={shared.lead} style={{ marginTop: "1.5rem" }}>
-              Compare other <Link href="/products/steel-entry-doors" className={shared.inlineLink}>steel entry doors</Link> or
+              Read <Link href="/blog/aluminum-carved-ventilation-door-vs-wrought-iron" className={shared.inlineLink}>aluminum carved ventilation door vs wrought iron</Link>, compare other <Link href="/products/steel-entry-doors" className={shared.inlineLink}>steel entry doors</Link> or
               browse <Link href="/products/front-doors-with-glass" className={shared.inlineLink}>front doors with glass</Link> if
               daylight rather than ventilation is the priority.
             </p>
