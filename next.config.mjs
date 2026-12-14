@@ -6,6 +6,11 @@ const nextConfig = {
     return [
       // Known image-like React keys discovered as URLs; keep recovery exact.
       {
+        source: "/assets/images/products/ht-02/real-02.webp-1",
+        destination: `${SITE}/assets/images/products/ht-02/real-02.webp`,
+        permanent: true
+      },
+      {
         source: "/assets/images/products/jt-6003/real-05.webp-4",
         destination: `${SITE}/assets/images/products/jt-6003/real-05.webp`,
         permanent: true
