@@ -130,8 +130,8 @@ export default function VentilationDoorsPage() {
             </div>
             <p className={shared.lead} style={{ marginTop: "2rem" }}>
               Read <Link href="/blog/aluminum-carved-ventilation-door-vs-wrought-iron" className={shared.inlineLink}>aluminum carved ventilation door vs wrought iron</Link>, compare other <Link href="/products/steel-entry-doors" className={shared.inlineLink}>steel entry doors</Link>,
-              browse <Link href="/products/front-doors-with-sidelights" className={shared.inlineLink}>front doors with sidelights</Link> or
-              see <Link href="/products/front-doors-with-glass" className={shared.inlineLink}>front doors with glass</Link> if
+              browse <Link href="/products/front-doors-with-glass-and-sidelights" className={shared.inlineLink}>front doors with sidelights</Link> or
+              see <Link href="/products/front-doors-with-glass-and-sidelights" className={shared.inlineLink}>front doors with glass</Link> if
               daylight rather than ventilation is the priority.
             </p>
           </div>

@@ -21,7 +21,7 @@ export const metadata = createPageMetadata({
 
 const configurations = [
   { title: "Choosing a Modern Front Door", text: "Compare modern entrance doors by panel layout, material, glazing and handle design, with each entrance built around project dimensions." },
-  { title: "Modern Front Doors with Glass", text: "Integrated glass configurations for natural light and contemporary entrances.", href: "/products/front-doors-with-glass" },
+  { title: "Modern Front Doors with Glass", text: "Integrated glass configurations for natural light and contemporary entrances.", href: "/products/front-doors-with-glass-and-sidelights" },
   { title: "Modern Double Front Doors", text: "Double-door configurations for wider modern entrance openings.", href: "/products/double-entry-doors" }
 ];
 

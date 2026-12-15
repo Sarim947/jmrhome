@@ -368,6 +368,17 @@ const nextConfig = {
         destination: `${SITE}/blog/middle-east-door-exhibition-showcase`,
         permanent: true
       },
+      // Glass + sidelights merged into one category page (2026-12-15).
+      {
+        source: "/products/front-doors-with-glass",
+        destination: `${SITE}/products/front-doors-with-glass-and-sidelights`,
+        permanent: true
+      },
+      {
+        source: "/products/front-doors-with-sidelights",
+        destination: `${SITE}/products/front-doors-with-glass-and-sidelights`,
+        permanent: true
+      },
       {
         source: "/thermal-break",
         destination: `${SITE}/products/thermal-break-aluminum-doors`,

@@ -89,7 +89,7 @@ export default function MiddleEastShowcaseArticle() {
 
               <p>
                 The other three systems came from the same{" "}
-                <Link href="/products/front-doors-with-sidelights">front doors with sidelights</Link> range, which covers
+                <Link href="/products/front-doors-with-glass-and-sidelights">front doors with sidelights</Link> range, which covers
                 a single sidelight, double sidelights, and sidelights combined with a top transom.
               </p>
 

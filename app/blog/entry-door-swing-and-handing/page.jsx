@@ -22,7 +22,7 @@ export default function Page(){return <DoorGuideArticle section="guides" {...{ti
 </tbody></table></div>
 <p>Neither direction alone proves that a door is more secure, weather resistant or suitable for a specific project. Those claims depend on the complete assembly and supporting evidence. Do not change an existing swing without reviewing its effect on the entrance layout.</p>
 <h2>Double doors and fixed sidelights</h2>
-<p>For <Link href="/products/double-entry-doors">double front doors</Link>, identify the active everyday leaf as viewed from outside. Show whether the other leaf opens and how much passage is needed with one or both leaves open. A <Link href="/products/front-doors-with-sidelights">fixed sidelight</Link> is not a secondary opening leaf.</p>
+<p>For <Link href="/products/double-entry-doors">double front doors</Link>, identify the active everyday leaf as viewed from outside. Show whether the other leaf opens and how much passage is needed with one or both leaves open. A <Link href="/products/front-doors-with-glass-and-sidelights">fixed sidelight</Link> is not a secondary opening leaf.</p>
 <h2>A pivot door needs its own plan</h2>
 <p>An offset pivot has a short tail that sweeps to the other side of its axis. Do not apply a side-hinge sketch to it unchanged. JMR pivot configurations use one opening leaf only. Mark the pivot position, intended movement and stops on the drawing; read the <Link href="/blog/pivot-door-vs-hinged-door">pivot versus hinged door comparison</Link> before deciding.</p>
 <h2>Confirm the opening before production</h2>

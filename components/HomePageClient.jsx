@@ -72,7 +72,7 @@ export default function HomePageClient() {
 
           <div className="container">
             <h2>Featured Custom Front Door Designs</h2>
-            <p>Explore <Link href="/products/pivot-doors">custom pivot doors</Link>, <Link href="/products/front-doors-with-sidelights">front doors with sidelights</Link> and <Link href="/products/arched-front-doors">custom arched front doors</Link>, or compare all <Link href="/products">entrance door configurations</Link>.</p>
+            <p>Explore <Link href="/products/pivot-doors">custom pivot doors</Link>, <Link href="/products/front-doors-with-glass-and-sidelights">front doors with sidelights</Link> and <Link href="/products/arched-front-doors">custom arched front doors</Link>, or compare all <Link href="/products">entrance door configurations</Link>.</p>
             <div className="grid">
               {featuredProducts.map((product) => {
                 const designSlug = designSlugFor(product);

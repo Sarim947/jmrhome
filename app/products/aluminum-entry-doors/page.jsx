@@ -22,7 +22,7 @@ export const metadata = createPageMetadata({
 
 const configurations = [
   { title: "Modern Aluminum Front Doors", text: "Clean aluminum entrance systems for modern residential and architectural projects." },
-  { title: "Aluminum Doors with Glass", text: "Aluminum entrance doors incorporating glass or coordinated glazing configurations.", href: "/products/front-doors-with-glass" },
+  { title: "Aluminum Doors with Glass", text: "Aluminum entrance doors incorporating glass or coordinated glazing configurations.", href: "/products/front-doors-with-glass-and-sidelights" },
   { title: "Custom Aluminum Doors", text: "Project-specific aluminum entrance systems built around size, finish and configuration requirements." }
 ];
 

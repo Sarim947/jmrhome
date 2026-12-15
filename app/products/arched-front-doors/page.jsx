@@ -28,12 +28,12 @@ const configurations = [
   {
     title: "Arched Doors with Glass",
     text: "Integrated glass set into the curved head, so daylight follows the arch profile.",
-    href: "/products/front-doors-with-glass"
+    href: "/products/front-doors-with-glass-and-sidelights"
   },
   {
     title: "Arched Doors with Sidelights",
     text: "Arched leaves combined with straight or curved sidelights and a matching transom.",
-    href: "/products/front-doors-with-sidelights"
+    href: "/products/front-doors-with-glass-and-sidelights"
   }
 ];
 
@@ -224,7 +224,7 @@ export default function ArchedFrontDoorsPage() {
                   See the {relatedDesign.altText}
                 </Link>{" "}
                 or{" "}
-                <Link href="/products/front-doors-with-glass" className={shared.inlineLink}>
+                <Link href="/products/front-doors-with-glass-and-sidelights" className={shared.inlineLink}>
                   browse entrance doors with glass
                 </Link>
                 .

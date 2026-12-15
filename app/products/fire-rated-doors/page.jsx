@@ -62,7 +62,7 @@ const configurations = [
   {
     title: "Fire Rated Doors with Glass",
     text: "Vision panels or glazed apertures, sized and set within what the rating and the specification allow.",
-    href: "/products/front-doors-with-glass"
+    href: "/products/front-doors-with-glass-and-sidelights"
   },
   {
     title: "Fire Rated Steel Entrance Doors",
