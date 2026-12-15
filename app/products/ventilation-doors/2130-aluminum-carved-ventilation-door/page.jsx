@@ -4,7 +4,7 @@ import JsonLd from "@/components/JsonLd";
 import ProductDetailStory from "@/components/ProductDetailStory";
 import ProcurementSpec from "@/components/ProcurementSpec";
 import ProductImage from "@/components/ProductImage";
-import { breadcrumbSchema, faqPageSchema, serviceSchema } from "@/lib/schema";
+import { breadcrumbSchema, faqPageSchema, serviceSchema, productSchema } from "@/lib/schema";
 import { absoluteUrl, createPageMetadata } from "@/lib/metadata";
 // Same detail-page styles as the door-design pages (e.g. PZ-05): imported, not modified.
 import styles from "../../../door-designs/[slug]/page.module.css";
@@ -141,6 +141,17 @@ export default function VentilationDoor2130Page() {
             image: heroImage,
             path,
             category: "Ventilation Doors"
+          }),
+          productSchema({
+            name: "2130 Aluminum Carved Ventilation Door",
+            description:
+              "Ventilated front door with geometric aluminum carved ventilation panels, openable panels and removable washable screen mesh, made in custom sizes.",
+            image: heroImage,
+            path,
+            model: "2130",
+            category: "Aluminum carved ventilation door",
+            material: "Aluminum carved ventilation panel with screen mesh",
+            additionalProperty: details
           }),
           ...[story.feature, ...story.details, story.scene].map((photo) => ({
             "@context": "https://schema.org",

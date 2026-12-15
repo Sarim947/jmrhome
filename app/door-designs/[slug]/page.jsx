@@ -6,7 +6,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import SiteShell from "@/components/SiteShell";
 import { doorDesigns, productCategories, productCollections } from "@/lib/data";
 import { absoluteUrl, createPageMetadata } from "@/lib/metadata";
-import { breadcrumbSchema, serviceSchema } from "@/lib/schema";
+import { breadcrumbSchema, serviceSchema, productSchema } from "@/lib/schema";
 import JsonLd from "@/components/JsonLd";
 import ProcurementSpec from "@/components/ProcurementSpec";
 import ProductImage from "@/components/ProductImage";
@@ -133,6 +133,16 @@ export default async function DoorDesignPage({ params }) {
             image: heroSrc,
             path: `/door-designs/${design.slug}`,
             category: design.params.material
+          }),
+          productSchema({
+            name: `${design.altText} (${design.name})`,
+            description: design.seoDescription ?? design.description,
+            image: heroSrc,
+            path: `/door-designs/${design.slug}`,
+            model: design.name,
+            category: design.params.material,
+            material: design.params.material,
+            additionalProperty: details
           }),
           ...(story ? [story.hero, story.feature, ...story.details, story.scene].filter(Boolean).map((photo) => ({
             "@context": "https://schema.org",
