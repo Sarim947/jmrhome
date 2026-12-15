@@ -103,6 +103,23 @@ const nextConfig = {
         source: "/products/pivot-prime-5893",
         destination: `${SITE}/door-designs/pivot-prime-5893`,
         permanent: true
+      },
+
+      // ── YouTube 描述短链接（未完成高级功能验证时也能完整显示） ──────────
+      {
+        source: "/steel",
+        destination: `${SITE}/products/steel-entry-doors`,
+        permanent: true
+      },
+      {
+        source: "/aluminum",
+        destination: `${SITE}/products/aluminum-entry-doors`,
+        permanent: true
+      },
+      {
+        source: "/thermal-break",
+        destination: `${SITE}/blog/what-is-a-thermal-break-door`,
+        permanent: true
       }
     ];
   },
