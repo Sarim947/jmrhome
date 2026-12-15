@@ -20,6 +20,13 @@ const youtubeVideos = {
     description:
       "Inside an aluminum entry door profile, and why an aluminum profile does not rust the way steel can."
   },
+  "thermal-break-aluminum-doors": {
+    videoId: "co4EhyIW4NU",
+    title: "Stop Your Heat Escaping! Thermal Break Door Explained | Insulated Front Door",
+    heading: "Watch: Thermal Break Door Explained",
+    description:
+      "How a thermal break door slows heat escaping through the metal profile of an insulated front door."
+  },
   "what-is-a-thermal-break-door": {
     videoId: "co4EhyIW4NU",
     title: "Stop Your Heat Escaping! Thermal Break Door Explained | Insulated Front Door",

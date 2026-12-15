@@ -41,7 +41,7 @@ const designs = doorDesigns
 
 const faqs = [
 {"question":"How do I choose between glass lites and sidelights?","answer":"HT-01 shows glass within the moving leaf. A sidelight is a separate fixed glazed panel beside the door. Choose the arrangement first, then confirm privacy texture, glazing build-up and overall frame dimensions for the selected model."},
-{"question":"Are all aluminum entry doors thermally broken?","answer":"No. Aluminum describes the material, not a verified thermal-break specification. Confirm the frame and leaf system for the selected model and provide any project performance requirements before quotation."},
+{"question":"Are all aluminum entry doors thermally broken?","answer":"No. Aluminum describes the material, not a verified thermal-break specification. HT-01, HT-02 and HT-03 are built as thermal break aluminum doors and are grouped under Thermal Break Doors; for other models, confirm the frame and leaf system and provide any project performance requirements before quotation."},
 {"question":"What measurements are needed for a custom aluminum door quote?","answer":"Send structural opening width and height, wall depth and finished floor level, marked in millimetres or inches. Include the project country, reference model, opening direction and any glass, sidelight or transom layout. Final frame dimensions and installation allowances are agreed on the drawing."},
   {
     question: "Can aluminum entry doors be custom sized?",
@@ -149,7 +149,11 @@ export default function AluminumEntryDoorsPage() {
               ))}
             </ul>
             <p className={shared.helper}>
-              Comparing frame materials? Read{" "}
+              For cold regions and heated homes, see our{" "}
+              <Link href="/products/thermal-break-aluminum-doors" className={shared.inlineLink}>
+                thermal break aluminum entrance doors
+              </Link>
+              . Comparing frame materials? Read{" "}
               <Link href="/blog/wood-look-aluminum-entry-doors" className={shared.inlineLink}>
                 wood-look aluminium versus solid wood
               </Link>

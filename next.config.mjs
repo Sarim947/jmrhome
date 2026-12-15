@@ -118,7 +118,7 @@ const nextConfig = {
       },
       {
         source: "/thermal-break",
-        destination: `${SITE}/blog/what-is-a-thermal-break-door`,
+        destination: `${SITE}/products/thermal-break-aluminum-doors`,
         permanent: true
       }
     ];
