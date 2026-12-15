@@ -60,7 +60,14 @@
   text-decoration: underline;
 }
 
+/* Detail hero: title block on top, large full-container-width main image below */
+.detailHero > div:first-child {
+  max-width: 58rem;
+}
+
 .heroImage {
+  margin-top: 2.75rem;
+  width: 100%;
   border-radius: 24px;
   overflow: hidden;
   background: #f3f4f6;
@@ -76,7 +83,7 @@
 
 .galleryGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
   gap: 2rem;
   margin-top: 3rem;
 }

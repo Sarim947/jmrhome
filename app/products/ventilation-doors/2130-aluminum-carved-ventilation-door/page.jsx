@@ -96,7 +96,7 @@ export default function VentilationDoor2130Page() {
             <p className={local.breadcrumb}>
               <Link href="/products">Products</Link> / <Link href="/products/ventilation-doors">Ventilation Doors</Link> / 2130
             </p>
-            <div className={shared.split}>
+            <div className={local.detailHero}>
               <div>
                 <h1 className={styles.heroTitle}>2130 Aluminum Carved Ventilation Door</h1>
                 <p className={shared.lead}>

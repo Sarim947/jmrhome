@@ -88,7 +88,7 @@ export default function SteelVentilationDoorJt6004Page() {
             <p className={local.breadcrumb}>
               <Link href="/products">Products</Link> / <Link href="/products/ventilation-doors">Ventilation Doors</Link> / JT-6004
             </p>
-            <div className={shared.split}>
+            <div className={local.detailHero}>
               <div>
                 <h1 className={styles.heroTitle}>JT-6004 Steel Ventilation Door</h1>
                 <p className={shared.lead}>
