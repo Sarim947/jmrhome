@@ -1,10 +1,11 @@
 import Link from "next/link";
 import SiteShell from "@/components/SiteShell";
 import JsonLd from "@/components/JsonLd";
-import { breadcrumbSchema, collectionServiceSchema } from "@/lib/schema";
+import { breadcrumbSchema, collectionServiceSchema, faqPageSchema, itemListSchema } from "@/lib/schema";
 import { createPageMetadata } from "@/lib/metadata";
 import shared from "../products.module.css";
 import styles from "../modern-front-doors/page.module.css";
+import local from "./page.module.css";
 
 export const metadata = createPageMetadata({
   title: "Ventilation Doors with Removable Washable Screen Mesh",
@@ -14,17 +15,21 @@ export const metadata = createPageMetadata({
   path: "/products/ventilation-doors"
 });
 
-const images2130 = [
-  { src: "/assets/images/products/ventilation/ventilation-door-2130-product.webp", alt: "Ventilation door 2130 with geometric aluminum carved ventilation panels and screen mesh", name: "2130 Ventilation Door", desc: "Geometric aluminum carved ventilation panels set into a dark steel entrance door leaf." },
-  { src: "/assets/images/products/ventilation/ventilation-door-2130-entrance.webp", alt: "Ventilated front door 2130 installed at a modern house entrance", name: "Ventilated Door at the Entrance", desc: "A door with ventilation that keeps the doorway closed while air moves through the screened panels." },
-  { src: "/assets/images/products/ventilation/ventilation-door-2130-factory.webp", alt: "Finished steel ventilation door 2130 photographed in the factory", name: "Finished Door in the Factory", desc: "The 2130 ventilation door after finishing, before packing and shipment." }
-];
-
-const imagesJt6004 = [
-  { src: "/assets/images/products/ventilation/ventilation-door-jt-6004-wood-grain-front-door.webp", alt: "JT-6004 steel ventilation door with dark wood-grain finish and vertical ventilation grille at a house entrance", name: "JT-6004 Vented Front Door", desc: "Wood-grain steel leaf with a vertical door ventilation grille band and smart lock." },
-  { src: "/assets/images/products/ventilation/steel-ventilation-door-jt-6004-ventilation-grille.webp", alt: "Steel ventilation door JT-6004 product view showing the vertical door ventilation grille", name: "JT-6004 Product View", desc: "The vertical grille band runs the height of the leaf, so the vented front door reads as one design." },
-  { src: "/assets/images/products/ventilation/vented-front-door-jt-6004-openable-ventilation-panel.webp", alt: "Openable ventilation panel detail on the JT-6004 vented front door with screen mesh behind the grille", name: "Openable Ventilation Panel", desc: "Real-photo detail: the ventilation panel opens for airflow and access to the screen mesh." },
-  { src: "/assets/images/products/ventilation/ventilation-door-jt-6004-installed-entrance.webp", alt: "JT-6004 ventilation door installed at an entrance with wood-grain finish", name: "JT-6004 Installed", desc: "Installed entrance view of the JT-6004 steel ventilation door." }
+const models = [
+  {
+    href: "/products/ventilation-doors/2130-aluminum-carved-ventilation-door",
+    src: "/assets/images/products/ventilation/ventilation-door-2130-grey-studio-card.webp",
+    alt: "2130 aluminum carved ventilation door with geometric openable ventilation panels and screen mesh, grey studio view",
+    name: "2130 Aluminum Carved Ventilation Door",
+    desc: "Geometric aluminum carved ventilation panels in a dark entrance door leaf — openable panels with removable washable screen mesh behind them."
+  },
+  {
+    href: "/products/ventilation-doors/jt-6004-steel-ventilation-door",
+    src: "/assets/images/products/ventilation/steel-ventilation-door-jt-6004-grey-studio-card.webp",
+    alt: "JT-6004 steel ventilation door with vertical door ventilation grille and wood-grain finish, grey studio view",
+    name: "JT-6004 Steel Ventilation Door",
+    desc: "Wood-grain steel vented front door with a vertical door ventilation grille band, openable panel and removable washable screen mesh."
+  }
 ];
 
 const features = [
@@ -49,12 +54,6 @@ const faqs = [
   { question: "What information is needed for a quotation?", answer: "Opening dimensions, quantity, destination, preferred finish, panel pattern and any handle or lock requirements. Photos or drawings of the entrance also help." }
 ];
 
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map((item) => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } }))
-};
-
 export default function VentilationDoorsPage() {
   return (
     <SiteShell>
@@ -64,7 +63,12 @@ export default function VentilationDoorsPage() {
           { name: "Products", path: "/products" },
           { name: "Ventilation Doors", path: "/products/ventilation-doors" }
         ]),
-        faqJsonLd,
+        faqPageSchema(faqs),
+        itemListSchema({
+          name: "Ventilation Door Designs",
+          description: "Ventilated front door designs with openable ventilation panels and removable washable screen mesh.",
+          items: models.map((model) => ({ name: model.name, url: model.href }))
+        }),
         collectionServiceSchema({
           name: "Ventilation Doors",
           description: "Custom ventilation doors and ventilated front doors with openable panels, door ventilation grilles, aluminum carved ventilation panels and removable washable screen mesh.",
@@ -113,39 +117,18 @@ export default function VentilationDoorsPage() {
 
         <section className={shared.sectionBlock}>
           <div className="container">
-            <span className={shared.eyebrow}>Design 2130</span>
-            <h2 className={shared.heading}>Aluminum Carved Ventilation Door</h2>
-            <div className={styles.designGrid}>
-              {images2130.map((item) => (
-                <div key={item.src} className={styles.designCard}>
-                  <img className={styles.designImage} width={1200} height={1200} src={item.src} alt={item.alt} loading="lazy" />
-                  <h3 className={styles.designName}>{item.name}</h3>
-                  <p className={styles.designDesc}>{item.desc}</p>
-                </div>
+            <span className={shared.eyebrow}>Ventilation Door Designs</span>
+            <h2 className={shared.heading}>Choose Your Ventilated Front Door</h2>
+            <div className={local.modelGrid}>
+              {models.map((model) => (
+                <Link key={model.href} href={model.href} className={local.modelCard}>
+                  <img className={local.modelImage} width={2400} height={1800} src={model.src} alt={model.alt} loading="lazy" />
+                  <h3 className={local.modelName}>{model.name}</h3>
+                  <p className={local.modelDesc}>{model.desc}</p>
+                </Link>
               ))}
             </div>
-          </div>
-        </section>
-
-        <section className={shared.sectionBlock}>
-          <div className="container">
-            <span className={shared.eyebrow}>Design JT-6004</span>
-            <h2 className={shared.heading}>Steel Ventilation Door With Door Ventilation Grille</h2>
-            <p className={shared.lead} style={{ marginTop: "0.75rem" }}>
-              JT-6004 is a steel vented front door in a dark wood-grain finish. Its vertical grille band is
-              the ventilation area: the panel opens for airflow, and the screen mesh behind it is removable
-              and washable.
-            </p>
-            <div className={styles.designGrid}>
-              {imagesJt6004.map((item) => (
-                <div key={item.src} className={styles.designCard}>
-                  <img className={styles.designImage} width={1200} height={1200} src={item.src} alt={item.alt} loading="lazy" />
-                  <h3 className={styles.designName}>{item.name}</h3>
-                  <p className={styles.designDesc}>{item.desc}</p>
-                </div>
-              ))}
-            </div>
-            <p className={shared.lead} style={{ marginTop: "1.5rem" }}>
+            <p className={shared.lead} style={{ marginTop: "2rem" }}>
               Read <Link href="/blog/aluminum-carved-ventilation-door-vs-wrought-iron" className={shared.inlineLink}>aluminum carved ventilation door vs wrought iron</Link>, compare other <Link href="/products/steel-entry-doors" className={shared.inlineLink}>steel entry doors</Link>,
               browse <Link href="/products/front-doors-with-sidelights" className={shared.inlineLink}>front doors with sidelights</Link> or
               see <Link href="/products/front-doors-with-glass" className={shared.inlineLink}>front doors with glass</Link> if

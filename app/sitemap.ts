@@ -99,9 +99,36 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6
     }));
 
+  const ventilationDetailRoutes: MetadataRoute.Sitemap = [
+    {
+      url: absoluteUrl("/products/ventilation-doors/2130-aluminum-carved-ventilation-door"),
+      lastModified: lastModifiedFor("/products/ventilation-doors/2130-aluminum-carved-ventilation-door"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+      images: imageEntries([
+        "/assets/images/products/ventilation/ventilation-door-2130-grey-studio-card.webp",
+        "/assets/images/products/ventilation/aluminum-carved-ventilation-door-2130-porch-installed.webp",
+        "/assets/images/products/ventilation/aluminum-carved-ventilation-panel-2130-detail.webp",
+        "/assets/images/products/ventilation/removable-washable-screen-mesh-2130-ventilation-door.webp"
+      ])
+    },
+    {
+      url: absoluteUrl("/products/ventilation-doors/jt-6004-steel-ventilation-door"),
+      lastModified: lastModifiedFor("/products/ventilation-doors/jt-6004-steel-ventilation-door"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+      images: imageEntries([
+        "/assets/images/products/ventilation/steel-ventilation-door-jt-6004-grey-studio-card.webp",
+        "/assets/images/products/ventilation/steel-ventilation-door-jt-6004-entrance-scene.webp",
+        "/assets/images/products/ventilation/vented-front-door-jt-6004-openable-ventilation-panel-real-photo.webp"
+      ])
+    }
+  ];
+
   return [
     ...staticRoutes,
     ...productCategoryRoutes,
+    ...ventilationDetailRoutes,
     ...productRoutes,
     ...doorIndexRoute,
     ...doorDesignRoutes,
