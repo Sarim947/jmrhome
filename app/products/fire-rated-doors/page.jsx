@@ -7,7 +7,7 @@ import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema, collectionServiceSchema } from "@/lib/schema";
 import { createPageMetadata } from "@/lib/metadata";
 import shared from "../products.module.css";
-import styles from "../modern-front-doors/page.module.css";
+import styles from "../modern-aluminum-front-doors/page.module.css";
 
 export const metadata = createPageMetadata({
   title: "Fire Rated Entrance Doors for Projects",

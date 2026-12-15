@@ -8,7 +8,7 @@ import { breadcrumbSchema, collectionServiceSchema } from "@/lib/schema";
 import { createPageMetadata } from "@/lib/metadata";
 import { doorDesigns, productCategories } from "@/lib/data";
 import shared from "../products.module.css";
-import styles from "../modern-front-doors/page.module.css";
+import styles from "../modern-aluminum-front-doors/page.module.css";
 import { sizeAttrs } from "@/lib/imageSizes";
 
 export const metadata = createPageMetadata({

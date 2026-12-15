@@ -8,7 +8,7 @@ import { createPageMetadata } from "@/lib/metadata";
 import { doorDesigns } from "@/lib/data";
 import { sizeAttrs } from "@/lib/imageSizes";
 import shared from "../products.module.css";
-import styles from "../aluminum-entry-doors/page.module.css";
+import styles from "../modern-aluminum-front-doors/page.module.css";
 
 export const metadata = createPageMetadata({
   title: "Thermal Break Aluminum Entrance Doors",
@@ -157,7 +157,7 @@ export default function ThermalBreakAluminumDoorsPage() {
             <p className={shared.lead} style={{ marginTop: "1.5rem" }}>
               HT-01 puts the glass in the moving leaf, HT-02 is a solid classic six-panel face, and HT-03 pairs
               the leaf with a fixed glass sidelight. Compare the wider{" "}
-              <Link href="/products/aluminum-entry-doors" className={shared.inlineLink}>aluminum entry doors</Link>{" "}
+              <Link href="/products/modern-aluminum-front-doors" className={shared.inlineLink}>aluminum entry doors</Link>{" "}
               range, or read the{" "}
               <Link href="/blog/low-e-vs-tempered-vs-laminated-glass-front-door" className={shared.inlineLink}>
                 Low-E vs tempered vs laminated glass guide

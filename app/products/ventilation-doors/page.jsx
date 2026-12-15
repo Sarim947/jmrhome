@@ -4,7 +4,7 @@ import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema, collectionServiceSchema, faqPageSchema, itemListSchema } from "@/lib/schema";
 import { createPageMetadata } from "@/lib/metadata";
 import shared from "../products.module.css";
-import styles from "../modern-front-doors/page.module.css";
+import styles from "../modern-aluminum-front-doors/page.module.css";
 import local from "./page.module.css";
 
 export const metadata = createPageMetadata({

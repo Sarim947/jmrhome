@@ -113,7 +113,7 @@ const nextConfig = {
       },
       {
         source: "/aluminum",
-        destination: `${SITE}/products/aluminum-entry-doors`,
+        destination: `${SITE}/products/modern-aluminum-front-doors`,
         permanent: true
       },
       // Ventilation doors category renamed (was iron-ventilation-doors).
@@ -377,6 +377,17 @@ const nextConfig = {
       {
         source: "/products/front-doors-with-sidelights",
         destination: `${SITE}/products/front-doors-with-glass-and-sidelights`,
+        permanent: true
+      },
+      // Modern + aluminum merged into one category page, armored supporting (2026-12-15).
+      {
+        source: "/products/modern-front-doors",
+        destination: `${SITE}/products/modern-aluminum-front-doors`,
+        permanent: true
+      },
+      {
+        source: "/products/aluminum-entry-doors",
+        destination: `${SITE}/products/modern-aluminum-front-doors`,
         permanent: true
       },
       {

@@ -24,5 +24,5 @@ export default function Page(){return <DoorGuideArticle {...{title,description,p
 <p><strong>Does a pivot door give a wider clear opening?</strong> Not automatically. The offset section reduces usable passage, so a very wide pivot leaf may provide less clear width than expected.</p>
 <p><strong>Can a pivot door be used as a front door?</strong> Yes, when the pivot system, seals, lock, threshold and supporting structure are designed as a complete exterior entrance assembly.</p>
 <p><strong>What information is needed for a pivot door quotation?</strong> Send the overall opening size, wall depth, finished floor level, desired swing direction, reference design and required clear passage.</p>
-<p>Explore <Link href="/products/double-entry-doors">double entrance doors</Link>, <Link href="/products/aluminum-entry-doors">aluminum entry doors</Link> and <Link href="/products/steel-entry-doors">steel entry doors</Link>, or <Link href="/inquiry">send your opening size for a quotation</Link>.</p>
+<p>Explore <Link href="/products/double-entry-doors">double entrance doors</Link>, <Link href="/products/modern-aluminum-front-doors">aluminum entry doors</Link> and <Link href="/products/steel-entry-doors">steel entry doors</Link>, or <Link href="/inquiry">send your opening size for a quotation</Link>.</p>
 </DoorGuideArticle>}

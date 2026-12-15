@@ -24,5 +24,5 @@ export default function Page(){return <DoorGuideArticle {...{title,description,p
 <p><strong>Is a double front door wider than a single front door?</strong> Only when both leaves are open. In daily use, one leaf of a 60-inch equal pair is about 30 inches wide, narrower than a 36-inch single door.</p>
 <p><strong>Are double doors harder to seal?</strong> They have an extra centre meeting edge and inactive-leaf hardware, so alignment and seal compression need more care than on a single door.</p>
 <p><strong>What is the largest double entrance door JMR can make?</strong> In aluminum, equal-leaf double doors can reach 2300 × 3500 mm overall frame size, subject to system selection and project review.</p>
-<p>Explore <Link href="/products/double-entry-doors">double entrance doors</Link>, <Link href="/products/aluminum-entry-doors">aluminum entry doors</Link> and <Link href="/products/steel-entry-doors">steel entry doors</Link>, or <Link href="/inquiry">send your opening size for a quotation</Link>.</p>
+<p>Explore <Link href="/products/double-entry-doors">double entrance doors</Link>, <Link href="/products/modern-aluminum-front-doors">aluminum entry doors</Link> and <Link href="/products/steel-entry-doors">steel entry doors</Link>, or <Link href="/inquiry">send your opening size for a quotation</Link>.</p>
 </DoorGuideArticle>}

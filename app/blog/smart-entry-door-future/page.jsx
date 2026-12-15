@@ -213,7 +213,7 @@ export default function SmartEntryDoorFuturePage() {
               </p>
               <p>For manufacturers, the answer comes down to three layers.</p>
               <h3>1. Hardware Integration</h3>
-              <p>The door itself must be designed for smart access: large door size, heavy panels, lock compatibility, and power supply. Intelligence is not an external lock bolted onto a door. That is why we build <Link href="/products/modern-front-doors">modern front doors with integrated locking</Link> rather than treating locks as an add-on.</p>
+              <p>The door itself must be designed for smart access: large door size, heavy panels, lock compatibility, and power supply. Intelligence is not an external lock bolted onto a door. That is why we build <Link href="/products/modern-aluminum-front-doors">modern front doors with integrated locking</Link> rather than treating locks as an add-on.</p>
               <h3>2. Digital Compatibility</h3>
               <p>
                 Future doors need smart lock compatibility, digital key support, and smart home ecosystem connection. The question is whether the door speaks the same language as the connected home. Matter&apos;s growth, from 600 certified products in 2022 to nearly 6,000 today, shows how quickly that language is spreading.
