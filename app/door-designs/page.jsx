@@ -23,7 +23,7 @@ export const metadata = createPageMetadata({
  * editing when the range changes.
  */
 const indexImages = {
-  "jt-6005": { src: "/assets/images/products/jt-6005/index-jt-6005-white-cropped.webp", w: 726, h: 1600 }
+  "jt-6005-classic-two-panel-steel-front-door": { src: "/assets/images/products/jt-6005/index-jt-6005-white-cropped.webp", w: 726, h: 1600 }
 };
 
 export default function DoorDesignsIndexPage() {

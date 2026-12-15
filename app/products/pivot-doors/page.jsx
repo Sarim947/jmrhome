@@ -151,7 +151,7 @@ export default function PivotDoorsPage() {
             </ul>
             <p className={shared.helper}>
               Still choosing between opening types? Read{" "}
-              <Link href="/blog/pivot-vs-traditional" className={shared.inlineLink}>
+              <Link href="/blog/pivot-door-vs-hinged-door" className={shared.inlineLink}>
                 pivot doors compared with hinged front doors
               </Link>
               .

@@ -10,7 +10,8 @@
     "start": "next start",
     "check:designs": "node scripts/check-new-designs.mjs",
     "check:designs:accept": "node scripts/check-new-designs.mjs --update",
-    "lint": "next lint"
+    "lint": "next lint",
+    "check:urls": "node scripts/check-url-keywords.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.106.2",

@@ -216,7 +216,7 @@ export default function SteelVentilationDoorJt6004Page() {
           </div>
         </section>
 
-        <ProcurementSpec series="ventilation-jt-6004" id="jt-6004" sizeFamily="steel" />
+        <ProcurementSpec series="ventilation-jt-6004" id="jt-6004-steel-ventilation-front-door" sizeFamily="steel" />
 
         <section className={styles.section}>
           <div className="container">

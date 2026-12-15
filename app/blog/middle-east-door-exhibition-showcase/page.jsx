@@ -10,7 +10,7 @@ export const metadata = createPageMetadata({
   description:
     "Explore JMR Habitat entrance door displays at the 2025 Dubai and Riyadh exhibitions, including door systems, finishes and project conversations.",
   keywords: ["JMR Habitat exhibitions", "Dubai door exhibition", "Riyadh door exhibition", "HOMELIFE UAE", "SAUDI ARABIA BDEXPO"],
-  path: "/blog/middle-east-showcase",
+  path: "/blog/middle-east-door-exhibition-showcase",
   openGraph: {
     type: "article"
   }
@@ -27,13 +27,13 @@ export default function MiddleEastShowcaseArticle() {
           breadcrumbSchema([
             { name: "Home", path: "/" },
             { name: "Company News", path: "/blog?category=company-news" },
-            { name: "Middle East Showcase", path: "/blog/middle-east-showcase" }
+            { name: "Middle East Showcase", path: "/blog/middle-east-door-exhibition-showcase" }
           ]),
           blogPostingSchema({
             headline,
             description: "JMR Habitat at HOMELIFE UAE (Dubai) and SAUDI ARABIA BDEXPO (Riyadh), December 2025: two 18 sqm booths, four entrance door systems, 200+ visitors per show, and a place on UAE developers' procurement lists.",
             image: "/assets/images/blog/middle-east-showcase/showcase-1.jpg",
-            path: "/blog/middle-east-showcase",
+            path: "/blog/middle-east-door-exhibition-showcase",
             articleSection: "Company News",
             datePublished: "2026-01-12"
           })
@@ -80,7 +80,7 @@ export default function MiddleEastShowcaseArticle() {
               <h2>Four door systems, and nothing decorative</h2>
 
               <p>
-                The lead design was <Link href="/door-designs/fusion-5843">Fusion #5843</Link>, a thermal break aluminum
+                The lead design was <Link href="/door-designs/fusion-5843-thermal-break-aluminum-door-with-sidelight">Fusion #5843</Link>, a thermal break aluminum
                 entrance with a glazed sidelite. It is built with a <strong>90 mm door leaf and 90 mm frame</strong>, and
                 double-leaf assemblies run to <strong>2280 × 3000 mm</strong>. Locking is a stainless steel multi-point
                 lock, with a fingerprint lock available on request. Its sidelite uses{" "}
@@ -141,7 +141,7 @@ export default function MiddleEastShowcaseArticle() {
               <p>
                 For everything behind these four systems — the <Link href="/daily">recent project deliveries</Link>, how
                 we <Link href="/about">manufacture</Link> to measured openings, and the{" "}
-                <Link href="/door-designs/j-4244">patterned-glass entrance designs</Link> in the same range — those pages
+                <Link href="/door-designs/j-4244-arched-aluminum-front-door-with-glass">patterned-glass entrance designs</Link> in the same range — those pages
                 carry the detail.
               </p>
             </div>

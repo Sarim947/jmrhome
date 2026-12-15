@@ -184,7 +184,7 @@ export default function SmartEntryDoorFuturePage() {
               />
               <p>
                 These two paths are not competing answers. They represent two different interpretations of smart access, solving the same problem with different priorities.
-               The same split shows up in mechanical hardware in <Link href="/blog/pivot-vs-traditional">pivot versus hinged hardware</Link>.</p>
+               The same split shows up in mechanical hardware in <Link href="/blog/pivot-door-vs-hinged-door">pivot versus hinged hardware</Link>.</p>
               <h3>Identity-Based Security</h3>
               <p><strong>Core question: "Who are you?"</strong> The system verifies the person directly through biological characteristics.</p>
               <p><strong>Advantages:</strong> Strong personal verification. Independent identity recognition. Best where security is the highest priority.</p>
@@ -217,7 +217,7 @@ export default function SmartEntryDoorFuturePage() {
               <h3>2. Digital Compatibility</h3>
               <p>
                 Future doors need smart lock compatibility, digital key support, and smart home ecosystem connection. The question is whether the door speaks the same language as the connected home. Matter&apos;s growth, from 600 certified products in 2022 to nearly 6,000 today, shows how quickly that language is spreading.
-               Finish matters here too: a <Link href="/door-designs/j-0555">matte anthracite entrance door</Link> hides cabling and readers better than a bright surface.</p>
+               Finish matters here too: a <Link href="/door-designs/j-0555-anthracite-aluminum-front-door-with-sidelight">matte anthracite entrance door</Link> hides cabling and readers better than a bright surface.</p>
               <h3>3. Long-Term Reliability</h3>
               <p>
                 A high-end entrance door outlives any single electronic component inside it. The locking electronics will be serviced or replaced during the door&apos;s life. That means the design must support replaceable components, local service, and a stable ecosystem that will not be abandoned after the first purchase.

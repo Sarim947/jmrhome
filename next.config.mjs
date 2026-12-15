@@ -82,7 +82,7 @@ const nextConfig = {
       },
       {
         source: "/products/neoclassical-2250",
-        destination: `${SITE}/products/steel-core-armored`,
+        destination: `${SITE}/products/steel-core-armored-doors`,
         permanent: true
       },
       {
@@ -101,7 +101,7 @@ const nextConfig = {
       },
       {
         source: "/products/pivot-prime-5893",
-        destination: `${SITE}/door-designs/pivot-prime-5893`,
+        destination: `${SITE}/door-designs/pivot-prime-5893-oversized-aluminum-pivot-front-door`,
         permanent: true
       },
 
@@ -120,6 +120,252 @@ const nextConfig = {
       {
         source: "/products/iron-ventilation-doors",
         destination: `${SITE}/products/ventilation-doors`,
+        permanent: true
+      },
+      // 2026-12-15 URL keyword renames: every slug carries door + type keyword (49, one-hop 308).
+      {
+        source: "/door-designs/fusion-5843",
+        destination: `${SITE}/door-designs/fusion-5843-thermal-break-aluminum-door-with-sidelight`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-0555",
+        destination: `${SITE}/door-designs/j-0555-anthracite-aluminum-front-door-with-sidelight`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-4244",
+        destination: `${SITE}/door-designs/j-4244-arched-aluminum-front-door-with-glass`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jt-02",
+        destination: `${SITE}/door-designs/jt-02-wood-grain-aluminum-front-door-with-sidelight`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-2009",
+        destination: `${SITE}/door-designs/j-2009-fluted-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-2002",
+        destination: `${SITE}/door-designs/j-2002-wood-grain-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-2006",
+        destination: `${SITE}/door-designs/j-2006-fluted-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-2007",
+        destination: `${SITE}/door-designs/j-2007-sandalwood-grain-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-2015",
+        destination: `${SITE}/door-designs/j-2015-patterned-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jmr-2662",
+        destination: `${SITE}/door-designs/jmr-2662-unequal-double-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jmr-2003",
+        destination: `${SITE}/door-designs/jmr-2003-steel-front-door-with-sculptural-pull`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jmr-2103",
+        destination: `${SITE}/door-designs/jmr-2103-two-tone-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jmr-2110",
+        destination: `${SITE}/door-designs/jmr-2110-steel-front-door-with-horizontal-pull`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-2008",
+        destination: `${SITE}/door-designs/j-2008-textured-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-2215",
+        destination: `${SITE}/door-designs/j-2215-flush-lock-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jmr-015",
+        destination: `${SITE}/door-designs/jmr-015-blue-grey-armored-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jmr-018",
+        destination: `${SITE}/door-designs/jmr-018-champagne-gold-steel-core-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jmr-3107",
+        destination: `${SITE}/door-designs/jmr-3107-steel-front-door-with-house-number`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-2055",
+        destination: `${SITE}/door-designs/j-2055-wood-grain-armored-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jmr-3610",
+        destination: `${SITE}/door-designs/jmr-3610-fluted-armored-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jmr-3618",
+        destination: `${SITE}/door-designs/jmr-3618-bronze-armored-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jmr-3670",
+        destination: `${SITE}/door-designs/jmr-3670-classic-panelled-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jmr-3672",
+        destination: `${SITE}/door-designs/jmr-3672-sage-green-classic-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/pivot-prime-5893",
+        destination: `${SITE}/door-designs/pivot-prime-5893-oversized-aluminum-pivot-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-5496",
+        destination: `${SITE}/door-designs/j-5496-oxidized-look-aluminum-pivot-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/arched-neoclassical-entry",
+        destination: `${SITE}/door-designs/arched-neoclassical-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jmr-5801",
+        destination: `${SITE}/door-designs/jmr-5801-geometric-double-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jmr-3701",
+        destination: `${SITE}/door-designs/jmr-3701-modern-steel-front-door-with-recessed-pull`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/pz-05",
+        destination: `${SITE}/door-designs/pz-05-modern-pivot-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jt-27",
+        destination: `${SITE}/door-designs/jt-27-steel-front-door-with-vertical-metallic-accent`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jt-6001",
+        destination: `${SITE}/door-designs/jt-6001-fluted-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jt-6002",
+        destination: `${SITE}/door-designs/jt-6002-patterned-panel-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jt-6003",
+        destination: `${SITE}/door-designs/jt-6003-wood-look-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jt-6004",
+        destination: `${SITE}/door-designs/jt-6004-steel-ventilation-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-2245",
+        destination: `${SITE}/door-designs/j-2245-steel-front-door-with-wood-look-panel`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-2218",
+        destination: `${SITE}/door-designs/j-2218-grey-steel-front-door-with-gold-fluted-accent`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-2211",
+        destination: `${SITE}/door-designs/j-2211-fluted-steel-front-door-with-copper-accent`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/mh-01",
+        destination: `${SITE}/door-designs/mh-01-modern-double-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/ht-01",
+        destination: `${SITE}/door-designs/ht-01-thermal-break-aluminum-front-door-with-glass`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/ht-02",
+        destination: `${SITE}/door-designs/ht-02-six-panel-thermal-break-aluminum-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jt-6005",
+        destination: `${SITE}/door-designs/jt-6005-classic-two-panel-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jt-6006",
+        destination: `${SITE}/door-designs/jt-6006-steel-front-door-with-fluted-accent`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jt-6007",
+        destination: `${SITE}/door-designs/jt-6007-steel-front-door-with-arched-molding`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/jt-6008",
+        destination: `${SITE}/door-designs/jt-6008-black-fluted-aluminum-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/ht-03",
+        destination: `${SITE}/door-designs/ht-03-thermal-break-aluminum-front-door-with-sidelight`,
+        permanent: true
+      },
+      {
+        source: "/products/essentials",
+        destination: `${SITE}/products/essential-entrance-doors`,
+        permanent: true
+      },
+      {
+        source: "/products/steel-core-armored",
+        destination: `${SITE}/products/steel-core-armored-doors`,
+        permanent: true
+      },
+      {
+        source: "/blog/pivot-vs-traditional",
+        destination: `${SITE}/blog/pivot-door-vs-hinged-door`,
+        permanent: true
+      },
+      {
+        source: "/blog/middle-east-showcase",
+        destination: `${SITE}/blog/middle-east-door-exhibition-showcase`,
         permanent: true
       },
       {

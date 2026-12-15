@@ -20,7 +20,7 @@ export const metadata = createPageMetadata({
 });
 
 const configurations = [
-  { title: "Steel Double Front Doors", text: "JMR-3670 offers black double front doors with classical panels and ring knockers. Its steel-core construction, leaf split and overall frame size are specified for the project.", href: "/door-designs/jmr-3670" },
+  { title: "Steel Double Front Doors", text: "JMR-3670 offers black double front doors with classical panels and ring knockers. Its steel-core construction, leaf split and overall frame size are specified for the project.", href: "/door-designs/jmr-3670-classic-panelled-steel-front-door" },
   { title: "Double Front Entry Doors", text: "Compare exterior front double doors with equal leaves or an unequal split. Confirm the active leaf, frame size and meeting detail for your entrance." },
   { title: "Unequal Double Doors", text: "A primary entrance door combined with a narrower secondary leaf for project-specific openings." },
   { title: "Double Front Doors with Glass", text: "Glass double front doors can be custom made for your project. Confirm the glazing position, glass build-up and overall frame dimensions on the approved drawing.", href: "/products/front-doors-with-glass" }
@@ -36,7 +36,7 @@ const customizations = [
 ];
 
 const catalogImages = {
-  "jmr-5801": "/assets/images/products/jmr-5801/card-01-jmr-5801-studio.webp"
+  "jmr-5801-geometric-double-steel-front-door": "/assets/images/products/jmr-5801/card-01-jmr-5801-studio.webp"
 };
 
 const designs = doorDesigns

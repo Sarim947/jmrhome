@@ -52,21 +52,21 @@ const references = [
     img: "/assets/images/products/hires/arched-neoclassical.webp",
     alt: "Cream lacquered steel arched entrance door with brass detailing",
     desc: "Arched townhouse entrance delivered for a Paris residential project.",
-    href: "/door-designs/arched-neoclassical-entry"
+    href: "/door-designs/arched-neoclassical-steel-front-door"
   },
   {
     name: "Arched Aluminum Door with Patterned Glass",
     img: "/assets/images/products/hires/j-4244.webp",
     alt: "Custom aluminum arched entrance door with patterned glass",
     desc: "True arched head, patterned glazing in the leaf, and a matte black non-thermal aluminum frame; no sidelight.",
-    href: "/door-designs/j-4244"
+    href: "/door-designs/j-4244-arched-aluminum-front-door-with-glass"
   },
   {
     name: "Steel-Core Arched Collection",
     img: "/assets/images/products/British panel door.jpg",
     alt: "Steel entrance door with tiered moldings in deep blue satin lacquer",
     desc: "Moulded panels and recessed detailing adapted to curved openings.",
-    href: "/products/steel-core-armored"
+    href: "/products/steel-core-armored-doors"
   }
 ];
 
@@ -109,7 +109,7 @@ const faqJsonLd = {
 };
 
 const hasCategory = productCategories.some((category) => category.href === "/products/arched-front-doors");
-const relatedDesign = doorDesigns.find((design) => design.slug === "j-4244");
+const relatedDesign = doorDesigns.find((design) => design.slug === "j-4244-arched-aluminum-front-door-with-glass");
 
 export default function ArchedFrontDoorsPage() {
   return (

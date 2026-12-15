@@ -18,7 +18,7 @@ export const metadata = createPageMetadata({
   path: "/products/thermal-break-aluminum-doors"
 });
 
-const designOrder = ["ht-01", "ht-02", "ht-03"];
+const designOrder = ["ht-01-thermal-break-aluminum-front-door-with-glass", "ht-02-six-panel-thermal-break-aluminum-front-door", "ht-03-thermal-break-aluminum-front-door-with-sidelight"];
 const designs = designOrder
   .map((slug) => doorDesigns.find((design) => design.slug === slug))
   .filter(Boolean)

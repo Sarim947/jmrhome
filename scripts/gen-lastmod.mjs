@@ -5,7 +5,7 @@
  * 文件名级 git 时间会把同文件下所有条目压成同一个日期（等于假信号），
  * 所以这里按「条目」取时间：用 git blame 定位每个条目自己的行区间，取区间内最新的提交日期。
  *
- * 输出：lib/generated/lastmod.json  ->  { "/products/essentials": "2026-10-27", ... }
+ * 输出：lib/generated/lastmod.json  ->  { "/products/essential-entrance-doors": "2026-10-27", ... }
  *
  * 失败时（无 git、浅克隆拉不深）不阻断构建：保留仓库里已提交的 json。
  */

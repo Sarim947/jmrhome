@@ -50,13 +50,13 @@ export default async function DoorDesignPage({ params }) {
   const { slug } = await params;
   // Retired duplicate: retain inbound links to the user-confirmed model.
   const retiredDesigns = {
-    "jdh-01": "j-2008",
-    "jdh-02": "j-2215",
-    "jmr-3358": "j-2055",
-    "jmr-2105": "j-2015",
-    "classic-3670": "jmr-3670",
-    "moonlight-3610": "jmr-3610",
-    "hybrid-2103": "jmr-2103"
+    "jdh-01": "j-2008-textured-steel-front-door",
+    "jdh-02": "j-2215-flush-lock-steel-front-door",
+    "jmr-3358": "j-2055-wood-grain-armored-steel-front-door",
+    "jmr-2105": "j-2015-patterned-steel-front-door",
+    "classic-3670": "jmr-3670-classic-panelled-steel-front-door",
+    "moonlight-3610": "jmr-3610-fluted-armored-steel-front-door",
+    "hybrid-2103": "jmr-2103-two-tone-steel-front-door"
   };
   if (Object.hasOwn(retiredDesigns, slug)) {
     permanentRedirect(`/door-designs/${retiredDesigns[slug]}`);
@@ -79,9 +79,9 @@ export default async function DoorDesignPage({ params }) {
     )
   ].slice(0, 3);
   const comparisonSlugs = {
-    "ht-01": ["ht-02", "jt-6008", "j-0555"],
-    "jt-6005": ["jt-6006", "jt-6007", "j-2245"],
-    "jmr-5801": ["mh-01", "jmr-2662", "jmr-3670"]
+    "ht-01-thermal-break-aluminum-front-door-with-glass": ["ht-02-six-panel-thermal-break-aluminum-front-door", "jt-6008-black-fluted-aluminum-front-door", "j-0555-anthracite-aluminum-front-door-with-sidelight"],
+    "jt-6005-classic-two-panel-steel-front-door": ["jt-6006-steel-front-door-with-fluted-accent", "jt-6007-steel-front-door-with-arched-molding", "j-2245-steel-front-door-with-wood-look-panel"],
+    "jmr-5801-geometric-double-steel-front-door": ["mh-01-modern-double-steel-front-door", "jmr-2662-unequal-double-steel-front-door", "jmr-3670-classic-panelled-steel-front-door"]
   };
   const displayedRelated = comparisonSlugs[design.slug]
     ? comparisonSlugs[design.slug].map((slug) => doorDesigns.find((item) => item.slug === slug)).filter(Boolean)
@@ -199,7 +199,7 @@ export default async function DoorDesignPage({ params }) {
 
         {story ? <ProductDetailStory story={story} /> : null}
 
-        {design.slug === "j-4244" ? <GlassTextureGallery /> : null}
+        {design.slug === "j-4244-arched-aluminum-front-door-with-glass" ? <GlassTextureGallery /> : null}
 
         {highlights.length ? (
           <section className={styles.section}>

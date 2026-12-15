@@ -4,7 +4,7 @@ import styles from "@/components/DoorGuideArticle.module.css";
 import {createPageMetadata} from "@/lib/metadata";
 const title="Pivot Door vs Hinged Door: Pros, Cons and Cost";
 const description="What is a pivot door? Compare its offset axis, clear passage, swing space, installation and cost factors with a side-hinged front door.";
-const path="/blog/pivot-vs-traditional";
+const path="/blog/pivot-door-vs-hinged-door";
 export const metadata=createPageMetadata({title,description,path,image:"/assets/images/blog/pivot-hero.jpg",openGraph:{type:"article"}});
 export default function Page(){return <DoorGuideArticle {...{title,description,path}} published="2026-04-01" image="/assets/images/blog/pivot-hero.jpg">
 <p>A pivot door turns around a vertical axis supported at the bottom and located at the top of the leaf. A side-hinged door turns at hinges attached along one edge of the frame. The difference changes the opening geometry; it does not, by itself, establish better insulation, security or weather performance.</p>
@@ -31,5 +31,5 @@ export default function Page(){return <DoorGuideArticle {...{title,description,p
 <p>Compare quotations for the same overall frame size, leaf construction, finish, glass layout and hardware. Packing, transport, local handling, installation and structural preparation can change the total project cost. Ask whether each item is included. There is no useful universal price premium without defining that scope.</p>
 <h2>Questions to resolve before ordering</h2>
 <ul><li>What are the rough opening, finished floor level and wall depth?</li><li>Where is the pivot axis, and what clear passage is required?</li><li>What opens into each side of the entrance?</li><li>Which hardware and structural connections are proposed?</li><li>Which thermal, weather or other performance requirements need documented confirmation?</li></ul>
-<p><Link href="/blog/how-to-measure-an-entry-door">Prepare a measured opening sketch</Link>, compare <Link href="/door-designs/j-5496">J-5496</Link> and <Link href="/door-designs/pivot-prime-5893">Pivot Prime 5893</Link>, then use the selected product’s inquiry button to send its model with your dimensions and project country.</p>
+<p><Link href="/blog/how-to-measure-an-entry-door">Prepare a measured opening sketch</Link>, compare <Link href="/door-designs/j-5496-oxidized-look-aluminum-pivot-front-door">J-5496</Link> and <Link href="/door-designs/pivot-prime-5893-oversized-aluminum-pivot-front-door">Pivot Prime 5893</Link>, then use the selected product’s inquiry button to send its model with your dimensions and project country.</p>
 </DoorGuideArticle>}
