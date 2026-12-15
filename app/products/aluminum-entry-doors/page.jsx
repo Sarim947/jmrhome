@@ -9,6 +9,7 @@ import shared from "../products.module.css";
 import styles from "./page.module.css";
 import { sizeAttrs } from "@/lib/imageSizes";
 import JsonLd from "@/components/JsonLd";
+import YouTubeVideoSection from "@/components/YouTubeVideoSection";
 import { breadcrumbSchema, collectionServiceSchema, faqPageSchema } from "@/lib/schema";
 
 export const metadata = createPageMetadata({
@@ -128,6 +129,8 @@ export default function AluminumEntryDoorsPage() {
             </div>
           </div>
         </section>
+
+        <YouTubeVideoSection slug="aluminum-entry-doors" />
 
         {/* SECTION 3 — Customization */}
         <section className={styles.sectionCompact}>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import DoorGuideArticle,{GuideFigure} from "@/components/DoorGuideArticle";
 import styles from "@/components/DoorGuideArticle.module.css";
+import YouTubeVideoSection from "@/components/YouTubeVideoSection";
 import {createPageMetadata} from "@/lib/metadata";
 const title="What Is a Thermal Break Door? Condensation, U-Value & Cold Climates";
 const description="A thermal break door uses an insulating strip inside the metal profile to slow heat loss, keep inner surfaces warmer and reduce condensation risk.";
@@ -14,6 +15,7 @@ export default function Page(){return <DoorGuideArticle {...{title,description,p
 <div className={styles.tableWrap}><table><thead><tr><th>Feature</th><th>Non-thermal-break aluminum door</th><th>Thermal break aluminum door</th></tr></thead><tbody><tr><td>Profile construction</td><td>One continuous metal section</td><td>Inner and outer metal sections joined by an insulating strip</td></tr><tr><td>Heat transfer</td><td>Metal conducts heat directly through the profile</td><td>The strip slows heat flow through the frame and leaf edges</td></tr><tr><td>Inside surface temperature</td><td>Colder in winter, warmer in summer</td><td>Closer to room temperature</td></tr><tr><td>Condensation risk</td><td>Higher on the frame in cold, humid interiors</td><td>Lower, because the inner surface stays warmer</td></tr><tr><td>Best suited to</td><td>Mild climates, sheltered entrances</td><td>Cold climates, heated homes, large glazed doors</td></tr></tbody></table></div>
 <h2>Why metal needs a thermal break</h2>
 <p>Aluminum is strong, stable and corrosion-resistant, which is why it suits large custom entrance doors. Its weakness is thermal conductivity: metal moves heat quickly. Without a break, the whole profile acts like a fin connecting indoor and outdoor air. The result is not only heat loss around the edges of the door, but also a cold inner frame surface in winter. A thermal break does not make the door itself thicker in appearance; it changes how the profile is assembled so the two faces are no longer one continuous piece of metal.</p>
+<YouTubeVideoSection slug="what-is-a-thermal-break-door" variant="article"/>
 <h2>Condensation: the visible symptom</h2>
 <p>Condensation forms when warm, humid indoor air touches a surface colder than the dew point. On a non-thermal-break door in a cold climate, the frame and the edges of the leaf are often the coldest surfaces in the hall, so moisture appears there first. Over time, repeated condensation can stain surrounding finishes and keep seals and hardware damp. By keeping the inner profile surface warmer, a thermal break reduces how often that surface drops below the dew point. It does not remove humidity from the room, so ventilation and indoor moisture still matter, but it removes the cold bridge that makes the door frame the weak point.</p>
 <h2>U-value: how the whole door is judged</h2>
