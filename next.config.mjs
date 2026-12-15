@@ -116,6 +116,12 @@ const nextConfig = {
         destination: `${SITE}/products/aluminum-entry-doors`,
         permanent: true
       },
+      // Ventilation doors category renamed (was iron-ventilation-doors).
+      {
+        source: "/products/iron-ventilation-doors",
+        destination: `${SITE}/products/ventilation-doors`,
+        permanent: true
+      },
       {
         source: "/thermal-break",
         destination: `${SITE}/products/thermal-break-aluminum-doors`,
