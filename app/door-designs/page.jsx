@@ -23,7 +23,10 @@ export const metadata = createPageMetadata({
  * editing when the range changes.
  */
 const indexImages = {
-  "jt-6005-classic-two-panel-steel-front-door": { src: "/assets/images/products/jt-6005/index-jt-6005-white-cropped.webp", w: 726, h: 1600 }
+  "jt-6005-classic-two-panel-steel-front-door": { src: "/assets/images/products/jt-6005/index-jt-6005-white-cropped.webp", w: 726, h: 1600 },
+  // Original single-door product view, as on this index before the grey
+  // studio card was introduced for the pivot category page.
+  "pz-05-modern-pivot-front-door": { src: "/assets/images/products/pz-05/product-view.webp", alt: "PZ-05 radial-pattern pivot entrance door, single leaf" }
 };
 
 export default function DoorDesignsIndexPage() {
@@ -32,7 +35,16 @@ export default function DoorDesignsIndexPage() {
     // A shared model number or similar silhouette does not establish that two
     // products have the same finish, hardware or material. Use only this
     // design's own cutout; otherwise retain its published source photograph.
-    const cutout = candidate?.src === `/assets/images/products/cutouts/${design.slug}.webp`
+    // Slugs now carry door keywords after the model code (pz-05-modern-...)
+    // while cutout files keep the model code alone (pz-05.webp), so ownership
+    // is the model-code prefix, not full-slug equality. The arched design is
+    // the one model whose cutout file kept its pre-rename name.
+    const cutoutFile = candidate?.src.split("/").pop()?.replace(/\.webp$/, "");
+    const cutout = candidate && cutoutFile &&
+      (design.slug === cutoutFile ||
+        design.slug.startsWith(`${cutoutFile}-`) ||
+        (design.slug === "arched-neoclassical-steel-front-door" &&
+          cutoutFile === "arched-neoclassical-entry"))
       ? candidate
       : null;
     const indexImage = indexImages[design.slug] ?? cutout;
@@ -51,7 +63,7 @@ export default function DoorDesignsIndexPage() {
       // "Jmr-2003" and "Fusion #5843" styles, so the normalised model is used.
       model: meta?.model ?? design.name,
       keywords: meta?.keywords ?? [],
-      altText: design.altText,
+      altText: indexImage?.alt ?? design.altText,
       href: `/door-designs/${design.slug}`
     };
   });
