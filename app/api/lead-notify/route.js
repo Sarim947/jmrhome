@@ -10,16 +10,6 @@ export async function POST(request) {
     const supabaseUrl = process.env.SUPABASE_URL;
     const supabaseAnonKey = process.env.SUPABASE_ANON_KEY;
 
-    if (!supabaseUrl || !supabaseAnonKey) {
-      return Response.json(
-        {
-          success: false,
-          error: "Inquiry system is not configured. Please contact us by WhatsApp or email."
-        },
-        { status: 500 }
-      );
-    }
-
     if (!process.env.RESEND_API_KEY) {
       return Response.json(
         {
@@ -52,28 +42,32 @@ export async function POST(request) {
       ? lead.files.map((file) => file.url).filter(Boolean)
       : [];
 
-    // 1) Persist the lead to Supabase before sending any email.
-    const supabase = createClient(supabaseUrl, supabaseAnonKey);
-    const { error: insertError } = await supabase.from("leads").insert({
-      country: lead.country || null,
-      project_type: lead.project_type || null,
-      email: isEmail(email) ? email : null,
-      whatsapp: whatsapp || null,
-      message: lead.message || null,
-      file_urls: fileUrls,
-      source,
-      lead_score: "unrated"
-    });
-
-    if (insertError) {
-      console.error("Supabase insert error:", insertError);
-      return Response.json(
-        {
-          success: false,
-          error: "Failed to save inquiry. Please try again or contact us by WhatsApp."
-        },
-        { status: 500 }
-      );
+    // 1) Persist the lead to Supabase (best effort). A database failure
+    // must never lose the inquiry: the email notification below is the
+    // primary delivery path.
+    if (supabaseUrl && supabaseAnonKey) {
+      try {
+        const supabase = createClient(supabaseUrl, supabaseAnonKey);
+        const insertPromise = supabase.from("leads").insert({
+          country: lead.country || null,
+          project_type: lead.project_type || null,
+          email: isEmail(email) ? email : null,
+          whatsapp: whatsapp || null,
+          message: lead.message || null,
+          file_urls: fileUrls,
+          source,
+          lead_score: "unrated"
+        });
+        const timeoutPromise = new Promise((resolve) =>
+          setTimeout(() => resolve({ error: new Error("Supabase insert timed out") }), 5000)
+        );
+        const { error: insertError } = await Promise.race([insertPromise, timeoutPromise]);
+        if (insertError) {
+          console.error("Supabase insert error (continuing to email):", insertError);
+        }
+      } catch (insertError) {
+        console.error("Supabase insert failed (continuing to email):", insertError);
+      }
     }
 
     // 2) Send the notification email.
@@ -102,6 +96,7 @@ export async function POST(request) {
     const result = await resend.emails.send({
       from: "JMR HABITAT Leads <leads@jmrhabitat.com>",
       to: "luuhuan018@gmail.com",
+      replyTo: isEmail(email) ? email : undefined,
 
       subject: `New Project Inquiry - ${lead.project_type || "Website Lead"}`,
 

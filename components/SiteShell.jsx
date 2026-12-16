@@ -164,9 +164,14 @@ export default function SiteShell({ children }) {
             </a>
           </div>
           <div className="contact-email-area">
-            <span>
+            <button
+              type="button"
+              className="footer-email-link"
+              onClick={() => setContactOpen(true)}
+              aria-label="Email JMR Habitat at info@jmrhabitat.com"
+            >
               <i className="fas fa-envelope" /> info@jmrhabitat.com
-            </span>
+            </button>
             <button onClick={() => setContactOpen(true)}>Send message</button>
           </div>
           <p>
