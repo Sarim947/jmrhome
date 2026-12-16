@@ -95,7 +95,8 @@ export async function POST(request) {
 
     const result = await resend.emails.send({
       from: "JMR HABITAT Leads <leads@jmrhabitat.com>",
-      to: "info@jmrhabitat.com",
+      // Temporary dual-send until info@ delivery is verified; remove the Gmail address then.
+      to: ["info@jmrhabitat.com", "luuhuan018@gmail.com"],
       replyTo: isEmail(email) ? email : undefined,
 
       subject: `New Project Inquiry - ${lead.project_type || "Website Lead"}`,
