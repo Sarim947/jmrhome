@@ -134,6 +134,21 @@
   padding-top: 1.5rem;
 }
 
+.capabilityImage {
+  border-radius: 16px;
+  overflow: hidden;
+  background: #f3f4f6;
+  margin-bottom: 1.5rem;
+}
+
+.capabilityImage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
 .capabilityNumber {
   display: block;
   color: #9ca3af;

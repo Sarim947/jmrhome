@@ -24,9 +24,27 @@ const customFeatures = [
 ];
 
 const capabilities = [
-  { number: "01", title: "Residential", text: "Custom entrance doors for private homes, villas and residential projects." },
-  { number: "02", title: "Commercial", text: "Entrance systems for commercial and multi-family projects." },
-  { number: "03", title: "Oversized", text: "Large-format entrance doors engineered around project dimensions." }
+  {
+    number: "01",
+    title: "Residential",
+    text: "Custom entrance doors for private homes, villas and residential projects.",
+    image: "/assets/images/products/residential-custom-entrance-door-project.webp",
+    alt: "Residential custom entrance door with ventilation panel at a private home"
+  },
+  {
+    number: "02",
+    title: "Commercial",
+    text: "Entrance systems for commercial and multi-family projects.",
+    image: "/assets/images/products/commercial-fire-rated-entrance-door-project.webp",
+    alt: "Commercial fire-rated double entrance doors in a building lobby"
+  },
+  {
+    number: "03",
+    title: "Oversized",
+    text: "Large-format entrance doors engineered around project dimensions.",
+    image: "/assets/images/products/oversized-custom-entrance-door-project.webp",
+    alt: "Oversized custom entrance door with sidelight at an architectural project"
+  }
 ];
 
 export default function ProductsPage() {
@@ -125,6 +143,9 @@ export default function ProductsPage() {
             <div className={styles.capabilityGrid}>
               {capabilities.map((item) => (
                 <div className={styles.capability} key={item.number}>
+                  <div className={styles.capabilityImage}>
+                    <img width={1200} height={900} src={item.image} alt={item.alt} loading="lazy" />
+                  </div>
                   <span className={styles.capabilityNumber}>{item.number}</span>
                   <h3>{item.title}</h3>
                   <p>{item.text}</p>
