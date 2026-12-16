@@ -95,7 +95,7 @@ export async function POST(request) {
 
     const result = await resend.emails.send({
       from: "JMR HABITAT Leads <leads@jmrhabitat.com>",
-      to: process.env.LEAD_NOTIFICATION_EMAIL || "info@jmrhabitat.com",
+      to: "info@jmrhabitat.com",
       replyTo: isEmail(email) ? email : undefined,
 
       subject: `New Project Inquiry - ${lead.project_type || "Website Lead"}`,
