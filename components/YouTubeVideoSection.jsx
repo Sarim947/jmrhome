@@ -43,7 +43,7 @@ function videoObjectSchema(video) {
     name: video.title,
     description: video.description,
     thumbnailUrl: `https://i.ytimg.com/vi/${video.videoId}/hqdefault.jpg`,
-    uploadDate: "2026-12-13",
+    uploadDate: "2026-12-13T00:00:00+08:00",
     embedUrl: `https://www.youtube-nocookie.com/embed/${video.videoId}`,
     contentUrl: `https://www.youtube.com/watch?v=${video.videoId}`
   };
