@@ -135,6 +135,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       images: imageEntries([
         "/assets/images/products/pz-02/pz-02-modern-black-aluminum-pivot-front-door.webp",
         "/assets/images/products/jt-6008/studio-v1.webp",
+        "/assets/images/products/hires/j-0555.webp",
+        "/assets/images/products/ht-03/studio-v1.webp",
+        "/assets/images/products/hires/j-4244.webp",
         "/assets/images/products/armored/jmr3670.jpg"
       ])
     }

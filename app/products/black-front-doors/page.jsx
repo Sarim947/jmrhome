@@ -28,11 +28,38 @@ const models = [
   {
     href: "/door-designs/jt-6008-black-fluted-aluminum-front-door",
     src: "/assets/images/products/jt-6008/studio-v1.webp",
-    alt: "JT-6008 black front door with curved fluted grooves and light marble-look accent, grey studio view",
-    title: "JT-6008 black fluted front door",
-    tags: "black front door, black fluted door, modern black entry door",
-    name: "JT-6008 Black Fluted Front Door",
-    desc: "Curved black fluting wraps a light marble-look accent, giving this black door a sculptural, contemporary face."
+    alt: "JT-6008 black aluminum front door with curved fluted grooves and light marble-look accent, grey studio view",
+    title: "JT-6008 black fluted aluminum front door",
+    tags: "black front door, black aluminum front door, black fluted door, modern black entry door",
+    name: "JT-6008 Black Fluted Aluminum Front Door",
+    desc: "Curved black fluting wraps a light marble-look accent on this aluminum door, giving it a sculptural, contemporary face."
+  },
+  {
+    href: "/door-designs/j-0555-anthracite-aluminum-front-door-with-sidelight",
+    src: "/assets/images/products/hires/j-0555.webp",
+    alt: "J-0555 black aluminum front door with diagonal grooves, glass sidelights and long gold pull, studio view",
+    title: "J-0555 black aluminum front door with glass sidelights",
+    tags: "black front door, black aluminum front door, black door with sidelights, black glass front door, modern black entry door",
+    name: "J-0555 Black Aluminum Front Door with Sidelights",
+    desc: "A dark anthracite-black aluminum leaf with diagonal grooves, framed by two glass sidelights and a long gold-tone pull."
+  },
+  {
+    href: "/door-designs/ht-03-thermal-break-aluminum-front-door-with-sidelight",
+    src: "/assets/images/products/ht-03/studio-v1.webp",
+    alt: "HT-03 black thermal break aluminum front door with fixed glass sidelight and gold recessed pull band, grey studio view",
+    title: "HT-03 black thermal break front door with sidelight",
+    tags: "black front door, black thermal break door, black door with sidelight, black glass front door, insulated black entry door",
+    name: "HT-03 Black Thermal-Break Front Door with Sidelight",
+    desc: "A dark fluted thermal-break aluminum leaf with a fixed glass sidelight, gold-tone recessed pull band and smart lock."
+  },
+  {
+    href: "/door-designs/j-4244-arched-aluminum-front-door-with-glass",
+    src: "/assets/images/products/hires/j-4244.webp",
+    alt: "J-4244 black arched aluminum double front door with textured glass lites and panelled lower leaves, grey studio view",
+    title: "J-4244 black arched double front door with glass",
+    tags: "black front door, black arched front door, black double doors, black glass front door, black aluminum front door",
+    name: "J-4244 Black Arched Double Front Door with Glass",
+    desc: "A full-arch black aluminum double door with divided textured-look glass lites above classic panelled lower leaves."
   },
   {
     href: "/door-designs/jmr-3670-classic-panelled-steel-front-door",
@@ -48,7 +75,7 @@ const models = [
 const stylesList = [
   {
     label: "Modern black front doors",
-    text: "Flat matte faces, minimal hardware and strong lines. Start with the PZ-02 black pivot leaf or browse the modern aluminum range for the same language in hinged doors.",
+    text: "Flat matte faces, minimal hardware and strong lines. Start with the PZ-02 black pivot leaf, the fluted JT-6008 aluminum door or the diagonal-grooved J-0555 with sidelights.",
     href: "/products/modern-aluminum-front-doors",
     link: "modern front doors and aluminum entry doors"
   },
@@ -66,13 +93,13 @@ const stylesList = [
   },
   {
     label: "Black front door with glass",
-    text: "Black doors with glass lites or sidelights bring daylight to the hall while keeping the dark exterior face. Glass type, lite layout and finish are confirmed on the project drawing.",
+    text: "Yes — black-framed glass and sidelight configurations can be made, as shown by J-0555, HT-03 and the arched J-4244. They bring daylight to the hall while keeping the dark exterior face; glass type and lite layout are confirmed on the project drawing.",
     href: "/products/front-doors-with-glass-and-sidelights",
     link: "front doors with glass and sidelights"
   },
   {
     label: "Black double doors",
-    text: "Equal or unequal black double doors for wide entrances, including the panelled JMR-3670 in a double assembly.",
+    text: "Equal or unequal black double doors for wide entrances, including the arched glazed J-4244 and the panelled JMR-3670 in a double assembly.",
     href: "/products/double-entry-doors",
     link: "double entry doors"
   }
@@ -83,7 +110,7 @@ const faqs = [
   { question: "Do black doors fade or get hot in the sun?", answer: "A black door front absorbs more solar heat than a pale one, and dark finishes show dust and fading sooner on an unshaded facade. Powder coating is the standard finish here; for a hot, sun-facing entrance consider a covered porch, a thermal-break construction, or a dark charcoal instead of pure black. See our guide on whether metal front doors get hot in summer." },
   { question: "Can I order a black front door in a custom size?", answer: "Yes. Black front doors are made to measured project dimensions — send the structural opening width and height, wall depth and preferred configuration. Common reference sizes such as 36x80 in can be used as a starting point, and the final size is confirmed on the drawing before production." },
   { question: "Black steel or black aluminum front door — which should I choose?", answer: "Black steel doors suit classic panelled designs and steel-core security constructions. Black aluminum doors suit flat modern faces, fluted patterns and large pivot leaves. The right choice follows the design, size and hardware rather than the colour, which is available on both." },
-  { question: "Can a black door have glass or sidelights?", answer: "Yes. A black glass front door can use glass lites in the leaf or fixed sidelights beside it. Glass type — tempered, Low-E, frosted or laminated — and the lite layout are confirmed for the project before production." },
+  { question: "Can a black door have glass or sidelights?", answer: "Yes. Black-framed glass configurations can be made: a black glass front door can use glass lites in the leaf or fixed sidelights beside it, with the leaf and frame finished black. Glass type — tempered, Low-E, frosted or laminated — and the lite layout are confirmed for the project before production."  },
   { question: "How long does a black entry door take to make?", answer: "Choosing black from the colour card does not change the schedule: samples take about 25 days excluding transport, and production is typically 30–45 days from deposit and drawing sign-off. A customer-specified special finish can affect lead time." }
 ];
 
@@ -99,7 +126,7 @@ export default function BlackFrontDoorsPage() {
         faqPageSchema(faqs),
         itemListSchema({
           name: "Black Front Door Designs",
-          description: "Black front door designs in steel and aluminum: modern black pivot, black fluted and classic black steel doors.",
+          description: "Black front door designs in steel and aluminum: modern black pivot, black fluted aluminum, black doors with glass sidelights, black arched double doors and classic black steel doors.",
           items: models.map((model) => ({ name: model.name, url: model.href }))
         }),
         collectionServiceSchema({
