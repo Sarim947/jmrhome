@@ -33,7 +33,7 @@ const specifications = [
   { label: "Door Leaf", text: "3-3/4 in (95 mm) thick aluminum door leaf; non-thermally broken construction." },
   { label: "Aluminum Frame", text: "3-3/4 in (95 mm) deep aluminum profile with 0.080 in (2.0 mm) wall thickness; non-thermally broken construction." },
   { label: "Door Weight", text: "Approximately 660–1,100 lb (300–500 kg), depending on door dimensions, construction and selected pivot hardware." },
-  { label: "Pivot Hardware", text: "Olang PL-01 offset pivot system; optional FritsJurgens System M+ selected according to door size and weight." },
+  { label: "Pivot Hardware", text: "MSTI Italian Shaft System, FritsJurgens System M+ or MENDOCK PL-01 by Olang, selected according to finished leaf size and weight." },
   { label: "Panel Materials", text: "Aluminum panel or sintered stone panel; a concealed ballistic steel plate can be incorporated when specified." },
   { label: "Glass Options", text: "Tempered, Low-E, frosted, ice-patterned, laminated or insulated glass. Thickness and configuration are engineered for the project." },
   { label: "Pivot Adjustment", text: "The pivot axis can be positioned for the design. The detachable mechanism permits fine vertical and horizontal adjustment after installation." }
@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     question: "Which pivot hardware systems are available?",
-    answer: "Olang PL-01 offset pivot hardware is available as the standard option. FritsJurgens System M+ can be specified as an upgrade and is selected according to the finished door dimensions and weight."
+    answer: "Three pivot hardware families are available: the MSTI Italian Shaft System, FritsJurgens System M+ from the Netherlands, and the MENDOCK PL-01 offset pivot system by Olang. The system and class are selected according to the finished door dimensions and weight."
   },
   {
     question: "Can the pivot position be adjusted?",
@@ -103,7 +103,7 @@ export default function PivotDoorsPage() {
                   Custom pivot doors for modern front entrances, in custom sizes up to 2440 × 3550 mm overall frame dimensions.
                   Aluminum construction, panel finishes and pivot hardware are reviewed for your opening.
                 </p>
-                <p className={styles.heroAux}>Custom sizes · Aluminum systems · Olang or FritsJurgens hardware · Custom glass</p>
+                <p className={styles.heroAux}>Custom sizes · Aluminum systems · MSTI, FritsJurgens or Olang pivot hardware · Custom glass</p>
                 <div className={shared.ctaActions}>
                   <Link href="/inquiry" className={`${shared.button} ${shared.buttonPrimary}`}>
                     Send Your Dimensions
@@ -118,6 +118,42 @@ export default function PivotDoorsPage() {
         </section>
 
         <SeriesEditorial series="pivot-doors" part="anatomy" />
+        <section className={styles.sectionTight}>
+          <div className="container">
+            <span className={shared.eyebrow}>Pivot Hardware</span>
+            <h2 className={shared.heading}>Pivot Hinge Hardware We Specify</h2>
+            <div className={styles.hardwareGrid}>
+              <figure className={styles.hardwareCard}>
+                <img className={styles.hardwareImage} width={1200} height={900} src="/assets/images/products/pivot-doors/msti-italian-shaft-system-pivot-hinge-hardware-pivot-front-door.webp" alt="MSTI Italian Shaft System pivot hinge hardware for a pivot front door" title="MSTI Italian Shaft System pivot hinge hardware" data-tags="MSTI Italian Shaft System, pivot hinge, pivot hardware, pivot front door, pivot entry door, concealed pivot, JMR Habitat" loading="lazy" decoding="async" />
+                <figcaption>
+                  <h3>MSTI Italian Shaft System</h3>
+                  <p>Pivot hardware specified by finished leaf weight and width.</p>
+                </figcaption>
+              </figure>
+              <figure className={styles.hardwareCard}>
+                <img className={styles.hardwareImage} width={600} height={600} src="/assets/images/products/pivot-doors/fritsjurgens-system-m-plus-pivot-hinge-hardware-pivot-front-door.webp" alt="FritsJurgens System M+ pivot hinge hardware for a pivot front door" title="FritsJurgens System M+ pivot hinge hardware" data-tags="FritsJurgens System M+, pivot hinge, pivot hardware, pivot front door, pivot entry door, concealed pivot hinge, Netherlands, JMR Habitat" loading="lazy" decoding="async" />
+                <figcaption>
+                  <h3>FritsJurgens System M+</h3>
+                  <p>Concealed pivot hinge from the Netherlands, classes up to 500 kg, matched to leaf width.</p>
+                </figcaption>
+              </figure>
+              <figure className={styles.hardwareCard}>
+                <img className={styles.hardwareImage} width={1200} height={728} src="/assets/images/products/pivot-doors/mendock-pl-01-olang-pivot-hinge-hardware-pivot-front-door.webp" alt="MENDOCK PL-01 Olang pivot hinge hardware for a pivot front door" title="MENDOCK PL-01 Olang pivot hinge hardware" data-tags="MENDOCK PL-01, Olang pivot hardware, pivot hinge, pivot front door, pivot entry door, offset pivot system, JMR Habitat" loading="lazy" decoding="async" />
+                <figcaption>
+                  <h3>MENDOCK PL-01 by Olang</h3>
+                  <p>Offset pivot system, selected to the finished leaf size and weight.</p>
+                </figcaption>
+              </figure>
+            </div>
+            <p className={shared.helper}>
+              Hardware class is the biggest single cost step on a heavy leaf — see{" "}
+              <Link href="/blog/pivot-entry-door-cost-factors" className={shared.inlineLink}>
+                pivot entry door cost factors: hardware, weight and glass
+              </Link>
+              .
+            </p>
+          </div>
+        </section>
         <section className={styles.sectionTight}>
           <div className="container">
             <span className={shared.eyebrow}>Configurations</span>

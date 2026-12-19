@@ -142,7 +142,32 @@
   line-height: 1.5;
 }
 
+/* Pivot hinge hardware cards — contain so hardware is never cropped */
+.hardwareGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+.hardwareCard { margin: 0; min-width: 0; }
+.hardwareImage {
+  height: auto;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: 16px;
+  display: block;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+}
+.hardwareCard h3 { margin: 1rem 0 0.35rem; font-size: 1rem; font-weight: 600; color: #111827; }
+.hardwareCard p { margin: 0; color: #6b7280; font-size: 0.95rem; line-height: 1.5; }
+
 @media (max-width: 768px) {
+  .hardwareGrid {
+    grid-template-columns: 1fr;
+  }
+
   .trioGrid {
     grid-template-columns: 1fr;
     gap: 2rem;
