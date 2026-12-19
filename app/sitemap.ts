@@ -52,6 +52,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     images: path === "/inspiration" ? imageEntries(inspirationImages.map((item) => item.src)) : undefined
   }));
 
+  const legalRoutes: MetadataRoute.Sitemap = [
+    "/privacy-policy",
+    "/terms-of-service",
+    "/disclaimer",
+    "/refund-policy"
+  ].map((path) => ({
+    url: absoluteUrl(path),
+    lastModified: lastModifiedFor(path),
+    changeFrequency: "yearly" as const,
+    priority: 0.3
+  }));
+
   const productCategoryRoutes: MetadataRoute.Sitemap = productCategories
     .filter((category) => category.href)
     .map((category) => ({
@@ -145,6 +157,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     ...staticRoutes,
+    ...legalRoutes,
     ...productCategoryRoutes,
     ...blackDoorRoute,
     ...ventilationDetailRoutes,

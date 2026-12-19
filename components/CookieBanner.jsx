@@ -15,6 +15,10 @@ export default function CookieBanner() {
     if (!consent) {
       setShow(true);
     }
+
+    const openSettings = () => setShow(true);
+    window.addEventListener("jmrhome:open-cookie-settings", openSettings);
+    return () => window.removeEventListener("jmrhome:open-cookie-settings", openSettings);
   }, []);
 
   if (!show) return null;
@@ -53,7 +57,7 @@ export default function CookieBanner() {
           color: "#6b7280"
         }}
       >
-        We use cookies to improve your experience and analyze website traffic.
+        We use cookies to improve your experience and analyze website traffic. See our <a href="/privacy-policy" style={{ color: "#111827", textDecoration: "underline" }}>Privacy Policy</a>.
       </p>
 
       <div

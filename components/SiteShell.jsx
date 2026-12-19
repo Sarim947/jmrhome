@@ -151,35 +151,100 @@ export default function SiteShell({ children }) {
       {children}
 
       <footer className="footer">
-        <div className="container">
-          <div className="social-icons">
-            <a href="https://www.facebook.com/profile.php?id=61589389575097" target="_blank" rel="noopener noreferrer">
-              <i className="fab fa-facebook-f" />
-            </a>
-            <a href="https://www.linkedin.com/in/huansteels" target="_blank" rel="noopener noreferrer">
-              <i className="fab fa-linkedin-in" />
-            </a>
-            <a href="https://www.youtube.com/@JMRHabitat" target="_blank" rel="noopener noreferrer" aria-label="JMR Habitat on YouTube">
-              <i className="fab fa-youtube" />
-            </a>
+        <div className="container footer-grid">
+          <section className="footer-brand">
+            <Link href="/" className="footer-logo">JMR <span>Habitat</span></Link>
+            <p className="footer-tagline">Entrance Door Manufacturer · Factory Direct</p>
+            <p className="footer-intro">We manufacture custom steel, aluminum, armored and pivot entrance doors in Wuyi, China, supplying homeowners, builders, architects and project buyers in 30+ countries since 2012.</p>
+            <div className="footer-badges"><span>ISO 9001</span><span>ISO 14001</span><span>Since 2012</span></div>
+            <div className="footer-contact-card">
+              <div><i className="fas fa-building" /><div><small>Company</small><strong>Jinhua Jumeira Smart Home Co., Ltd.</strong></div></div>
+              <div><i className="fas fa-location-dot" /><div><small>Factory Address</small><strong>No. 3 Yulan Road, Wuyi, Jinhua, Zhejiang, China 321200</strong></div></div>
+              <div><i className="fab fa-whatsapp" /><div><small>WhatsApp</small><strong><a href="https://wa.me/8618767505685" target="_blank" rel="noopener noreferrer">+86 187 6750 5685</a></strong></div></div>
+              <div><i className="fas fa-envelope" /><div><small>Email</small><strong><button type="button" className="footer-email-button" onClick={() => setContactOpen(true)} aria-label="Email JMR Habitat at info@jmrhabitat.com">info@jmrhabitat.com</button></strong></div></div>
+            </div>
+            <div className="social-icons">
+              <a href="https://www.facebook.com/profile.php?id=61589389575097" target="_blank" rel="noopener noreferrer" aria-label="JMR Habitat on Facebook"><i className="fab fa-facebook-f" /></a>
+              <a href="https://www.linkedin.com/in/huansteels" target="_blank" rel="noopener noreferrer" aria-label="JMR Habitat on LinkedIn"><i className="fab fa-linkedin-in" /></a>
+              <a href="https://www.youtube.com/@JMRHabitat" target="_blank" rel="noopener noreferrer" aria-label="JMR Habitat on YouTube"><i className="fab fa-youtube" /></a>
+            </div>
+          </section>
+
+          <nav className="footer-column" aria-label="Products">
+            <h3>Products</h3>
+            <ul>
+              <li><Link href="/products/pivot-doors">Pivot Front Doors</Link></li>
+              <li><Link href="/products/modern-aluminum-front-doors">Modern Aluminum Front Doors</Link></li>
+              <li><Link href="/products/steel-entry-doors">Steel Entry Doors</Link></li>
+              <li><Link href="/products/steel-core-armored-doors">Steel-Core Armored Doors</Link></li>
+              <li><Link href="/products/thermal-break-aluminum-doors">Thermal Break Aluminum Doors</Link></li>
+              <li><Link href="/products/front-doors-with-glass-and-sidelights">Front Doors with Glass &amp; Sidelights</Link></li>
+              <li><Link href="/products/double-entry-doors">Double Entry Doors</Link></li>
+              <li><Link href="/products/black-front-doors">Black Front Doors</Link></li>
+              <li><Link href="/products/arched-front-doors">Arched Front Doors</Link></li>
+              <li><Link href="/products/ventilation-doors">Ventilation Doors</Link></li>
+              <li><Link href="/products/fire-rated-doors">Fire-Rated Doors</Link></li>
+              <li><Link href="/door-designs">All Door Designs</Link></li>
+            </ul>
+          </nav>
+
+          <nav className="footer-column" aria-label="B2B solutions">
+            <h3>B2B Solutions</h3>
+            <ul>
+              <li><Link href="/inquiry">Request a Quote</Link></li>
+              <li><Link href="/blog/how-to-audit-an-oem-entry-door-manufacturer-in-china">OEM Manufacturer Audit</Link></li>
+              <li><Link href="/blog/custom-front-door-lead-time">Production &amp; Lead Time</Link></li>
+              <li><Link href="/blog/custom-front-door-cost-factors">Custom Door Cost Factors</Link></li>
+              <li><Link href="/blog/aluminum-pivot-door-manufacturer-china">Aluminum Pivot Door Factory</Link></li>
+              <li><Link href="/blog/steel-entrance-door-manufacturer-china">Steel Entrance Door Factory</Link></li>
+              <li><Link href="/guides">Entrance Door Guides</Link></li>
+              <li><Link href="/inspiration">Door Inspiration</Link></li>
+            </ul>
+          </nav>
+
+          <nav className="footer-column" aria-label="Company">
+            <h3>Company</h3>
+            <ul>
+              <li><Link href="/about">About JMR Habitat</Link></li>
+              <li><Link href="/products">Products</Link></li>
+              <li><Link href="/door-designs">Door Designs</Link></li>
+              <li><Link href="/blog">Blog</Link></li>
+              <li><Link href="/daily">Daily Builds</Link></li>
+              <li><Link href="/inquiry">Contact Us</Link></li>
+            </ul>
+          </nav>
+
+          <section className="footer-column footer-legal">
+            <h3>Legal</h3>
+            <ul>
+              <li><Link href="/privacy-policy"><i className="fas fa-lock" /> Privacy Policy</Link></li>
+              <li><Link href="/terms-of-service"><i className="fas fa-file-lines" /> Terms of Service</Link></li>
+              <li><Link href="/disclaimer"><i className="fas fa-triangle-exclamation" /> Disclaimer</Link></li>
+              <li><Link href="/refund-policy"><i className="fas fa-rotate-left" /> Refund Policy</Link></li>
+              <li><button type="button" className="footer-cookie-button" onClick={() => window.dispatchEvent(new Event("jmrhome:open-cookie-settings"))}><i className="fas fa-cookie-bite" /> Cookie Settings</button></li>
+            </ul>
+            <div className="footer-inquiry-box">
+              <h4>Planning an entrance door project?</h4>
+              <p>Send your opening size, preferred material, finish and destination. We will confirm the configuration and production plan before quotation.</p>
+              <Link href="/inquiry" className="footer-inquiry-link"><span>Start an inquiry</span><b aria-hidden="true">→</b></Link>
+              <small>Most custom series from 1 door. Steel and fire-door project orders from 5 doors.</small>
+            </div>
+          </section>
+        </div>
+
+        <div className="footer-trust">
+          <div className="container footer-trust-grid">
+            <div><i className="fas fa-industry" /><p><strong>Factory Direct</strong><span>15,000 m² factory in Wuyi, Zhejiang</span></p></div>
+            <div><i className="fas fa-pen-ruler" /><p><strong>Custom Built</strong><span>Size, finish, glass and hardware to drawing</span></p></div>
+            <div><i className="fas fa-circle-check" /><p><strong>Drawing Approval</strong><span>Production starts after signed confirmation</span></p></div>
+            <div><i className="fas fa-camera" /><p><strong>QC Photo &amp; Video</strong><span>Checked and confirmed before shipment</span></p></div>
+            <div><i className="fas fa-ship" /><p><strong>Export Support</strong><span>Project orders shipped from Ningbo Port</span></p></div>
           </div>
-          <div className="contact-email-area">
-            <button
-              type="button"
-              className="footer-email-link"
-              onClick={() => setContactOpen(true)}
-              aria-label="Email JMR Habitat at info@jmrhabitat.com"
-            >
-              <i className="fas fa-envelope" /> info@jmrhabitat.com
-            </button>
-            <button onClick={() => setContactOpen(true)}>Send message</button>
-          </div>
-          <p>
-            Jinhua Jumeira Smart Home Co., Ltd. · No. 3 Yulan Road, Wuyi, Jinhua,
-            Zhejiang, China 321200 · Manufacturing since 2012
-          </p>
-          <p><Link href="/guides">Entrance Door Guides</Link> · <Link href="/blog">Blog</Link> · <Link href="/products">Products</Link></p>
-          <p>&copy; 2026 JMR Habitat</p>
+        </div>
+
+        <div className="container footer-bottom">
+          <p>&copy; 2026 JMR Habitat · Jinhua Jumeira Smart Home Co., Ltd. · Custom Entrance Door Manufacturer in China</p>
+          <p><Link href="/privacy-policy">Privacy Policy</Link><span aria-hidden="true"> / </span><Link href="/terms-of-service">Terms of Service</Link></p>
         </div>
       </footer>
 
