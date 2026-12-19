@@ -26,7 +26,8 @@ const configurations = [
   { title: "Modern Front Doors with Glass", text: "Integrated glass configurations and sidelights for natural light and contemporary entrances.", href: "/products/front-doors-with-glass-and-sidelights" },
   { title: "Modern Double Front Doors", text: "Double-door configurations for wider modern entrance openings.", href: "/products/double-entry-doors" },
   { title: "Custom Aluminum Entry Doors", text: "Project-specific aluminum entry doors built around size, finish and configuration requirements, including large single and double layouts." },
-  { title: "Armored Front Doors", text: "Modern designs built as steel-core armored doors when security construction matters more than aluminum weight. See the armored collection for panelled and fluted designs.", href: "/products/steel-core-armored-doors" }
+  { title: "Armored Front Doors", text: "Modern designs built as steel-core armored doors when security construction matters more than aluminum weight. See the armored collection for panelled and fluted designs.", href: "/products/steel-core-armored-doors" },
+  { title: "Black Modern Front Doors", text: "Matte black modern front doors in aluminum and steel, including the PZ-02 black pivot leaf and black fluted JT-6008.", href: "/products/black-front-doors" }
 ];
 
 const customizations = [

@@ -125,9 +125,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   ];
 
+  // Colour collection page: not a navigation category, linked from category pages.
+  const blackDoorRoute: MetadataRoute.Sitemap = [
+    {
+      url: absoluteUrl("/products/black-front-doors"),
+      lastModified: lastModifiedFor("/products/black-front-doors"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+      images: imageEntries([
+        "/assets/images/products/pz-02/pz-02-modern-black-aluminum-pivot-front-door.webp",
+        "/assets/images/products/jt-6008/studio-v1.webp",
+        "/assets/images/products/armored/jmr3670.jpg"
+      ])
+    }
+  ];
+
   return [
     ...staticRoutes,
     ...productCategoryRoutes,
+    ...blackDoorRoute,
     ...ventilationDetailRoutes,
     ...productRoutes,
     ...doorIndexRoute,

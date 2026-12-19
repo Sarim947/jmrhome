@@ -23,7 +23,8 @@ export const metadata = createPageMetadata({
 const configurations = [
   { title: "Modern Steel Entry Doors", text: "Clean steel entrance doors built around project dimensions and architectural detailing." },
   { title: "Custom Steel Doors", text: "Project-specific steel doors configured around size, finish and hardware requirements." },
-  { title: "Steel Front Doors with Wood-Look Finishes", text: "Steel entrance doors with heat-transfer wood grain and custom finishes." }
+  { title: "Steel Front Doors with Wood-Look Finishes", text: "Steel entrance doors with heat-transfer wood grain and custom finishes." },
+  { title: "Black Steel Doors", text: "Black steel front doors including the classic panelled JMR-3670 in single or double assemblies.", href: "/products/black-front-doors" }
 ];
 
 const customizations = [

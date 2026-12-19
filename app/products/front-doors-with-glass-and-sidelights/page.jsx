@@ -26,7 +26,8 @@ const configurations = [
   { title: "Double Front Doors with Glass", text: "Explore custom glass double-door configurations for wider entrances. Glass build-up, leaf layout and overall frame dimensions are specified for each project.", href: "/products/double-entry-doors" },
   { title: "Front Door with One Sidelight", text: "A front door with sidelights can use one fixed glass panel beside the opening leaf. Confirm the side, frame width and glass specification on the drawing." },
   { title: "Double Sidelights", text: "Glass sidelights on both sides for wider entrance openings." },
-  { title: "Front Door with Sidelights and Transom", text: "A front door with sidelights and transom can be custom made, combining fixed side glass with a glazed panel above the door. Overall dimensions, glass build-up and opening arrangement are confirmed on the project drawing." }
+  { title: "Front Door with Sidelights and Transom", text: "A front door with sidelights and transom can be custom made, combining fixed side glass with a glazed panel above the door. Overall dimensions, glass build-up and opening arrangement are confirmed on the project drawing." },
+  { title: "Black Front Door with Glass", text: "Black glass front doors and black doors with sidelights, with glass type and lite layout confirmed on the project drawing.", href: "/products/black-front-doors" }
 ];
 
 const customizations = [

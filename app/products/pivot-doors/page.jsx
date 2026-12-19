@@ -23,7 +23,8 @@ const configurations = [
   { title: "Single-Leaf Pivot Doors", text: "Our pivot doors have one opening leaf only. Unequal and equal double pivot doors are not offered; fixed glass sidelights can accompany the single leaf." },
   { title: "Modern Pivot Front Door", text: "A pivoting front door turns on an offset floor-and-head axis. Our aluminum exterior pivot doors use a single opening leaf, with the frame, threshold and hardware specified for the project." },
   { title: "Oversized Pivot Doors", text: "Large-format pivot doors available up to 2440 × 3550 mm overall frame size, subject to project review." },
-  { title: "Aluminum Pivot Doors", text: "Aluminum pivot doors (aluminium pivot doors for Australian projects) use non-thermally broken profiles with custom panel and finish options.", href: "/products/modern-aluminum-front-doors" }
+  { title: "Aluminum Pivot Doors", text: "Aluminum pivot doors (aluminium pivot doors for Australian projects) use non-thermally broken profiles with custom panel and finish options.", href: "/products/modern-aluminum-front-doors" },
+  { title: "Black Pivot Doors", text: "Matte black pivot front doors including the PZ-02 modern black aluminum pivot leaf.", href: "/products/black-front-doors" }
 ];
 
 const specifications = [

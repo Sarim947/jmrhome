@@ -1,0 +1,51 @@
+/* Black front doors collection page.
+   Shared section / eyebrow / heading / button styles come from ../products.module.css,
+   hero / FAQ / feature-list styles from ../modern-aluminum-front-doors/page.module.css.
+   This page is a colour collection, not a navigation category. */
+
+.modelGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.modelCard {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+.modelCard:hover .modelName {
+  text-decoration: underline;
+}
+
+.modelImage {
+  height: auto;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: 16px;
+  display: block;
+  background: #e5e7eb;
+}
+
+.modelName {
+  margin: 1rem 0 0.35rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.modelDesc {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+  .modelGrid {
+    grid-template-columns: 1fr;
+  }
+}
