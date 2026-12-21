@@ -158,7 +158,7 @@ export default function SiteShell({ children }) {
             <p className="footer-intro">We manufacture custom steel, aluminum, armored and pivot entrance doors in Wuyi, China, supplying homeowners, builders, architects and project buyers in 30+ countries since 2012.</p>
             <div className="footer-badges"><span>ISO 9001</span><span>ISO 14001</span><span>Since 2012</span></div>
             <div className="footer-contact-card">
-              <div><i className="fas fa-building" /><div><small>Company</small><strong>Jinhua Jumeira Smart Home Co., Ltd.</strong></div></div>
+              <div><i className="fas fa-building" /><div><small>Company</small><strong>Jinhua Jumeirah Smart Home Co., Ltd.</strong></div></div>
               <div><i className="fas fa-location-dot" /><div><small>Factory Address</small><strong>No. 3 Yulan Road, Wuyi, Jinhua, Zhejiang, China 321200</strong></div></div>
               <div><i className="fab fa-whatsapp" /><div><small>WhatsApp</small><strong><a href="https://wa.me/8618767505685" target="_blank" rel="noopener noreferrer">+86 187 6750 5685</a></strong></div></div>
               <div><i className="fas fa-envelope" /><div><small>Email</small><strong><button type="button" className="footer-email-button" onClick={() => setContactOpen(true)} aria-label="Email JMR Habitat at info@jmrhabitat.com">info@jmrhabitat.com</button></strong></div></div>
@@ -243,7 +243,7 @@ export default function SiteShell({ children }) {
         </div>
 
         <div className="container footer-bottom">
-          <p>&copy; 2026 JMR Habitat · Jinhua Jumeira Smart Home Co., Ltd. · Custom Entrance Door Manufacturer in China</p>
+          <p>&copy; 2026 JMR Habitat · Jinhua Jumeirah Smart Home Co., Ltd. · Custom Entrance Door Manufacturer in China</p>
           <p><Link href="/privacy-policy">Privacy Policy</Link><span aria-hidden="true"> / </span><Link href="/terms-of-service">Terms of Service</Link></p>
         </div>
       </footer>

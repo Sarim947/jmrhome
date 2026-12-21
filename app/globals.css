@@ -1772,3 +1772,42 @@ img { content-visibility: auto; }
 .legal-links a:hover { border-color: #1f2937; color: #1f2937; background: #f9fafb; }
 @media (max-width: 1180px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; } .footer-trust-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 680px) { .footer-grid { grid-template-columns: 1fr; gap: 2.25rem; padding-top: 3rem; } .footer-trust-grid { grid-template-columns: 1fr; } .footer-bottom { flex-direction: column; } .legal-page { padding: 3rem 0 4rem; } }
+
+/* Footer refresh — 2026-12-21 */
+.footer { background:#f7f9f8; color:#65716b; }
+.footer-grid { grid-template-columns:1.1fr 1.1fr .8fr 1fr; gap:3rem; padding-top:3.5rem; padding-bottom:3rem; }
+.footer-brand { grid-column:1 / -1; display:grid; grid-template-columns:1fr 1.2fr; column-gap:5rem; align-items:start; padding-bottom:2.75rem; border-bottom:1px solid #dfe6e2; }
+.footer-logo,.footer-tagline,.footer-intro,.footer-badges,.footer .social-icons { grid-column:1; }
+.footer-logo { line-height:1.2; font-size:1.65rem; }
+.footer-tagline { margin:.65rem 0 1rem; }
+.footer-intro { max-width:31rem; line-height:1.8; font-size:.875rem; }
+.footer-badges { margin:1rem 0 0; }
+.footer-badges span { border:0; background:#eaf0ec; color:#4c6558; padding:.25rem .65rem; border-radius:4px; font-size:.7rem; }
+.footer-contact-card { grid-column:2; grid-row:1 / span 6; display:grid; grid-template-columns:1fr 1fr; gap:1.5rem 2rem; border:0; border-radius:0; background:none; padding:0; }
+.footer-contact-card>div { border:0; padding:0; gap:.6rem; }
+.footer-contact-card i { width:1.25rem; height:1.6rem; border-radius:0; background:none; color:#7c9386; }
+.footer-contact-card small { color:#75847b; margin-bottom:.35rem; font-size:.75rem; }
+.footer-contact-card strong { line-height:1.7; color:#36493d; overflow-wrap:anywhere; }
+.footer .social-icons { margin-top:1rem; }
+.footer .social-icons a { width:2rem; height:2rem; background:none; border-color:#dfe6e2; font-size:.85rem; }
+.footer-column h3 { font-size:.8rem; letter-spacing:.04em; margin:0 0 1.1rem; color:#344b3c; }
+.footer-column li { margin-bottom:.65rem; font-size:.8125rem; line-height:1.6; }
+.footer a { color:#5d6962; }
+.footer a:hover { color:#294e39; }
+.footer-column li i { display:none; }
+.footer-cookie-button { border:0; background:none; border-radius:0; padding:0; text-decoration:underline; text-underline-offset:4px; color:#5d6962; }
+.footer-cookie-button:hover { background:none; color:#294e39; }
+.footer-inquiry-box { margin-top:1.5rem; background:#eaf0ec; color:#5d6962; padding:1.15rem; border-radius:12px; }
+.footer-inquiry-box h4 { font-size:1rem; line-height:1.5; color:#344b3c; }
+.footer-inquiry-box p,.footer-inquiry-box small { font-size:.75rem; line-height:1.7; color:#65766a; }
+.footer-inquiry-link { padding:0; margin-top:.8rem; background:none; border-radius:0; font-size:.8125rem; color:#344b3c!important; }
+.footer-inquiry-link b { background:none; width:1.5rem; height:1.5rem; }
+.footer-trust { background:transparent; border-color:#dfe6e2; }
+.footer-trust-grid { gap:1.5rem; padding-top:1.5rem; padding-bottom:1.5rem; }
+.footer-trust-grid i { width:1.5rem; height:1.75rem; background:none; border:0; color:#7c9386; }
+.footer-trust-grid strong { font-size:.75rem; color:#344b3c; }
+.footer-trust-grid span { font-size:.7rem; }
+.footer-bottom { border-top:1px solid #dfe6e2; font-size:.7rem; line-height:1.8; }
+.footer a:focus-visible,.footer button:focus-visible { outline:2px solid #527b63; outline-offset:4px; }
+@media(max-width:1000px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem}.footer-brand{column-gap:2rem}.footer-trust-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.25rem;padding-top:2.5rem}.footer-brand{display:block;padding-bottom:2rem}.footer-contact-card{margin-top:1.5rem;gap:1.25rem;grid-template-columns:1fr}.footer-intro{font-size:.875rem}.footer-column li{font-size:.8125rem}.footer-inquiry-box{padding:1rem}.footer-inquiry-box h4{font-size:.9rem}.footer-trust-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}.footer-bottom{gap:.5rem}}

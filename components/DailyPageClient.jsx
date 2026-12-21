@@ -17,7 +17,7 @@ export default function DailyPageClient() {
         <div className="container section">
           <h1 className="page-heading">Daily Works: Custom Entrance Door Builds</h1>
           <p style={{ maxWidth: "72ch", lineHeight: 1.7 }}>
-            Daily Works is the workshop record of JMR Habitat (Jinhua Jumeira Smart Home Co., Ltd.,
+            Daily Works is the workshop record of JMR Habitat (Jinhua Jumeirah Smart Home Co., Ltd.,
             manufacturing in Wuyi, Jinhua, Zhejiang, China since 2012): real photographs and renders of
             custom pivot, steel, aluminum and glass entrance doors as they are built, finished and
             prepared for projects in 30+ countries. Each entry shows the design, materials and build

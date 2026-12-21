@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 const updated = "December 19, 2026";
-const company = "Jinhua Jumeira Smart Home Co., Ltd.";
+const company = "Jinhua Jumeirah Smart Home Co., Ltd.";
 const address = "No. 3 Yulan Road, Wuyi, Jinhua, Zhejiang, China 321200";
 
 export const legalPages = {

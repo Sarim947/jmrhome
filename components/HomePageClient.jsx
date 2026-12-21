@@ -104,7 +104,7 @@ export default function HomePageClient() {
           </div>
           <div className="container" style={{ marginTop: "3rem" }}>
             <h2>About JMR Habitat</h2>
-            <p>JMR Habitat is the entrance door brand of Jinhua Jumeira Smart Home Co., Ltd. in Wuyi, Jinhua, Zhejiang, China. Since 2012 our factory has built custom steel, aluminum, armored and pivot entrance doors for projects in 30+ countries.</p>
+            <p>JMR Habitat is the entrance door brand of Jinhua Jumeirah Smart Home Co., Ltd. in Wuyi, Jinhua, Zhejiang, China. Since 2012 our factory has built custom steel, aluminum, armored and pivot entrance doors for projects in 30+ countries.</p>
             <Link href="/about" className="back-link"><i className="fas fa-arrow-right" /> About JMR Habitat</Link>
           </div>
           <CustomerReviews />
