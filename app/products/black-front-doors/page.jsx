@@ -1,6 +1,7 @@
 import Link from "next/link";
 import SiteShell from "@/components/SiteShell";
 import JsonLd from "@/components/JsonLd";
+import ProcurementSpec from "@/components/ProcurementSpec";
 import { breadcrumbSchema, collectionServiceSchema, faqPageSchema, itemListSchema } from "@/lib/schema";
 import { createPageMetadata } from "@/lib/metadata";
 import shared from "../products.module.css";
@@ -201,6 +202,8 @@ export default function BlackFrontDoorsPage() {
             </p>
           </div>
         </section>
+
+        <ProcurementSpec series="black-front-doors" />
 
         <section className={shared.sectionBlock}>
           <div className="container">

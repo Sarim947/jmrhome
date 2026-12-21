@@ -227,7 +227,7 @@ export default function SiteShell({ children }) {
               <h4>Planning an entrance door project?</h4>
               <p>Send your opening size, preferred material, finish and destination. We will confirm the configuration and production plan before quotation.</p>
               <Link href="/inquiry" className="footer-inquiry-link"><span>Start an inquiry</span><b aria-hidden="true">→</b></Link>
-              <small>Most custom series from 1 door. Steel and fire-door project orders from 5 doors.</small>
+              <small>MOQ: 1 door for pivot, double, thermal-break and aluminum designs; single steel 5, armored 3, fire-rated 8, ventilation 5.</small>
             </div>
           </section>
         </div>

@@ -158,7 +158,7 @@ export default function HistoricFrontDoorsArticlePage() {
               <h2>For Door Dealers and Installers</h2>
               <p>We work with dealers, installers, renovation contractors, architects and project buyers who need historic or traditional exterior doors made to confirmed requirements.</p>
               <p>You manage the local survey, approval and installation relationship. We support manufacturing with project review, shop drawings, finish coordination, custom sizing, production and export packaging.</p>
-              <p>Small initial orders may be possible, with a typical minimum order starting from five doors depending on the design, materials and project requirements.</p>
+              <p>Minimum order depends on the design: many custom configurations start from one door, while a single steel door starts from five doors and a single armored door from three.</p>
               <h2>Frequently Asked Questions</h2>
               <h3>Does a replacement have to use the original material?</h3>
               <p>Some authorities or project specifications require it. Others may accept an alternative if the appearance remains appropriate. Confirm the approved material before finalizing the design.</p>

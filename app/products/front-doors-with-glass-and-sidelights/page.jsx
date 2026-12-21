@@ -21,7 +21,7 @@ export const metadata = createPageMetadata({
 });
 
 const configurations = [
-  { title: "Front Door with Glass Panels", text: "For a modern glass front door, first locate the glazing: J-4244 uses patterned glass in the opening leaf; Fusion 5843 places fluted glass in a fixed sidelight." },
+  { title: "Front Door with Glass Panels", text: "For a modern glass front door, first locate the glazing: J-4244 uses patterned glass in the opening leaf; J-5843 places fluted glass in a fixed sidelight." },
   { title: "Glass Front Entrance Doors", text: "When selecting a glass front door, distinguish glazing within the opening leaf from a fixed sidelight. Compare panel position and texture, then confirm the glass build-up for the chosen model." },
   { title: "Double Front Doors with Glass", text: "Explore custom glass double-door configurations for wider entrances. Glass build-up, leaf layout and overall frame dimensions are specified for each project.", href: "/products/double-entry-doors" },
   { title: "Front Door with One Sidelight", text: "A front door with sidelights can use one fixed glass panel beside the opening leaf. Confirm the side, frame width and glass specification on the drawing." },
@@ -123,7 +123,7 @@ export default function GlassAndSidelightFrontDoorsPage() {
               <div className={shared.splitImage}>
                 <img
                   width={1600} height={1200} src="/assets/images/products/hires/fusion-5843.webp"
-                  alt="Front door with glass sidelight, Fusion aluminum entrance door" loading="eager" fetchPriority="high"
+                  alt="Front door with glass sidelight, J-5843 aluminum entrance door" loading="eager" fetchPriority="high"
                 />
               </div>
             </div>

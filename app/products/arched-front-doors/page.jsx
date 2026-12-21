@@ -47,14 +47,7 @@ const customizations = [
 ];
 
 const references = [
-  {
-    name: "Arched Neoclassical Entry",
-    img: "/assets/images/products/hires/arched-neoclassical.webp",
-    alt: "Cream lacquered steel arched entrance door with brass detailing",
-    desc: "Arched townhouse entrance delivered for a Paris residential project.",
-    href: "/door-designs/arched-neoclassical-steel-front-door"
-  },
-  {
+    {
     name: "Arched Aluminum Door with Patterned Glass",
     img: "/assets/images/products/hires/j-4244.webp",
     alt: "Custom aluminum arched entrance door with patterned glass",

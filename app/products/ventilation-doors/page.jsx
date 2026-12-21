@@ -1,6 +1,7 @@
 import Link from "next/link";
 import SiteShell from "@/components/SiteShell";
 import JsonLd from "@/components/JsonLd";
+import ProcurementSpec from "@/components/ProcurementSpec";
 import { breadcrumbSchema, collectionServiceSchema, faqPageSchema, itemListSchema } from "@/lib/schema";
 import { createPageMetadata } from "@/lib/metadata";
 import shared from "../products.module.css";
@@ -10,7 +11,7 @@ import local from "./page.module.css";
 export const metadata = createPageMetadata({
   title: "Ventilation Doors with Removable Washable Screen Mesh",
   description:
-    "Ventilation doors and ventilated front doors with openable panels, a door ventilation grille and removable washable screen mesh. Explore the 2130 aluminum carved ventilation door and JT-6004 steel vented front door in custom sizes.",
+    "Ventilation doors and ventilated front doors with openable panels, a door ventilation grille and removable washable screen mesh. Explore the 2130 steel-leaf ventilation door with aluminum carved panels and the JT-6004 steel vented front door in custom sizes.",
   keywords: ["ventilation doors", "ventilation door", "ventilated door", "ventilated doors", "door with ventilation", "vented front door", "door ventilation grille", "aluminum carved ventilation panel", "removable washable screen mesh", "openable ventilation panel"],
   path: "/products/ventilation-doors"
 });
@@ -19,7 +20,7 @@ const models = [
   {
     href: "/products/ventilation-doors/2130-aluminum-carved-ventilation-door",
     src: "/assets/images/products/ventilation/ventilation-door-2130-grey-studio-card.webp",
-    alt: "2130 aluminum carved ventilation door with geometric openable ventilation panels and screen mesh, grey studio view",
+    alt: "2130 steel ventilation door with geometric aluminum carved openable ventilation panels and screen mesh, grey studio view",
     name: "2130 Aluminum Carved Ventilation Door",
     desc: "Geometric aluminum carved ventilation panels in a dark entrance door leaf — openable panels with removable washable screen mesh behind them."
   },
@@ -136,6 +137,8 @@ export default function VentilationDoorsPage() {
             </p>
           </div>
         </section>
+
+        <ProcurementSpec series="ventilation-doors" />
 
         <section className={shared.sectionBlock}>
           <div className="container">

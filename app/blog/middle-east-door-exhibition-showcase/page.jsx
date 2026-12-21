@@ -80,7 +80,7 @@ export default function MiddleEastShowcaseArticle() {
               <h2>Four door systems, and nothing decorative</h2>
 
               <p>
-                The lead design was <Link href="/door-designs/fusion-5843-thermal-break-aluminum-door-with-sidelight">Fusion #5843</Link>, a thermal break aluminum
+                The lead design was <Link href="/door-designs/j-5843-thermal-break-aluminum-door-with-sidelight">J-5843</Link>, a thermal break aluminum
                 entrance with a glazed sidelite. It is built with a <strong>90 mm door leaf and 90 mm frame</strong>, and
                 double-leaf assemblies run to <strong>2280 × 3000 mm</strong>. Locking is a stainless steel multi-point
                 lock, with a fingerprint lock available on request. Its sidelite uses{" "}

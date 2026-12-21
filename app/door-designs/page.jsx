@@ -43,7 +43,7 @@ export default function DoorDesignsIndexPage() {
     const cutout = candidate && cutoutFile &&
       (design.slug === cutoutFile ||
         design.slug.startsWith(`${cutoutFile}-`) ||
-        (design.slug === "arched-neoclassical-steel-front-door" &&
+        (design.slug === "j-3662-steel-front-door" &&
           cutoutFile === "arched-neoclassical-entry"))
       ? candidate
       : null;
@@ -60,7 +60,7 @@ export default function DoorDesignsIndexPage() {
       imgWidth: indexImage?.w,
       imgHeight: indexImage?.h,
       // The model is the label a customer would quote back to us; `name` mixes
-      // "Jmr-2003" and "Fusion #5843" styles, so the normalised model is used.
+      // "Jmr-2003" and "J-5843" styles, so the normalised model is used.
       model: meta?.model ?? design.name,
       keywords: meta?.keywords ?? [],
       altText: indexImage?.alt ?? design.altText,
@@ -114,7 +114,9 @@ export default function DoorDesignsIndexPage() {
           <h1 className="page-heading">Front Door Designs: All Entrance Models</h1>
           <p className={styles.intro}>
             Every door in the current range on one page. Open a thumbnail to see how that design is
-            built, what it is made to, and which collections it belongs to.
+            built, what it is made to, and which collections it belongs to. MOQ is shown in each
+            design's parameters: 1 door for pivot, double, thermal-break and aluminum designs,
+            5 doors for a single steel door and 3 for a single armored door.
           </p>
           <p className={styles.count}>
             {designs.length} designs, all made to project dimensions.

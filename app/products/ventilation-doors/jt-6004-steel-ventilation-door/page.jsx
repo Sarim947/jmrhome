@@ -96,6 +96,7 @@ const highlights = [
 const details = [
   ["Style", "Steel vented front door with a vertical door ventilation grille band"],
   ["Material / system", "Steel entrance door leaf with ventilation grille and screen mesh"],
+  ["MOQ", "5 doors"],
   ["Ventilation", "Openable ventilation panel behind the grille band"],
   ["Screen mesh", "Removable and washable (mesh only)"],
   ["Finish", "Dark wood-grain finish as shown; other project colours by specification"],

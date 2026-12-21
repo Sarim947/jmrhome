@@ -19,7 +19,7 @@ const heroCaption =
 export const metadata = createPageMetadata({
   title: "2130 Aluminum Carved Ventilation Door with Washable Screen Mesh",
   description:
-    "2130 ventilated front door with geometric aluminum carved ventilation panels, openable panels and removable washable screen mesh. A door with ventilation that stays closed and locked, made in custom sizes.",
+    "2130 ventilated front door with a steel leaf and geometric aluminum carved ventilation panels, openable panels and removable washable screen mesh. A door with ventilation that stays closed and locked, made in custom sizes.",
   keywords: ["2130 ventilation door", "aluminum carved ventilation door", "ventilated front door", "door with ventilation", "aluminum carved ventilation panel", "openable ventilation panel", "removable washable screen mesh"],
   path,
   openGraph: { images: [{ url: absoluteUrl(heroImage), alt: heroAlt }] }
@@ -106,7 +106,8 @@ const highlights = [
 
 const details = [
   ["Style", "Geometric aluminum carved ventilation panels in a dark entrance door leaf"],
-  ["Material / system", "Aluminum carved ventilation panel with screen mesh"],
+  ["Material / system", "Steel door leaf with aluminum carved ventilation panels and screen mesh"],
+  ["MOQ", "5 doors"],
   ["Ventilation", "Openable ventilation panels for airflow"],
   ["Screen mesh", "Removable and washable (mesh only)"],
   ["Panel pattern", "Fine carved aluminum, customizable to your drawing"],
@@ -119,7 +120,7 @@ const faqs = [
   { question: "How does the 2130 ventilation door let air in while staying locked?", answer: "The carved panels in the leaf are screened openings. With the openable ventilation panels open, air passes through the screen mesh while the door leaf itself remains shut and locked — airflow without an open doorway and without a separate screen door." },
   { question: "What part of the 2130 door is removable for washing?", answer: "Only the screen mesh. Open the ventilation panel, take the mesh out, wash and dry it, then refit it. The aluminum carved panel itself is part of the door and is not removed." },
   { question: "Can the carved panel pattern on the 2130 be customized?", answer: "Yes. Aluminum carving is fine and patterns can be customized freely, so the ventilation panel pattern can follow your drawing rather than only the geometric design shown here." },
-  { question: "Is the 2130 a wrought iron door?", answer: "No. JMR does not make wrought iron doors. The 2130 uses aluminum carved ventilation panels, which are finer than wrought iron's raised, rustic relief and can be patterned freely; an aluminum carved ventilation door is also usually cheaper than wrought iron." },
+  { question: "Is the 2130 a wrought iron door?", answer: "No. JMR does not make wrought iron doors. The 2130 is a steel door leaf with aluminum carved ventilation panels, which are finer than wrought iron's raised, rustic relief and can be patterned freely; an aluminum carved ventilation door is also usually cheaper than wrought iron." },
   { question: "What do you need to quote the 2130 ventilation door?", answer: "Opening dimensions, quantity, destination, preferred finish and panel pattern, plus any handle or lock requirements. Photos or drawings of the entrance also help." }
 ];
 
@@ -150,7 +151,7 @@ export default function VentilationDoor2130Page() {
             path,
             model: "2130",
             category: "Aluminum carved ventilation door",
-            material: "Aluminum carved ventilation panel with screen mesh",
+            material: "Steel door leaf with aluminum carved ventilation panels and screen mesh",
             additionalProperty: details
           }),
           ...[story.feature, ...story.details, story.scene].map((photo) => ({

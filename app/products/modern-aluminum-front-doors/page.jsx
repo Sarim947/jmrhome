@@ -233,7 +233,6 @@ export default function ModernAluminumFrontDoorsPage() {
         <EntranceDoorGuide topic="aluminum-entry-doors" />
 
         <ProcurementSpec series="modern-front-doors" />
-        <ProcurementSpec series="aluminum-project" sizeFamily="aluminumUnspecified" />
 
         <section className={shared.sectionBlock}>
           <div className="container">

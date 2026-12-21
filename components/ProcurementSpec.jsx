@@ -3,6 +3,7 @@ import DoorSizeLimits from "./DoorSizeLimits";
 import { seriesSizeFamilies } from "@/lib/productStandards";
 import {
   collectionSpecMap,
+  moqBySeries,
   procurementSpecs,
   sharedSupplyTerms,
   specificationNote
@@ -16,7 +17,7 @@ import styles from "./ProcurementSpec.module.css";
  * `collectionSpecMap` so a page can pass either. Renders nothing when neither
  * resolves, so a page never ends up with an empty block.
  */
-export default function ProcurementSpec({ series, id, seriesHref, sizeFamily, material, glazing }) {
+export default function ProcurementSpec({ series, id, seriesHref, sizeFamily, material, glazing, moq }) {
   const key = procurementSpecs[series] ? series : collectionSpecMap[series];
   const spec = procurementSpecs[key];
 
@@ -53,7 +54,7 @@ export default function ProcurementSpec({ series, id, seriesHref, sizeFamily, ma
           <div className={styles.column}>
             <h3 className={styles.columnTitle}>Ordering &amp; supply</h3>
             <dl className={styles.list}>
-              {sharedSupplyTerms.map(([label, value]) => (
+              {[["MOQ", moq ?? moqBySeries[series] ?? moqBySeries[key] ?? "1 door"], ...sharedSupplyTerms].map(([label, value]) => (
                 <div className={styles.row} key={label}>
                   <dt>{label}</dt>
                   <dd>{value}</dd>

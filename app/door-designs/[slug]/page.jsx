@@ -10,7 +10,7 @@ import { breadcrumbSchema, serviceSchema, productSchema } from "@/lib/schema";
 import JsonLd from "@/components/JsonLd";
 import ProcurementSpec from "@/components/ProcurementSpec";
 import ProductImage from "@/components/ProductImage";
-import { resolveSpecSeries } from "@/lib/procurementSpecs";
+import { moqForDesign, resolveSpecSeries } from "@/lib/procurementSpecs";
 import { noteForDesign } from "@/lib/designNotes";
 import { imageSize } from "@/lib/imageSizes";
 import styles from "./page.module.css";
@@ -90,6 +90,7 @@ export default async function DoorDesignPage({ params }) {
     ["Style", design.params.style],
     ["Material / system", design.params.material],
     ["Configuration", design.params.configuration],
+    ["MOQ", moqForDesign(design)],
     ["Availability", design.params.availability],
     ["Door leaf thickness", design.params.leaf],
     ["Frame depth", design.params.frame],
@@ -259,6 +260,7 @@ export default async function DoorDesignPage({ params }) {
           sizeFamily={design.sizeFamily}
           material={design.params.material}
           glazing={design.params.glass}
+          moq={moqForDesign(design)}
           id={design.slug}
           seriesHref={primaryCollection?.href}
         />

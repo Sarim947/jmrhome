@@ -132,10 +132,26 @@ const nextConfig = {
         destination: `${SITE}/products/ventilation-doors`,
         permanent: true
       },
+      // 2026-12-21 model renames: Fusion #5843 -> J-5843, Arched Neoclassical -> J-3662 steel door (one-hop 308).
+      {
+        source: "/door-designs/fusion-5843-thermal-break-aluminum-door-with-sidelight",
+        destination: `${SITE}/door-designs/j-5843-thermal-break-aluminum-door-with-sidelight`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/j-3662-arched-steel-front-door",
+        destination: `${SITE}/door-designs/j-3662-steel-front-door`,
+        permanent: true
+      },
+      {
+        source: "/door-designs/arched-neoclassical-steel-front-door",
+        destination: `${SITE}/door-designs/j-3662-steel-front-door`,
+        permanent: true
+      },
       // 2026-12-15 URL keyword renames: every slug carries door + type keyword (49, one-hop 308).
       {
         source: "/door-designs/fusion-5843",
-        destination: `${SITE}/door-designs/fusion-5843-thermal-break-aluminum-door-with-sidelight`,
+        destination: `${SITE}/door-designs/j-5843-thermal-break-aluminum-door-with-sidelight`,
         permanent: true
       },
       {
@@ -260,7 +276,7 @@ const nextConfig = {
       },
       {
         source: "/door-designs/arched-neoclassical-entry",
-        destination: `${SITE}/door-designs/arched-neoclassical-steel-front-door`,
+        destination: `${SITE}/door-designs/j-3662-steel-front-door`,
         permanent: true
       },
       {

@@ -65,7 +65,7 @@ export default function ProductsPage() {
           </nav>
           <h1 className="page-heading">Entrance Doors in Custom Sizes</h1>
           <p style={{ marginTop: "-1.25rem", marginBottom: "2rem", color: "#4b5563", fontSize: "1.0625rem", maxWidth: "40rem" }}>
-            Compare entrance doors by material, style and opening arrangement, from modern entrance doors to classic panelled designs, all made to project dimensions.
+            Compare entrance doors by material, style and opening arrangement, from modern entrance doors to classic panelled designs, all made to project dimensions. MOQ is 1 door for pivot, double, thermal-break and aluminum designs, 5 doors for a single steel door, 3 for a single armored door, 8 for fire-rated and 5 for ventilation doors.
           </p>
           <div className="grid">
             {productCategories.map((category) => (
