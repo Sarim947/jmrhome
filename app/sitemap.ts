@@ -1,3 +1,4 @@
+import { videos } from "../lib/videos";
 import type { MetadataRoute } from "next";
 import { blogPosts, doorDesigns, inspirationImages, productCategories, productCollections } from "../lib/data";
 import lastmodData from "../lib/generated/lastmod.json";
@@ -155,7 +156,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   ];
 
+  const videoWatchRoutes: MetadataRoute.Sitemap = videos.map((video) => ({
+    url: absoluteUrl(video.path),
+    lastModified: new Date("2026-12-22T00:00:00+08:00"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+    images: [video.thumbnailUrl]
+  }));
+
   return [
+    ...videoWatchRoutes,
     ...staticRoutes,
     ...legalRoutes,
     ...productCategoryRoutes,
