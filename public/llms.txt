@@ -48,6 +48,7 @@ Key facts:
 - [Standard front door sizes](https://jmrhabitat.com/blog/standard-front-door-sizes): single, double, sidelights and rough openings.
 - [Steel vs all-aluminum vs thermal-break doors](https://jmrhabitat.com/blog/steel-vs-all-aluminum-vs-thermal-break-doors): three metal door structures compared.
 - [What is a thermal-break door](https://jmrhabitat.com/blog/what-is-a-thermal-break-door): condensation, U-value and cold climates.
+- [How to choose an insulated entry door](https://jmrhabitat.com/blog/insulated-entry-door): thermal breaks, door cores, glass, seals and K-values; representative system K-value 1.5 W/(m2K) for the cited configuration, not a universal rating.
 - [Custom front door cost factors](https://jmrhabitat.com/blog/custom-front-door-cost-factors): size, material, glass and hardware factors, no published prices.
 - [Single vs double front door](https://jmrhabitat.com/blog/single-vs-double-front-door): everyday width, sealing and layout choice.
 - [What is a pivot door](https://jmrhabitat.com/blog/what-is-a-pivot-door): offset, weight and clearance.
