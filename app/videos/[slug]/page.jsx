@@ -6,8 +6,6 @@ import { createPageMetadata } from "@/lib/metadata";
 import { videos, videoObjectSchema } from "@/lib/videos";
 import styles from "./watch.module.css";
 
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return videos.map(({ slug }) => ({ slug }));
 }
