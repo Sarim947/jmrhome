@@ -1,5 +1,5 @@
 import Link from "next/link";
-import DoorGuideArticle,{GuideFigure} from "@/components/DoorGuideArticle";
+import DoorGuideArticle,{GuideFigure,GuideCta} from "@/components/DoorGuideArticle";
 import {createPageMetadata} from "@/lib/metadata";
 const title="Front Door Sidelights: Pros, Cons, Privacy and Security";
 const description="Should you add sidelights beside your front door? A manufacturer explains light, privacy, security, insulation, sizing and glass choices for one or two sidelights.";
@@ -7,7 +7,7 @@ const path="/blog/front-door-sidelights-pros-and-cons";
 const faqs=[{"question": "Do sidelights make a front door less secure?", "answer": "Not necessarily. With laminated or tempered safety glass, a properly fixed frame, and a quality lock, a sidelight unit can be secure. Ordinary thin glass is the weak option to avoid."}, {"question": "Can sidelights be private and still bright?", "answer": "Yes. Frosted or reeded obscured glass, especially double-glazed Low-E units, keeps daylight while blocking a clear view in."}, {"question": "Are sidelights bad for insulation?", "answer": "They insulate less than a solid insulated leaf, but double Low-E glazing and, in cold regions, a thermal-break system greatly reduce heat loss."}, {"question": "One sidelight or two?", "answer": "Two for symmetry and wide openings; one for narrower or offset entrances. Plan total width so the door leaf stays comfortably usable."}];
 const related=[{"name": "Standard front door sizes", "href": "/blog/standard-front-door-sizes"}, {"name": "Low-E vs tempered vs laminated glass", "href": "/blog/low-e-vs-tempered-vs-laminated-glass-front-door"}, {"name": "Front doors with sidelights", "href": "/products/front-doors-with-glass-and-sidelights"}];
 export const metadata=createPageMetadata({title,description,path,image:"/assets/images/blog/front-door-sidelights-pros-and-cons/wood-grain-door-frosted-sidelight.webp",openGraph:{type:"article"}});
-export default function Page(){return <DoorGuideArticle {...{title,description,path,faqs,related}} published="2026-12-12" image="/assets/images/blog/front-door-sidelights-pros-and-cons/wood-grain-door-frosted-sidelight.webp">
+export default function Page(){return <DoorGuideArticle updated="2026-12-22" {...{title,description,path,faqs,related}} published="2026-12-12" image="/assets/images/blog/front-door-sidelights-pros-and-cons/wood-grain-door-frosted-sidelight.webp">
 <p>A sidelight is a fixed glass panel installed beside a front door, inside the same overall frame unit. It can sit on one side of the door or on both sides, and it is usually the full height of the door or close to it. Sidelights are common on wide entrances because they fill the opening with light and proportion, rather than leaving a single narrow door floating in a large wall.</p>
 <GuideFigure src="/assets/images/blog/front-door-sidelights-pros-and-cons/wood-grain-door-frosted-sidelight.webp" alt="Wood-grain front door with a full-height frosted glass sidelight by JMR Habitat" caption="A frosted sidelight brings in daylight while keeping the hallway private."/>
 <h2>What is a sidelight?</h2>
@@ -28,4 +28,4 @@ export default function Page(){return <DoorGuideArticle {...{title,description,p
 <p><strong>Can sidelights be private and still bright?</strong> Yes. Frosted or reeded obscured glass, especially double-glazed Low-E units, keeps daylight while blocking a clear view in.</p>
 <p><strong>Are sidelights bad for insulation?</strong> They insulate less than a solid insulated leaf, but double Low-E glazing and, in cold regions, a thermal-break system greatly reduce heat loss.</p>
 <p><strong>One sidelight or two?</strong> Two for symmetry and wide openings; one for narrower or offset entrances. Plan total width so the door leaf stays comfortably usable.</p>
-</DoorGuideArticle>}
+<GuideCta href="/products/front-doors-with-glass-and-sidelights" label="front doors with glass and sidelights collection" moq="1 door"/></DoorGuideArticle>}

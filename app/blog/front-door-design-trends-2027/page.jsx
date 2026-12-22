@@ -1,5 +1,5 @@
 import Link from "next/link";
-import DoorGuideArticle,{GuideFigure} from "@/components/DoorGuideArticle";
+import DoorGuideArticle,{GuideFigure,GuideCta} from "@/components/DoorGuideArticle";
 import {createPageMetadata} from "@/lib/metadata";
 const title="Front Door Design Trends for 2027: Slim Frames, Warm Metals and Softer Geometry";
 const description="Front door design trends for 2027 explained for builders and importers: slim frames, softened arches, warm metal finishes, long pulls and privacy glass.";
@@ -7,7 +7,7 @@ const path="/blog/front-door-design-trends-2027";
 const faqs=[{"question": "What front door styles are trending for 2027?", "answer": "Slim flat panels, softened arches, simple geometric grilles, warm bronze and charcoal finishes, wood-look surfaces, long pull handles and privacy textured glass."}, {"question": "Is matte black going out of style for front doors?", "answer": "No, but premium projects increasingly specify warm bronze, charcoal texture and deep green alongside or instead of flat matte black."}, {"question": "Are arched front doors still popular?", "answer": "Yes, in a simplified form: arched or eyebrow tops combined with flat panels and restrained lines rather than heavy scrollwork."}, {"question": "Should I choose a smart lock before ordering a custom door?", "answer": "Yes. Lock dimensions, handle position and door thickness must be fixed at drawing stage, particularly on steel and armoured doors."}];
 const related=[{"name": "Front door sidelights pros and cons", "href": "/blog/front-door-sidelights-pros-and-cons"}, {"name": "Low-E vs tempered vs laminated glass", "href": "/blog/low-e-vs-tempered-vs-laminated-glass-front-door"}, {"name": "What is a pivot door", "href": "/blog/what-is-a-pivot-door"}, {"name": "Single vs double front door", "href": "/blog/single-vs-double-front-door"}, {"name": "Double entry doors", "href": "/products/double-entry-doors"}];
 export const metadata=createPageMetadata({title,description,path,image:"/assets/images/blog/front-door-design-trends-2027/modern-entry-door-trends-2027-showroom-display.webp",openGraph:{type:"article"}});
-export default function Page(){return <DoorGuideArticle {...{title,description,path,faqs,related}} published="2026-12-12" image="/assets/images/blog/front-door-design-trends-2027/front-door-trends-2027-modern-entry-door-showroom.webp">
+export default function Page(){return <DoorGuideArticle updated="2026-12-22" {...{title,description,path,faqs,related}} published="2026-12-12" image="/assets/images/blog/front-door-design-trends-2027/front-door-trends-2027-modern-entry-door-showroom.webp">
 <p>Front door design in 2027 is moving toward slimmer frames, larger but more private glass, softened arches instead of sharp geometry, warm bronze and charcoal finishes, and long pull handles paired with smart locks. The common thread is restraint: fewer applied decorations, cleaner sightlines, and hardware treated as part of the architecture rather than an accessory added at the end.</p>
 <GuideFigure src="/assets/images/blog/front-door-design-trends-2027/front-door-trends-2027-modern-entry-door-showroom.webp" alt="Modern entry door designs showing front door trends for 2027 in a showroom" caption="Slim flat panels and wood-look finishes lead 2027 trends."/>
 <h2>Slimmer frames, calmer sightlines</h2>
@@ -35,4 +35,4 @@ export default function Page(){return <DoorGuideArticle {...{title,description,p
 <p><strong>Are arched front doors still popular?</strong> Yes, in a simplified form: arched or eyebrow tops combined with flat panels and restrained lines rather than heavy scrollwork.</p>
 <p><strong>Should I choose a smart lock before ordering a custom door?</strong> Yes. Lock dimensions, handle position and door thickness must be fixed at drawing stage, particularly on steel and armoured doors.</p>
 
-</DoorGuideArticle>}
+<GuideCta href="/products/modern-aluminum-front-doors" label="modern aluminum front door collection" moq="1 door"/></DoorGuideArticle>}
