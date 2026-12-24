@@ -113,7 +113,7 @@ const documents = [
     title: "China fire product certificate — Class A (previously held, expired)",
     img: `${IMG}/china-fire-product-certificate-class-a-steel-wood-fire-door-gb-12955.webp`,
     width: 1400,
-    height: 2194,
+    height: 1920,
     alt: "China fire product certificate Z2020081806003288 for Class A steel-wood insulated fire door to GB 12955-2008, valid to 23 July 2025, now expired",
     caption: "Fire product certificate Z2020081806003288 — Class A steel-wood insulated fire door, expired 2025-07-23.",
     tags: "China fire product certificate, Class A fire door, GB 12955, steel-wood insulated fire door, CCCF",
