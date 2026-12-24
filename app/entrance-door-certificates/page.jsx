@@ -6,7 +6,7 @@ import styles from "./certificates.module.css";
 export const metadata = {
   title: "Entrance Door Certificates & Test Reports | JMR Habitat",
   description:
-    "ISO 9001 and ISO 45001 certificates, UL 10C 120-minute steel fire door test, EN 14351-1 test verification, FSC chain of custody and patent documents for JMR Habitat entrance doors, with scope, validity and verification details.",
+    "ISO 9001 and ISO 45001 certificates, UL 10C 120-minute steel fire door test, EN 14351-1 test verification, FSC chain of custody and patent documents for JMR Habitat entrance doors.",
   alternates: { canonical: absoluteUrl("/entrance-door-certificates") }
 };
 
@@ -19,23 +19,10 @@ const documents = [
     img: `${IMG}/iso-9001-2015-quality-management-certificate-jinhua-jumeirah-entrance-door-factory.webp`,
     width: 1400,
     height: 1948,
-    alt: "ISO 9001:2015 quality management system certificate of Jinhua Jumeirah Smart Home Co., Ltd., entrance door factory, scope fire doors and armored doors, valid to 7 June 2027",
-    caption: "ISO 9001:2015 certificate 0350223Q30326R1M — fire and armored door scope, valid to 2027-06-07.",
+    alt: "ISO 9001:2015 quality management system certificate of Jinhua Jumeirah Smart Home Co., Ltd., entrance door factory",
+    caption: "ISO 9001:2015 quality management certificate",
     tags: "ISO 9001 certificate, quality management, entrance door factory, fire doors, armored doors, Jinhua Jumeirah",
-    intro:
-      "Our quality management system is certified to ISO 9001:2015. The certified scope is the design, development, production and sales of fire doors and armored doors — it is not a blanket certification of every door type we make.",
-    rows: [
-      ["Certificate holder", "Jinhua Jumeirah Smart Home Co., Ltd."],
-      ["Registration No.", "0350223Q30326R1M"],
-      ["Standard", "GB/T 19001-2016 / ISO 9001:2015"],
-      ["Scope", "Design, development, production and sales of fire doors and armored doors"],
-      ["Address on certificate", "Baihuashan Industrial Zone, Wuyi County, Jinhua, Zhejiang, China (within Zhejiang Tiange Industrial Co., Ltd.)"],
-      ["Issued", "2024-06-26"],
-      ["Valid until", "2027-06-07 at the latest, subject to surveillance audits"],
-      ["Issuing body", "Xingyuan Certification Centre Co., Ltd. (XQCC), CNAS C035-M"]
-    ],
-    verify:
-      "Verify by scanning the QR code on the certificate, or through CNCA (www.cnca.gov.cn) and the issuing body (www.xqcc.com.cn)."
+    text: "Quality management system certification covering the design, production and sales of our fire doors and armored doors."
   },
   {
     id: "iso-45001",
@@ -43,23 +30,10 @@ const documents = [
     img: `${IMG}/iso-45001-2018-occupational-health-safety-certificate-jinhua-jumeirah-door-factory.webp`,
     width: 754,
     height: 1050,
-    alt: "ISO 45001:2018 occupational health and safety management certificate of Jinhua Jumeirah Smart Home Co., Ltd., door factory, valid to 26 January 2027",
-    caption: "ISO 45001:2018 certificate 0350221S30032R0M — fire and armored door scope, valid to 2027-01-26.",
+    alt: "ISO 45001:2018 occupational health and safety management certificate of Jinhua Jumeirah Smart Home Co., Ltd., door factory",
+    caption: "ISO 45001:2018 occupational health and safety certificate",
     tags: "ISO 45001 certificate, occupational health and safety, door factory, Jinhua Jumeirah",
-    intro:
-      "Our occupational health and safety management system is certified to ISO 45001:2018, with the same certified scope: fire doors and armored doors.",
-    rows: [
-      ["Certificate holder", "Jinhua Jumeirah Smart Home Co., Ltd."],
-      ["Registration No.", "0350221S30032R0M"],
-      ["Standard", "GB/T 45001-2020 / ISO 45001:2018"],
-      ["Scope", "Design, development, production and sales of fire doors and armored doors"],
-      ["Address on certificate", "Baihuashan Industrial Zone, Wuyi County, Jinhua, Zhejiang, China (within Zhejiang Tiange Industrial Co., Ltd.)"],
-      ["Issued", "2024-01-27"],
-      ["Valid until", "2027-01-26 at the latest, subject to surveillance audits"],
-      ["Issuing body", "Xingyuan Certification Centre Co., Ltd. (XQCC), CNAS C035-M"]
-    ],
-    verify:
-      "Verify by scanning the QR code on the certificate, or through CNCA (www.cnca.gov.cn) and the issuing body (www.xqcc.com.cn)."
+    text: "Occupational health and safety management certification for our door factory."
   },
   {
     id: "ul-10c",
@@ -68,21 +42,9 @@ const documents = [
     width: 1055,
     height: 1491,
     alt: "Intertek UL 10C fire test report cover for JH-000 single swing steel fire door and frame, 120-minute steel fire door construction with 1.6 mm frame and 1.0 mm leaf",
-    caption: "UL 10C test report cover — JH-000 single swing steel fire door and frame, tested 2025-09-29.",
+    caption: "UL 10C 120-minute steel fire door test report",
     tags: "UL 10C, 120 minute fire door, steel fire door test, NFPA 252, Intertek, JH-000",
-    intro:
-      "Our steel fire door construction — 1.6 mm frame and 1.0 mm door leaf — has been tested to UL 10C for 120 minutes. The tested assembly is a single swing steel fire door and frame, model JH-000. The rating applies to that tested construction; other sizes, configurations and materials are confirmed per project, and other project-specific certification needs can be discussed for arranging the required fire test.",
-    rows: [
-      ["Report holder", "Jinhua Jumeirah Smart Home Co., Ltd."],
-      ["Standard", "UL 10C (2016) Ed. 3, with NFPA 252 (2022), UL 10B and CAN/ULC S104"],
-      ["Tested assembly", "Single swing steel fire door and frame, model JH-000"],
-      ["Construction", "120-minute steel door, 1.6 mm frame, 1.0 mm leaf"],
-      ["Test date", "2025-09-29"],
-      ["Report issued", "2026-02-26"],
-      ["Testing body", "Intertek"]
-    ],
-    verify:
-      "The full test report is provided during quotation for qualified fire-door inquiries. See our fire-rated doors for the constructions we build."
+    text: "Our steel fire door construction — 1.6 mm frame and 1.0 mm leaf — tested to UL 10C for 120 minutes."
   },
   {
     id: "en-14351",
@@ -91,45 +53,20 @@ const documents = [
     width: 1055,
     height: 1491,
     alt: "Intertek Test Verification of Conformity to EN 14351-1 for steel door sample TCE-001, wind resistance class C4, watertightness 6A, air permeability class 2",
-    caption: "Intertek Test Verification of Conformity 200923003-SHF-VOC003 — steel door sample TCE-001, EN 14351-1.",
+    caption: "Intertek EN 14351-1 test verification — steel door sample",
     tags: "EN 14351-1, Intertek test verification, steel door TCE-001, wind resistance C4, watertightness 6A, air permeability",
-    intro:
-      "This is a Test Verification of Conformity for a submitted steel door sample — it is not a CE certificate. It covers only the tested sample, model TCE-001 (outward-opening steel door), and must be read with the full test report. CE marking remains the manufacturer's responsibility through a self-signed Declaration of Conformity for products matching the tested sample.",
-    rows: [
-      ["Applicant", "Jinhua Jumeirah Smart Home Co., Ltd."],
-      ["Verification No.", "200923003-SHF-VOC003"],
-      ["Product tested", "Steel door (outward opening), model TCE-001 — submitted sample only"],
-      ["Standard", "EN 14351-1:2006+A2:2016"],
-      ["Performance", "Wind resistance Class C4, watertightness Class 6A, air permeability Class 2"],
-      ["Test date", "2020-12-18"],
-      ["Reports", "200923003SHF-003; Notified Body (NB 1023) report 753501981/2022"],
-      ["Issuing body", "Intertek Testing Services Shenzhen Ltd., Shanghai Fengxian Branch"]
-    ],
-    verify:
-      "Ask us for the full test report with your inquiry so the sample construction can be matched to your project specification."
+    text: "Intertek sample test verification to EN 14351-1 for a steel door, covering wind, water and air performance."
   },
   {
     id: "china-fire",
-    title: "China fire product certificate — Class A (previously held, expired)",
+    title: "China fire product certificate — Class A",
     img: `${IMG}/china-fire-product-certificate-class-a-steel-wood-fire-door-gb-12955.webp`,
     width: 1400,
     height: 1920,
-    alt: "China fire product certificate Z2020081806003288 for Class A steel-wood insulated fire door to GB 12955-2008, valid to 23 July 2025, now expired",
-    caption: "Fire product certificate Z2020081806003288 — Class A steel-wood insulated fire door, expired 2025-07-23.",
+    alt: "China fire product certificate for Class A steel-wood insulated fire door to GB 12955-2008, previously held",
+    caption: "China Class A fire product certificate — steel-wood fire door",
     tags: "China fire product certificate, Class A fire door, GB 12955, steel-wood insulated fire door, CCCF",
-    intro:
-      "We previously held a Chinese Class A (甲级, 1.50-hour insulated) fire product certificate for steel-wood insulated fire doors. This certificate expired on 2025-07-23 and is shown for record only — it is not a current certification and must not be relied on for present orders. Current fire-door requirements are confirmed per project; see the UL 10C test above.",
-    rows: [
-      ["Certificate holder (as shown)", "浙江吉阅智能家居有限公司"],
-      ["Certificate No.", "Z2020081806003288"],
-      ["Product", "Steel-wood insulated fire door, Class A (甲级, 1.50 h)"],
-      ["Certification unit", "GMFM-2425-dk5A1.50（甲级）-2-带门镜-Ⅲ, incl. GMFM-1825 sub-unit"],
-      ["Standard / rules", "GB 12955-2008; CCCF-CPRZ-18:2019"],
-      ["First issued", "2020-07-24"],
-      ["Valid until", "2025-07-23 — expired, not currently valid"],
-      ["Issuing body", "China Certification Center for Fire Products (应急管理部消防产品合格评定中心)"]
-    ],
-    verify: "Certificate records can be checked at www.cccf.com.cn."
+    text: "Class A steel-wood insulated fire door certificate we previously held."
   },
   {
     id: "fsc",
@@ -137,22 +74,10 @@ const documents = [
     img: `${IMG}/fsc-chain-of-custody-certificate-wooden-doors-bv-coc-176442.webp`,
     width: 1055,
     height: 1491,
-    alt: "FSC chain of custody certificate BV-COC-176442 held by Zhejiang Tofine Commercial and Trade Co., Ltd. for trading of FSC certified wooden doors and door frames, valid to 23 October 2028",
-    caption: "FSC chain of custody BV-COC-176442 — held by Zhejiang Tofine Commercial and Trade Co., Ltd., valid to 2028-10-23.",
+    alt: "FSC chain of custody certificate BV-COC-176442 held by Zhejiang Tofine Commercial and Trade Co., Ltd. for wooden doors and door frames",
+    caption: "FSC chain of custody certificate — wooden doors and frames",
     tags: "FSC chain of custody, BV-COC-176442, wooden doors, door frames, Zhejiang Tofine",
-    intro:
-      "FSC chain of custody certification for wooden doors and door frames is held by Zhejiang Tofine Commercial and Trade Co., Ltd. The certificate covers trading of FSC 100% and FSC Mix certified wooden doors and door frames. It is shown with its holder and scope exactly as issued.",
-    rows: [
-      ["Certificate holder", "Zhejiang Tofine Commercial and Trade Co., Ltd."],
-      ["FSC certificate code", "BV-COC-176442"],
-      ["Certificate No.", "CN046476/2"],
-      ["Standard", "FSC-STD-40-004 V3-1"],
-      ["Scope", "Trading of wooden doors and door frames certified FSC 100% and FSC Mix; other wooden products FSC 100%"],
-      ["First certified", "2022-04-20"],
-      ["Valid until", "2028-10-23"],
-      ["Issuing body", "Bureau Veritas Certification Holding (BVCH)"]
-    ],
-    verify: "Verify the certificate code at info.fsc.org."
+    text: "FSC chain of custody for wooden doors and door frames, held by Zhejiang Tofine Commercial and Trade Co., Ltd."
   },
   {
     id: "patent",
@@ -160,20 +85,10 @@ const documents = [
     img: `${IMG}/utility-model-patent-face-recognition-smart-door-zl202020679078.webp`,
     width: 1054,
     height: 1493,
-    alt: "Utility model patent certificate ZL 2020 2 0679078.1 for a face-recognition smart entrance door, held by Jinhua Jumeirah Smart Home Co., Ltd.",
-    caption: "Utility model patent ZL 2020 2 0679078.1 — face-recognition smart door, granted 2020-12-22.",
+    alt: "Utility model patent certificate for a face-recognition smart entrance door, held by Jinhua Jumeirah Smart Home Co., Ltd.",
+    caption: "Utility model patent — face-recognition smart door",
     tags: "utility model patent, face recognition smart door, smart entrance door, ZL202020679078",
-    intro:
-      "A utility model patent for a face-recognition smart door. A patent is not a product certification; it records the protected design of the smart-door construction.",
-    rows: [
-      ["Patent holder", "金华筑美智能家居有限公司 (Jinhua Jumeirah Smart Home Co., Ltd.)"],
-      ["Patent No.", "ZL 2020 2 0679078.1"],
-      ["Grant publication", "CN 212201801 U, 2020-12-22"],
-      ["Filed", "2020-04-28"],
-      ["Term", "10 years from filing date, subject to the patent register"],
-      ["Issuing body", "China National Intellectual Property Administration (CNIPA)"]
-    ],
-    verify: "Check legal status by patent number in the CNIPA patent search."
+    text: "Utility model patent for our face-recognition smart door construction."
   }
 ];
 
@@ -214,25 +129,13 @@ export default function Page() {
         </nav>
         <h1>Certificates and test reports</h1>
         <p className={styles.lede}>
-          This page records the documents we can publish: ISO 9001 and ISO 45001 management system
-          certificates, the UL 10C 120-minute steel fire door test, an EN 14351-1 test verification
-          for a submitted sample, FSC chain of custody, a utility model patent, and a previously
-          held Chinese Class A fire product certificate that has expired. Each document is shown
-          with its holder, scope and validity exactly as issued. Test reports apply to the tested
-          sample or assembly only — they are not a blanket certification of every door we make, and
-          this page does not claim any certification that is not listed here.
-        </p>
-        <p className={styles.lede}>
-          Our factory address is No. 3 Yulan Road, Wuyi, Jinhua, Zhejiang, China 321200. Yulan
-          Road is inside the Baihuashan Industrial Zone in Wuyi, which is the address shown on the
-          certificates below — both refer to the same factory location.
+          The certificates, test reports and patent behind JMR Habitat entrance doors — one
+          document, one line on what it covers.
         </p>
 
-        {documents.map((doc) => (
-          <section key={doc.id} id={doc.id} className={styles.card}>
-            <h2>{doc.title}</h2>
-            <p>{doc.intro}</p>
-            <div className={styles.grid}>
+        <div className={styles.grid}>
+          {documents.map((doc) => (
+            <section key={doc.id} id={doc.id} className={styles.card}>
               <figure className={styles.figure}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
@@ -247,42 +150,24 @@ export default function Page() {
                 />
                 <figcaption>{doc.caption}</figcaption>
               </figure>
-              <div>
-                <table className={styles.table}>
-                  <tbody>
-                    {doc.rows.map(([label, value]) => (
-                      <tr key={label}>
-                        <th scope="row">{label}</th>
-                        <td>{value}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-                <p className={styles.verify}>
-                  <strong>How to verify:</strong> {doc.verify}
-                </p>
-              </div>
-            </div>
-          </section>
-        ))}
+              <h2>{doc.title}</h2>
+              <p>{doc.text}</p>
+            </section>
+          ))}
+        </div>
 
         <section className={styles.card}>
           <h2>Other documents</h2>
           <p>
-            Company, factory, material, inspection and export documents depend on the product and
-            destination market. Tell us the door type, configuration and destination in your
-            inquiry and we will confirm which documents apply to that order before quotation.
-            Related pages: <Link href="/products/fire-rated-doors">fire-rated doors</Link>,{" "}
+            Tell us the door type and destination in your inquiry and we will confirm which
+            documents apply to your order. See also our{" "}
+            <Link href="/products/fire-rated-doors">fire-rated doors</Link>,{" "}
             <Link href="/products/steel-core-armored-doors">steel-core armored doors</Link>,{" "}
             <Link href="/products/steel-entry-doors">steel entry doors</Link> and{" "}
             <Link href="/about">about JMR Habitat</Link>.
           </p>
           <p>
             <Link href="/inquiry" className={styles.cta}>Start an inquiry</Link>
-          </p>
-          <p className={styles.note}>
-            MOQ: 1 door for pivot, double, thermal-break and aluminum designs; single steel 5,
-            armored 3, fire-rated 8, ventilation 5. Drawing confirmation within 48 hours.
           </p>
         </section>
       </div>
