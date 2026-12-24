@@ -156,7 +156,7 @@ export default function SiteShell({ children }) {
             <Link href="/" className="footer-logo">JMR <span>Habitat</span></Link>
             <p className="footer-tagline">Entrance Door Manufacturer · Factory Direct</p>
             <p className="footer-intro">We manufacture custom steel, aluminum, armored and pivot entrance doors in Wuyi, China, supplying homeowners, builders, architects and project buyers in 30+ countries since 2012.</p>
-            <div className="footer-badges"><span>ISO 9001</span><span>ISO 14001</span><span>Since 2012</span></div>
+            <div className="footer-badges"><span>ISO 9001</span><span>ISO 45001</span><span>Since 2012</span></div>
             <div className="footer-contact-card">
               <div><i className="fas fa-building" /><div><small>Company</small><strong>Jinhua Jumeirah Smart Home Co., Ltd.</strong></div></div>
               <div><i className="fas fa-location-dot" /><div><small>Factory Address</small><strong>No. 3 Yulan Road, Wuyi, Jinhua, Zhejiang, China 321200</strong></div></div>
@@ -206,6 +206,7 @@ export default function SiteShell({ children }) {
             <h3>Company</h3>
             <ul>
               <li><Link href="/about">About JMR Habitat</Link></li>
+              <li><Link href="/entrance-door-certificates">Certificates</Link></li>
               <li><Link href="/products">Products</Link></li>
               <li><Link href="/door-designs">Door Designs</Link></li>
               <li><Link href="/blog">Blog</Link></li>

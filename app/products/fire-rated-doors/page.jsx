@@ -280,6 +280,7 @@ export default function FireRatedDoorsPage() {
             </div>
           </div>
         </section>
+      <div className="container" style={{ padding: "0 0 48px" }}><p>See our <a href="/entrance-door-certificates">UL 10C and other certificates</a> for ISO 9001 / ISO 45001 scope, validity and verification details.</p></div>
       </main>
     </SiteShell>
   );

@@ -4,7 +4,7 @@
 
 Key facts:
 - Legal name: Jinhua Jumeirah Smart Home Co., Ltd.
-- Factory: No. 3 Yulan Road, Wuyi, Jinhua, Zhejiang, China 321200. 15,000 m², 300+ team, about 2,000 doors per month, exports to 30+ countries, ISO 9001 and ISO 14001.
+- Factory: No. 3 Yulan Road, Wuyi, Jinhua, Zhejiang, China 321200. 15,000 m², 300+ team, about 2,000 doors per month, exports to 30+ countries, ISO 9001 and ISO 45001.
 - Product scope: custom entrance doors, pivot doors, modern aluminum front doors, thermal break aluminum doors, steel entry doors, steel-core armored doors, front doors with glass and sidelights, double entry doors, arched front doors, fire-rated doors.
 - Customization: size, finish, glass type, hardware and configuration built to project drawings, within each system's engineered limits.
 - Ordering: MOQ 1 door for pivot, double, thermal-break, aluminum and glass/sidelight custom configurations; 5 doors for a single steel door; 3 doors for a single steel-core armored door; 8 doors for fire-rated doors; 5 doors for ventilation doors; sample lead time 25 days; production 30-45 days; FOB Shanghai/Ningbo, DDP available. Prices are quoted per project and are not published.
@@ -144,3 +144,13 @@ Key facts:
 - Terms of Service: https://jmrhabitat.com/terms-of-service
 - Disclaimer: https://jmrhabitat.com/disclaimer
 - Refund Policy: https://jmrhabitat.com/refund-policy
+
+## Certificates and test reports
+- Certificates page: https://jmrhabitat.com/entrance-door-certificates
+- ISO 9001:2015 (0350223Q30326R1M, valid to 2027-06-07) and ISO 45001:2018 (0350221S30032R0M, valid to 2027-01-26), holder Jinhua Jumeirah Smart Home Co., Ltd.; certified scope is design, development, production and sales of fire doors and armored doors only.
+- UL 10C 120-minute steel fire door test (1.6 mm frame, 1.0 mm leaf, single swing steel door JH-000, tested 2025-09-29); full report provided during quotation for qualified inquiries.
+- EN 14351-1 Intertek Test Verification of Conformity for steel door sample TCE-001 (wind C4, watertightness 6A, air permeability 2) — sample-only test verification, not a CE certificate.
+- FSC chain of custody BV-COC-176442 held by Zhejiang Tofine Commercial and Trade Co., Ltd., trading of FSC certified wooden doors and frames, valid to 2028-10-23.
+- Chinese Class A fire product certificate Z2020081806003288 expired 2025-07-23; shown for record, not currently valid.
+- Utility model patent ZL 2020 2 0679078.1, face-recognition smart door.
+- Factory address No. 3 Yulan Road, Wuyi is inside Baihuashan Industrial Zone, the address shown on certificates.

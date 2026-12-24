@@ -164,7 +164,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
     images: [video.thumbnailUrl]
   }));
 
+
+  const certificatesRoute: MetadataRoute.Sitemap = [
+    {
+      url: absoluteUrl("/entrance-door-certificates"),
+      lastModified: lastModifiedFor("/entrance-door-certificates"),
+      changeFrequency: "monthly",
+      priority: 0.6,
+      images: imageEntries([
+        "/assets/images/certificates/iso-9001-2015-quality-management-certificate-jinhua-jumeirah-entrance-door-factory.webp",
+        "/assets/images/certificates/iso-45001-2018-occupational-health-safety-certificate-jinhua-jumeirah-door-factory.webp",
+        "/assets/images/certificates/ul-10c-120-minute-steel-fire-door-test-report-jh-000-intertek.webp",
+        "/assets/images/certificates/intertek-en-14351-1-test-verification-steel-door-tce-001-wind-water-air.webp",
+        "/assets/images/certificates/china-fire-product-certificate-class-a-steel-wood-fire-door-gb-12955.webp",
+        "/assets/images/certificates/fsc-chain-of-custody-certificate-wooden-doors-bv-coc-176442.webp",
+        "/assets/images/certificates/utility-model-patent-face-recognition-smart-door-zl202020679078.webp"
+      ])
+    }
+  ];
+
   return [
+    ...certificatesRoute,
     ...videoWatchRoutes,
     ...staticRoutes,
     ...legalRoutes,
