@@ -12,7 +12,7 @@ export const metadata = createPageMetadata({
   title: "Ventilation Doors with Removable Washable Screen Mesh",
   description:
     "Ventilation doors and ventilated front doors with openable panels, a door ventilation grille and removable washable screen mesh. Explore the 2130 steel-leaf ventilation door with aluminum carved panels and the JT-6004 steel vented front door in custom sizes.",
-  keywords: ["ventilation doors", "ventilation door", "ventilated door", "ventilated doors", "door with ventilation", "vented front door", "door ventilation grille", "aluminum carved ventilation panel", "removable washable screen mesh", "openable ventilation panel"],
+  keywords: ["ventilation doors", "ventilation door", "ventilated door", "ventilated doors", "door with ventilation", "vented front door", "door ventilation grille", "aluminum carved ventilation panel", "carved front door", "removable washable screen mesh", "openable ventilation panel"],
   path: "/products/ventilation-doors"
 });
 

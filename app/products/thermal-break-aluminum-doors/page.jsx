@@ -11,10 +11,10 @@ import shared from "../products.module.css";
 import styles from "../modern-aluminum-front-doors/page.module.css";
 
 export const metadata = createPageMetadata({
-  title: "Thermal Break Aluminum Entrance Doors",
+  title: "Insulated Entry Doors & Thermal Break Aluminum Front Doors",
   description:
     "Thermal break aluminum entrance doors with a PA66 polyamide insulating strip: insulated front doors for cold regions and heated homes. Explore HT-01, HT-02 and HT-03.",
-  keywords: ["thermal break aluminum doors", "thermal break front door", "insulated front door", "thermal break entrance door", "cold climate front door", "thermally broken aluminum door"],
+  keywords: ["insulated entry door", "insulated front door", "thermal break aluminum doors", "thermal break front door", "thermal break entrance door", "cold climate front door", "thermally broken aluminum door", "insulated exterior door"],
   path: "/products/thermal-break-aluminum-doors"
 });
 
@@ -88,7 +88,7 @@ export default function ThermalBreakAluminumDoorsPage() {
           <div className="container">
             <div className={shared.split}>
               <div>
-                <h1 className={styles.heroTitle}>Thermal Break Aluminum Entrance Doors</h1>
+                <h1 className={styles.heroTitle}>Insulated Entry Doors with Thermal Break Aluminum</h1>
                 <p className={shared.lead}>
                   Insulated front doors for cold regions and heated homes: a PA66 polyamide thermal break strip
                   separates the inner and outer aluminum profile, keeping the inner surface warmer and reducing

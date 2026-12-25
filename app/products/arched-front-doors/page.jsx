@@ -15,7 +15,7 @@ export const metadata = createPageMetadata({
   title: "Arched Front Door Designs in Custom Sizes",
   description:
     "Find an arched front door made to your opening profile. Explore round-top entrances, steel or aluminum systems, glazing and double-door configurations.",
-  keywords: ["arched front door", "custom arched doors", "arched front doors", "round top front door", "arched exterior doors", "arched double front doors", "arched steel front door"],
+  keywords: ["arched front door", "custom arched doors", "arched front doors", "round top front door", "arched exterior doors", "arched double front doors", "arched steel front door", "arched front door with glass", "arched glass front door", "single arched front door", "arched entry door"],
   path: "/products/arched-front-doors"
 });
 
@@ -83,6 +83,11 @@ const faqs = [
     question: "Can an arched entrance include glass and sidelights?",
     answer:
       "Yes. Glass can be set into the curved head or the body of the leaf, and sidelights or a transom can be combined in the same opening."
+  },
+  {
+    question: "How large can an arched front door be?",
+    answer:
+      "Arched doors are made up to 3400 mm high by 2200 mm wide overall. Single and double arched front doors, and arched doors with glass, are all built to the measured opening within that envelope."
   },
   {
     question: "What do you need to quote an arched door?",

@@ -10,10 +10,10 @@ import shared from "../products.module.css";
 import styles from "../modern-aluminum-front-doors/page.module.css";
 
 export const metadata = createPageMetadata({
-  title: "Fire Rated Entrance Doors for Projects",
+  title: "Fire Rated Entry Doors & Fire Rated Entrance Doors",
   description:
     "Steel fire rated entrance doors certified to UL 10C for 120 minutes, for hotel and apartment projects. Other ratings and standards can be discussed for project testing.",
-  keywords: ["fire rated entrance doors", "fire rated apartment entrance doors", "fire rated steel entrance doors", "fire door project specification"],
+  keywords: ["fire rated entry door", "fire rated entrance doors", "fire rated front door", "fire rated apartment entrance doors", "fire rated steel entrance doors", "fire door project specification", "UL 10C fire door"],
   path: "/products/fire-rated-doors"
 });
 
@@ -87,7 +87,12 @@ const faqs = [
   {
     question: "Are your fire rated doors certified?",
     answer:
-      "Yes. Our steel fire door assembly is certified to UL 10C for 120 minutes. The certificate is not published on this site; send your project details and, once the requirement is confirmed suitable, we share the certificate during quotation. For other standards or ratings, we can discuss arranging the required test." 
+      "Yes. Our steel fire door assembly is certified to UL 10C for 120 minutes. The UL 10C report cover is shown on our certificates page; full documentation is shared after a qualified project inquiry. For other standards or ratings, we can discuss arranging the required test." 
+  },
+  {
+    question: "What is the minimum order for fire rated entry doors?",
+    answer:
+      "The minimum order is 8 fire rated doors. Send the rating standard, wall type and opening sizes so the assembly can be quoted as a tested set."
   },
   {
     question: "Can fire rated entrance doors include glass?",
@@ -140,7 +145,7 @@ export default function FireRatedDoorsPage() {
           <div className="container">
             <div className={shared.split}>
               <div>
-                <h1 className={styles.heroTitle}>Fire Rated Entrance Doors</h1>
+                <h1 className={styles.heroTitle}>Fire Rated Entry Doors</h1>
                 <p className={shared.lead}>
                   Fire rated entrance door assemblies built to the rating and standard named in your project
                   documents, in steel or aluminum systems, single or double leaf, with glazed apertures where the
