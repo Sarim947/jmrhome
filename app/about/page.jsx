@@ -1,302 +1,154 @@
 import Link from "next/link";
 import SiteShell from "@/components/SiteShell";
-import { createPageMetadata } from "@/lib/metadata";
+import { absoluteUrl, createPageMetadata, siteUrl } from "@/lib/metadata";
+import JsonLd from "@/components/JsonLd";
 import styles from "./about.module.css";
-import { sizeAttrs } from "@/lib/imageSizes";
+import photoSizes from "./factoryPhotoSizes.json";
 
-const heroImage = "/assets/images/about/architectural-habitat-entrance.png";
-const beliefImage = "/assets/images/daily/Walnut Accent Elite render.jpg";
-const visionImage = "/assets/images/inspiration/20260613_10_final.webp";
-
+const base = "/assets/images/about/factory-2026/";
+// Exact factory coordinates supplied by the owner; no street-name geocoding.
+const factoryCoordinates = "28.96205231046018,119.83777883823241";
+const factoryMapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(factoryCoordinates)}`;
+const factoryMapEmbed = `https://www.google.com/maps?q=${encodeURIComponent(factoryCoordinates)}&output=embed&hl=en&z=17`;
+const pageTitle = "About JMR Habitat | Custom Entrance Door Manufacturer";
+const pageDescription = "Discover JMR Habitat, a custom entrance door manufacturer in Wuyi, China. Explore our steel and aluminum doors, craftsmanship and approach to your project.";
+const heroPhoto = `${base}wuyi-door-factory-aerial.webp`;
+const heroPhotoAlt = "Aerial view of JMR Habitat's production buildings in Wuyi, Zhejiang, China";
+const heroDimensions = photoSizes["wuyi-door-factory-aerial"];
 export const metadata = createPageMetadata({
-  title: "About JMR Habitat | Custom Entrance Door Manufacturer",
+  title: pageTitle,
   absoluteTitle: true,
-  description:
-    "Meet JMR Habitat, a China-based custom entrance door manufacturer. See the workshop, production steps, inspection and packaging behind our project door systems.",
+  description: pageDescription,
   keywords: ["JMR Habitat", "custom entrance door manufacturer", "custom door factory", "architectural door manufacturer"],
-  path: "/about"
+  path: "/about",
+  image: heroPhoto,
+  imageAlt: heroPhotoAlt,
+  openGraph: {
+    images: [{ url: absoluteUrl(heroPhoto), ...heroDimensions, alt: heroPhotoAlt }]
+  }
 });
 
-const buildCategories = [
-  {
-    title: "Architectural Doors",
-    image: "/assets/images/products/hires/pivot-prime-5893.webp",
-    alt: "Architectural pivot entrance door",
-    text: "Entry doors, pivot doors and courtyard doors configured around the facade and opening size."
-  },
-  {
-    title: "Specialty Door Systems",
-    image: "/assets/images/blog/pivot-sealing-system.jpg",
-    alt: "Performance door sealing system detail",
-    text: "Fire-rated doors, passive-house concepts and systems where sealing and hardware matter."
-  },
-  {
-    title: "Windows & Railings",
-    image: "/assets/images/inspiration/20260613_4_final.webp",
-    alt: "Architectural glazing and railing concept",
-    text: "Window systems and aluminum railings designed to sit naturally beside the entrance."
-  },
-  {
-    title: "Outdoor Living",
-    image: "/assets/images/inspiration/20260613_8_final.webp",
-    alt: "Outdoor architectural living concept",
-    text: "Garden and outdoor products where the threshold continues into terraces and landscape."
+const aboutPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "@id": absoluteUrl("/about#webpage"),
+  url: absoluteUrl("/about"),
+  name: pageTitle,
+  description: pageDescription,
+  inLanguage: "en",
+  isPartOf: { "@id": `${siteUrl}/#website` },
+  mainEntity: { "@id": `${siteUrl}/#organization` },
+  publisher: { "@id": `${siteUrl}/#organization` },
+  primaryImageOfPage: {
+    "@type": "ImageObject",
+    contentUrl: absoluteUrl(heroPhoto),
+    caption: heroPhotoAlt,
+    ...heroDimensions
   }
+};
+
+function Photo({ name, alt, eager = false, sizes = "(max-width: 700px) 100vw, 50vw", ...props }) {
+  const { width, height } = photoSizes[name];
+  return <img src={`${base}${name}.webp`} srcSet={`${base}${name}-640.webp 640w, ${base}${name}.webp ${width}w`} sizes={sizes} width={width} height={height} alt={alt} loading={eager ? "eager" : "lazy"} fetchPriority={eager ? "high" : undefined} decoding="async" {...props} />;
+}
+
+const processes = [
+  { name: "metal-sheet-laser-cutting", title: "Sheet cutting", alt: "Laser cutting head working on metal sheet in the JMR Habitat door workshop", text: "Metal sheets are cut into components for the specified door design." },
+  { name: "door-panel-press-brake", title: "Panel forming", alt: "Operator forming a door panel on a press brake in the factory", text: "Cut panels are formed on the press brake before the next production stage." },
+  { name: "aluminum-profile-machining", title: "Profile machining", alt: "Aluminum profile positioned on machining equipment at the JMR Habitat factory", text: "Aluminum profiles are machined for the selected frame and hardware configuration." },
+  { name: "robotic-frame-welding", title: "Frame welding", alt: "Robotic welding arm joining a metal frame in the door production workshop", text: "Welding brings the metal frame components together before further assembly." },
+  { name: "door-leaf-assembly-bench", title: "Door assembly", alt: "Worker assembling a door leaf on a clamped workbench beside stacked door panels", text: "The door leaf is assembled at the workbench, with components fitted to the chosen construction." },
+  { name: "door-panel-hand-finishing", title: "Hand finishing", alt: "Worker carefully finishing decorative moulding on a light-coloured door panel", text: "Panel edges and decorative mouldings are finished by hand." }
 ];
 
-const processSteps = [
-  {
-    title: "Understand the Project",
-    text: "Every project begins with architecture, not products."
-  },
-  {
-    title: "Configure the Right Solution",
-    text: "Products are configured instead of selected from a fixed catalog."
-  },
-  {
-    title: "Develop the Design",
-    text: "Proportions, finishes and hardware are refined before production."
-  },
-  {
-    title: "Manufacture with Control",
-    text: "Production follows the approved configuration, not guesswork."
-  },
-  {
-    title: "Support Global Delivery",
-    text: "Export details are coordinated around project timing and destination."
-  }
-];
-
-const reasons = [
-  {
-    title: "Design Flexibility",
-    text: "We work with non-standard openings, finishes, structures and hardware choices because most good projects do not start from a catalog size."
-  },
-  {
-    title: "Product Thinking",
-    text: "A door is judged by how it looks, opens, seals, locks and ages. We consider those decisions together before production starts."
-  },
-  {
-    title: "Engineering Confidence",
-    text: "Our China-based production base helps turn custom engineering decisions into controlled sampling, pricing and export coordination."
-  }
-];
-
-const factoryScenes = [
-  {
-    title: "Workshop Production",
-    image: "/assets/images/about/factory/workshop1.webp",
-    alt: "JMR Habitat workshop production floor"
-  },
-  {
-    title: "Precision Cutting",
-    image: "/assets/images/about/factory/laser-cutting-scaled.webp",
-    alt: "Laser cutting equipment preparing aluminum door components"
-  },
-  {
-    title: "Frame Welding",
-    image: "/assets/images/about/factory/worker-welding.webp",
-    alt: "Worker welding metal frame components"
-  },
-  {
-    title: "Door Assembly",
-    image: "/assets/images/about/factory/worker-assembling.webp",
-    alt: "Worker assembling custom door components"
-  },
-  {
-    title: "Quality Inspection",
-    image: "/assets/images/about/factory/worker-processing-check.webp",
-    alt: "Worker inspecting processed metal components"
-  },
-  {
-    title: "Wood Crate Packing",
-    image: "/assets/images/about/factory/door-wood-crate.webp",
-    alt: "Finished door products packed in export wood crates"
-  }
+const packing = [
+  { name: "wood-crate-preparation", title: "Wooden packaging", alt: "Worker fastening the wooden packaging around a door before dispatch", text: "Wooden packaging is prepared around the door." },
+  { name: "crated-doors-ready-for-dispatch", title: "Protected for transit", alt: "Closed wooden door crates with reinforced corners and strapping in the factory", text: "Closed crates protect the doors during handling and transport." },
+  { name: "forklift-handling-crated-doors", title: "Dispatch", alt: "Forklift moving a stack of crated doors inside the factory dispatch area", text: "Packed orders are moved through the dispatch area." }
 ];
 
 export default function AboutPage() {
-  return (
-    <SiteShell>
-      <main className={styles.aboutPage}>
-        <section className={styles.hero}>
-          <div className="container">
-            <div className={styles.heroIntro}>
-              <span className={styles.eyebrow}>Architectural Door & Living Systems</span>
-              <h1>About JMR Habitat</h1>
-              <p>
-                We create architectural entrance and living systems that combine engineering, customization and timeless design—helping architects, designers and builders transform ideas into buildings people remember.
-              </p>
-              <p>
-                JMR Habitat is the brand of Jinhua Jumeirah Smart Home Co., Ltd.,
-                manufacturing in Wuyi, Jinhua, Zhejiang, China since 2012. Our
-                15,000 m² factory and 300+ team produce about 2,000 custom doors
-                a month for projects in 30+ countries.
-              </p>
-            </div>
+  return <SiteShell><JsonLd data={aboutPageSchema} /><main className={styles.page}>
+    <section className={styles.hero} aria-labelledby="about-heading">
+      <div className={`container ${styles.heroGrid}`}>
+        <div className={styles.heroCopy}>
+          <p className={styles.eyebrow}>About JMR Habitat · Wuyi, China</p>
+          <h1 id="about-heading">About<br />JMR Habitat</h1>
+          <p className={styles.lead}>Entrance doors, considered in every detail.</p>
+          <p>JMR Habitat is a custom entrance door manufacturer based in Wuyi, Zhejiang, China. Our steel, aluminum, armored and pivot doors bring proportion, finish and everyday function together for homeowners, architects and project partners.</p>
+          <div className={styles.actions}>
+            <a href="#inside-factory" className={styles.primaryAction}>Discover our approach <span aria-hidden="true">↓</span></a>
+            <Link href="/inquiry" className={styles.textLink}>Discuss your project <span aria-hidden="true">↗</span></Link>
           </div>
+        </div>
+        <figure className={styles.heroPhoto}>
+          <Photo name="wuyi-door-factory-aerial" alt={heroPhotoAlt} eager />
+          <figcaption><span>JMR Habitat · Wuyi</span><span>Wuyi · Zhejiang · China</span></figcaption>
+        </figure>
+      </div>
+      <dl className={`container ${styles.stats}`}>
+        <div><dt>Since</dt><dd>2012<small>Manufacturing experience</small></dd></div>
+        <div><dt>Factory area</dt><dd>15,000 <span>m²</span><small>Space for production</small></dd></div>
+        <div><dt>Team</dt><dd>300<span>+</span><small>People behind the work</small></dd></div>
+        <div><dt>Projects in</dt><dd>30<span>+</span><small>Countries served</small></dd></div>
+      </dl>
+    </section>
 
-          <figure className={styles.heroImage}>
-            <img {...sizeAttrs(heroImage)} src={heroImage} alt="JMR Habitat custom entrance door on a modern villa" loading="eager" fetchPriority="high" />
-          </figure>
+    <nav className={`container ${styles.jumpNav}`} aria-label="Discover JMR Habitat">
+      <span>A closer look</span><a href="#inside-factory">The workshop</a><a href="#production">Making your door</a><a href="#packing">Packing & dispatch</a><a href="#visit">Visit & contact</a>
+    </nav>
 
-          <div className="container">
-            <div className={styles.heroFooter}>
-              <p>
-                We start with the moment a building meets a person: the approach, the threshold, the door, the hardware, the view beyond it.
-              </p>
-              <div className={styles.actions}>
-                <Link href="/inquiry" className={styles.primaryAction}>
-                  Start an Inquiry
-                </Link>
-                <Link href="/products" className={styles.secondaryAction}>
-                  Explore Products
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
+    <section id="inside-factory" className={styles.section} aria-labelledby="inside-heading">
+      <div className="container">
+        <header className={styles.sectionHeader}><div><p className={styles.eyebrow}>01 / Our setting</p><h2 id="inside-heading">Our Wuyi<br />workshop.</h2></div><p>Our work begins with the relationship between an entrance and its surroundings. In Wuyi, material preparation, machining and assembly bring a chosen design into physical form.</p></header>
+        <figure className={styles.workshopPhoto}><Photo name="door-factory-workshop-overview" alt="Wide view of JMR Habitat's production workshop with machining equipment, workbenches and metal components" sizes="100vw" /><figcaption><span>The Wuyi workshop</span><span>Machining equipment, workstations and material handling</span></figcaption></figure>
+      </div>
+    </section>
 
-        <section className={styles.storySection}>
-          <div className="container">
-            <h2>JMR Habitat at a Glance</h2>
-            <ul>
-              <li><strong>Founded:</strong> 2012</li>
-              <li><strong>Factory:</strong> No. 3 Yulan Road, Wuyi, Jinhua, Zhejiang, China 321200</li>
-              <li><strong>Factory area:</strong> 15,000 m²</li>
-              <li><strong>Team:</strong> 300+</li>
-              <li><strong>Output:</strong> about 2,000 custom doors per month</li>
-              <li><strong>Projects:</strong> 30+ countries</li>
-              <li><strong>Email:</strong> info@jmrhabitat.com</li>
-            </ul>
-          </div>
-        </section>
+    <section id="production" className={`${styles.section} ${styles.tinted}`} aria-labelledby="production-heading">
+      <div className="container">
+        <header className={styles.sectionHeader}><div><p className={styles.eyebrow}>02 / Materials & craft</p><h2 id="production-heading">Materials &<br />craftsmanship.</h2></div><p>Steel and aluminum call for different processes. Cutting, forming and machining establish the structure; assembly and hand finishing bring the details together.</p></header>
+        <div className={styles.processGrid}>{processes.map((item, index) => <figure className={styles.processCard} key={item.name}>
+          <Photo name={item.name} alt={item.alt} sizes="(max-width: 700px) 100vw, (max-width: 1000px) 50vw, 33vw" />
+          <figcaption><div><span>{String(index + 1).padStart(2, "0")}</span><h3>{item.title}</h3></div><p>{item.text}</p></figcaption>
+        </figure>)}</div>
+      </div>
+    </section>
 
-        <section className={`${styles.storySection} ${styles.warmSection}`}>
-          <div className={`container ${styles.storyGrid}`}>
-            <div className={styles.storyImage} aria-hidden="true">
-              <img {...sizeAttrs(beliefImage)} src={beliefImage} alt="" loading="lazy" />
-            </div>
-            <div className={styles.storyText}>
-              <span className={styles.eyebrow}>Why We Exist</span>
-              <h2>What We Believe</h2>
-              <p>We don't believe every project should begin with a catalog.</p>
-              <p>Architecture deserves more freedom than standard sizes and repetitive solutions.</p>
-              <p>Every entrance should respond to its architecture, environment and the people who live behind it.</p>
-              <p>JMR Habitat exists to make that response easier to specify, configure and produce.</p>
-            </div>
-          </div>
-        </section>
+    <section className={styles.section} aria-labelledby="assembly-heading">
+      <div className={`container ${styles.split}`}>
+        <figure className={styles.assemblyPhoto}><Photo name="assembled-glazed-entrance-doors" alt="Row of assembled dark entrance doors with glass panels and fitted handles on the factory production line" /><figcaption>Assembled entrance doors on the production line</figcaption></figure>
+        <div className={styles.splitCopy}><p className={styles.eyebrow}>The complete entrance</p><h2 id="assembly-heading">Designed<br />as a whole.</h2><p>The frame, leaf, glass and hardware need to work together. We confirm your opening dimensions, configuration, finish and hardware before production.</p><ol className={styles.checkList}>
+          <li><strong>Agree the specification</strong><span>Confirm the door type, size, opening direction and chosen details.</span></li>
+          <li><strong>Approve the drawing</strong><span>Check the configuration with your installer before signing off.</span></li>
+          <li><strong>Review before shipment</strong><span>We send finished-door photos and video for confirmation before packing.</span></li>
+        </ol><Link href="/blog/how-to-audit-an-oem-entry-door-manufacturer-in-china" className={styles.textLink}>What to check when choosing a manufacturer <span aria-hidden="true">↗</span></Link></div>
+      </div>
+    </section>
 
-        <section className={styles.productSection}>
-          <div className="container">
-            <div className={styles.sectionHeader}>
-              <span className={styles.eyebrow}>What We Build</span>
-              <h2>From Entrance to Habitat</h2>
-            </div>
-            <div className={styles.productGrid}>
-              {buildCategories.map((item) => (
-                <article className={styles.productItem} key={item.title}>
-                  <img {...sizeAttrs(item.image)} src={item.image} alt={item.alt} loading="lazy" />
-                  <h3>{item.title}</h3>
-                  <p>{item.text}</p>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
+    <section id="packing" className={`${styles.section} ${styles.tinted}`} aria-labelledby="packing-heading"><div className="container">
+      <header className={styles.sectionHeader}><div><p className={styles.eyebrow}>03 / From Wuyi to your project</p><h2 id="packing-heading">Ready for<br />the journey.</h2></div><p>The finished entrance is only part of the story. Wooden packaging and coordinated handling help protect the door as it travels from the workshop to your project.</p></header>
+      <div className={styles.packingGrid}>{packing.map(item => <figure className={styles.packingCard} key={item.name}><Photo name={item.name} alt={item.alt} sizes="(max-width: 700px) 100vw, 33vw" /><figcaption><h3>{item.title}</h3><p>{item.text}</p></figcaption></figure>)}</div>
+      <Link href="/blog/custom-front-door-lead-time" className={styles.textLink}>Drawing, production & shipping time <span aria-hidden="true">↗</span></Link>
+    </div></section>
 
-        <section className={`${styles.processSection} ${styles.warmSection}`}>
-          <div className={`container ${styles.processGrid}`}>
-            <div className={styles.processText}>
-              <span className={styles.eyebrow}>How We Work</span>
-              <h2>Configured before it is built.</h2>
-              <p>
-                Before production, we clarify the opening, structure, finish, hardware, locking method and delivery requirements. The work is quieter this way, and the result is better controlled.
-              </p>
-            </div>
-            <ol className={styles.steps}>
-              {processSteps.map((step, index) => (
-                <li key={step.title}>
-                  <span>{String(index + 1).padStart(2, "0")}</span>
-                  <div>
-                    <strong>{step.title}</strong>
-                    <p>{step.text}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </section>
+    <section className={styles.section} aria-labelledby="showroom-heading"><div className="container">
+      <header className={styles.sectionHeader}><div><p className={styles.eyebrow}>04 / The showroom</p><h2 id="showroom-heading">Experience<br />the details.</h2></div><p>See how proportions, textures and hardware work together at full scale. The showroom is a place to explore finishes and find a direction for your own entrance.</p></header>
+      <div className={styles.showroomGrid}><figure><Photo name="entrance-door-showroom" alt="JMR Habitat showroom displaying full-size wood-look and dark entrance door designs" /><figcaption>Full-size entrance designs and finishes</figcaption></figure><figure><Photo name="door-finishes-showroom" alt="Door showroom with different finishes and a hardware sample display beside a meeting table" /><figcaption>Door finishes and hardware references</figcaption></figure></div>
+      <div className={styles.categoryLinks}><span>Explore the collection</span><Link href="/products/modern-aluminum-front-doors">Aluminum entrance doors ↗</Link><Link href="/products/steel-entry-doors">Steel entry doors ↗</Link><Link href="/products/pivot-doors">Pivot entrance doors ↗</Link><Link href="/door-designs">All door designs ↗</Link></div>
+    </div></section>
 
-        <section className={styles.factorySection}>
-          <div className="container">
-            <div className={styles.factoryHeader}>
-              <div>
-                <span className={styles.eyebrow}>Production & Quality Control</span>
-                <h2>Built with visible control.</h2>
-              </div>
-              <p>
-                Real workshop scenes behind our custom architectural door and living systems, from material processing to assembly, inspection and export wood crate packing.
-              </p>
-            </div>
-            <div className={styles.factoryGrid}>
-              {factoryScenes.map((item) => (
-                <figure className={styles.factoryItem} key={item.title}>
-                  <img {...sizeAttrs(item.image)} src={item.image} alt={item.alt} loading="lazy" />
-                  <figcaption>{item.title}</figcaption>
-                </figure>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className={styles.trustSection}>
-          <div className={`container ${styles.trustGrid}`}>
-            <div>
-              <span className={styles.eyebrow}>Why Trust Us</span>
-              <h2>Why Architects and Distributors Work With Us</h2>
-            </div>
-            <div className={styles.reasonList}>
-              {reasons.map((item) => (
-                <article className={styles.reason} key={item.title}>
-                  <h3>{item.title}</h3>
-                  <p>{item.text}</p>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className={styles.visionSection}>
-          <figure className={styles.visionImage}>
-            <img {...sizeAttrs(visionImage)} src={visionImage} alt="Future architectural living concept with facade, outdoor space and landscape" loading="lazy" />
-          </figure>
-          <div className={`container ${styles.visionText}`}>
-            <span className={styles.eyebrow}>Where We Are Going</span>
-            <h2>Beyond the Entrance</h2>
-            <p>
-              JMR Habitat begins with doors because the entrance is where architecture becomes personal.
-            </p>
-            <p>
-              From there, the brand is growing toward outdoor living, windows, railings and architectural products that help partners shape the full edge between building, landscape and daily life.
-            </p>
-          </div>
-        </section>
-
-        <section className={styles.finalCta}>
-          <div className={`container ${styles.ctaInner}`}>
-            <span className={styles.eyebrow}>Next Step</span>
-            <h2>Have a project in mind?</h2>
-            <p>
-              Send the drawings, a reference image, or a rough idea. We will help you turn it into a product direction that can be priced, sampled and built.
-            </p>
-            <Link href="/inquiry" className={styles.primaryAction}>
-              Start an Inquiry
-            </Link>
-          </div>
-        </section>
-      </main>
-    </SiteShell>
-  );
+    <section id="visit" className={`${styles.section} ${styles.contactSection}`} aria-labelledby="visit-heading"><div className={`container ${styles.contactGrid}`}>
+      <div><p className={styles.eyebrow}>Your next entrance</p><h2 id="visit-heading">Let's talk about<br />your entrance.</h2><p>Planning a project or a factory visit? Send us your preferred model, opening dimensions and project destination so we can prepare for the conversation.</p><Link href="/inquiry" className={styles.primaryAction}>Start a conversation <span aria-hidden="true">↗</span></Link></div>
+      <dl className={styles.companyDetails}><div><dt>Company</dt><dd>Jinhua Jumeirah Smart Home Co., Ltd.<span>JMR Habitat · Entrance door manufacturer</span></dd></div><div><dt>Factory address</dt><dd>No. 3 Yulan Road, Wuyi, Jinhua, Zhejiang, China 321200</dd></div><div><dt>Contact</dt><dd><a href="mailto:info@jmrhabitat.com">info@jmrhabitat.com</a><a href="https://wa.me/8618767505685" target="_blank" rel="noopener noreferrer">WhatsApp: +86 187 6750 5685 ↗</a></dd></div><div><dt>Production</dt><dd>About 2,000 custom doors per month<span>Lead time and order quantity are confirmed for your chosen series.</span></dd></div></dl>
+      <div className={styles.mapPanel}>
+        <div className={styles.mapHeader}>
+          <div><p className={styles.eyebrow}>Visit JMR Habitat</p><h3>Find us in Wuyi, Zhejiang</h3><p>No. 3 Yulan Road, Wuyi, Jinhua, Zhejiang, China 321200</p></div>
+          <a href={factoryMapUrl} target="_blank" rel="noopener noreferrer" className={styles.textLink}>Open in Google Maps <span aria-hidden="true">↗</span></a>
+        </div>
+        <iframe src={factoryMapEmbed} title="Interactive Google Map showing the JMR Habitat factory location in Wuyi, Zhejiang, China" width="1200" height="420" loading="lazy" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
+        <p className={styles.mapNote}>Planning a visit? Contact us in advance to confirm your arrival and the factory entrance.</p>
+      </div>
+    </div></section>
+  </main></SiteShell>;
 }

@@ -1,0 +1,58 @@
+{
+  "wuyi-door-factory-aerial": {
+    "width": 1672,
+    "height": 941
+  },
+  "door-factory-workshop-overview": {
+    "width": 2000,
+    "height": 1498
+  },
+  "metal-sheet-laser-cutting": {
+    "width": 1000,
+    "height": 562
+  },
+  "door-panel-press-brake": {
+    "width": 1000,
+    "height": 625
+  },
+  "aluminum-profile-machining": {
+    "width": 1000,
+    "height": 563
+  },
+  "robotic-frame-welding": {
+    "width": 1000,
+    "height": 563
+  },
+  "door-leaf-assembly-bench": {
+    "width": 1000,
+    "height": 625
+  },
+  "door-panel-hand-finishing": {
+    "width": 1000,
+    "height": 563
+  },
+  "assembled-glazed-entrance-doors": {
+    "width": 1400,
+    "height": 1050
+  },
+  "wood-crate-preparation": {
+    "width": 1000,
+    "height": 563
+  },
+  "crated-doors-ready-for-dispatch": {
+    "width": 1400,
+    "height": 788
+  },
+  "forklift-handling-crated-doors": {
+    "width": 1000,
+    "height": 563
+  },
+  "entrance-door-showroom": {
+    "width": 1400,
+    "height": 788
+  },
+  "door-finishes-showroom": {
+    "width": 1000,
+    "height": 625
+  }
+}
