@@ -12,17 +12,17 @@ import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema, collectionServiceSchema, faqPageSchema } from "@/lib/schema";
 
 export const metadata = createPageMetadata({
-  title: "Pivot Doors for Custom Front Entrances",
+  title: "Pivot Front Door & Custom Pivot Entry Doors",
   description:
-    "Custom aluminum pivot doors for modern front entrances. Explore oversized sizes, panel finishes and pivot hardware, with drawings reviewed for your opening.",
-  keywords: ["pivot door", "pivot doors", "custom pivot doors", "pivot front door", "oversized pivot doors", "aluminum pivot doors", "aluminium pivot doors", "modern pivot front door"],
+    "Custom pivot front door and pivot entry door systems in aluminum: offset pivot doors and oversized front doors up to 2440 x 3550 mm, with MSTI, FritsJurgens or MENDOCK hardware reviewed for your opening.",
+  keywords: ["pivot front door", "pivot entry door", "offset pivot door", "oversized front door", "pivot door", "pivot doors", "custom pivot doors", "oversized pivot doors", "tall front door", "wide front door", "aluminum pivot doors", "aluminium pivot doors", "modern pivot front door"],
   path: "/products/pivot-doors"
 });
 
 const configurations = [
   { title: "Single-Leaf Pivot Doors", text: "Our pivot doors have one opening leaf only. Unequal and equal double pivot doors are not offered; fixed glass sidelights can accompany the single leaf." },
   { title: "Modern Pivot Front Door", text: "A pivoting front door turns on an offset floor-and-head axis. Our aluminum exterior pivot doors use a single opening leaf, with the frame, threshold and hardware specified for the project." },
-  { title: "Oversized Pivot Doors", text: "Large-format pivot doors available up to 2440 × 3550 mm overall frame size, subject to project review." },
+  { title: "Oversized Pivot Doors", text: "Oversized front doors and tall front door layouts as a single pivot leaf, available up to 2440 × 3550 mm overall frame size, subject to project review." },
   { title: "Aluminum Pivot Doors", text: "Aluminum pivot doors (aluminium pivot doors for Australian projects) use non-thermally broken profiles with custom panel and finish options.", href: "/products/modern-aluminum-front-doors" },
   { title: "Black Pivot Doors", text: "Matte black pivot front doors including the PZ-02 modern black aluminum pivot leaf.", href: "/products/black-front-doors" }
 ];
@@ -45,6 +45,10 @@ const designs = doorDesigns
   .map(({ name, img, altText, shortDesc, slug }) => ({ name, img, alt: altText, desc: shortDesc, slug }));
 
 const faqs = [
+  {
+    question: "What is a pivot front door?",
+    answer: "A pivot front door turns on an offset axis set into the floor and head of the frame, instead of side hinges. The offset pivot carries a wide, tall single leaf that a hinged door cannot, which is why oversized front doors are usually pivot doors."
+  },
   {
     question: "What sizes are available for custom pivot doors?",
     answer: "Our custom pivot doors start at approximately 48 × 80 in, with 72 × 96 in as a typical project size. Oversized doors can reach approximately 2440 × 3550 mm overall frame, subject to engineering review. Metric equivalents are provided in the specification table."
@@ -99,9 +103,9 @@ export default function PivotDoorsPage() {
           <div className="container">
             <div className={shared.split}>
               <div>
-                <h1 className={styles.heroTitle}>Pivot Doors for Custom Front Entrances</h1>
+                <h1 className={styles.heroTitle}>Pivot Front Doors for Custom Entrances</h1>
                 <p className={shared.lead}>
-                  Custom pivot doors for modern front entrances, in custom sizes up to 2440 × 3550 mm overall frame dimensions.
+                  A custom pivot front door — also called a pivot entry door or offset pivot door — for modern entrances, in sizes up to 2440 × 3550 mm overall frame dimensions.
                   Aluminum construction, panel finishes and pivot hardware are reviewed for your opening.
                 </p>
                 <p className={styles.heroAux}>Custom sizes · Aluminum systems · MSTI, FritsJurgens or Olang pivot hardware · Custom glass</p>

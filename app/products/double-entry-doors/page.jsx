@@ -12,10 +12,10 @@ import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema, collectionServiceSchema, faqPageSchema } from "@/lib/schema";
 
 export const metadata = createPageMetadata({
-  title: "Double Entrance Doors in Custom Sizes",
+  title: "Double Front Doors & Double Entry Doors in Custom Sizes",
   description:
-    "Double entrance doors (double front doors) made to your opening: equal or unequal leaves up to 2300 x 3500 mm in aluminum, steel or aluminum systems, glass options, factory-direct from Wuyi, China since 2012.",
-  keywords: ["double entrance door", "double entrance doors", "double front doors", "double entry doors", "modern double front doors", "custom double front doors", "double front doors with glass", "unequal double front door"],
+    "Double front doors and double entry doors (double entrance doors) made to your opening: exterior double doors with equal or unequal leaves, glass options, factory-direct from Wuyi, China since 2012.",
+  keywords: ["double front doors", "exterior double doors", "double doors exterior", "double front entry doors", "exterior double front doors", "grand entry doors", "double entrance door", "double entrance doors", "double front doors", "double entry doors", "modern double front doors", "custom double front doors", "double front doors with glass", "unequal double front door"],
   path: "/products/double-entry-doors"
 });
 
@@ -97,7 +97,7 @@ export default function DoubleEntryDoorsPage() {
           <div className="container">
             <div className={shared.split}>
               <div>
-                <h1 className={styles.heroTitle}>Double Entrance Doors in Custom Sizes</h1>
+                <h1 className={styles.heroTitle}>Double Front Doors in Custom Sizes</h1>
                 <p className={shared.lead}>
                   A double entrance door is a pair of hinged leaves in one frame - also called double front
                   doors or double entry doors. JMR Habitat builds them to your opening in steel and aluminum:

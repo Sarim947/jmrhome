@@ -13,10 +13,10 @@ import YouTubeVideoSection from "@/components/YouTubeVideoSection";
 import { breadcrumbSchema, collectionServiceSchema, faqPageSchema } from "@/lib/schema";
 
 export const metadata = createPageMetadata({
-  title: "Steel Front Doors in Custom Sizes",
+  title: "Steel Front Doors & Steel Entry Doors in Custom Sizes",
   description:
-    "Custom steel front doors with black, wood-grain and textured finishes. Compare modern steel entry doors, panel designs and single or double configurations.",
-  keywords: ["custom steel front doors", "steel entry doors", "black steel front door", "modern steel front doors", "wood grain steel front door", "armored steel door"],
+    "Custom steel front doors and steel entry doors, including steel security door builds, in black, wood-grain and textured finishes. Single or double exterior steel doors made to project dimensions.",
+  keywords: ["steel front door", "steel front doors", "steel entry door", "steel entry doors", "steel security door", "steel security doors", "exterior steel doors", "custom steel front doors", "black steel front door", "modern steel front doors", "wood grain steel front door", "armored steel door"],
   path: "/products/steel-entry-doors"
 });
 
@@ -24,6 +24,7 @@ const configurations = [
   { title: "Modern Steel Entry Doors", text: "Clean steel entrance doors built around project dimensions and architectural detailing." },
   { title: "Custom Steel Doors", text: "Project-specific steel doors configured around size, finish and hardware requirements." },
   { title: "Steel Front Doors with Wood-Look Finishes", text: "Steel entrance doors with heat-transfer wood grain and custom finishes." },
+  { title: "Steel Security Doors", text: "Steel security door builds use a 1.0 mm galvanized steel leaf over a 2.0 mm frame with multi-point locking; for higher-security construction see the steel-core armored collection.", href: "/products/steel-core-armored-doors" },
   { title: "Black Steel Doors", text: "Black steel front doors including the classic panelled JMR-3670 in single or double assemblies.", href: "/products/black-front-doors" }
 ];
 
@@ -53,6 +54,7 @@ const designs = doorDesigns
   .map(({ name, img, altText, shortDesc, slug }) => ({ name, img: catalogImages[slug]?.src ?? img, alt: catalogImages[slug]?.alt ?? altText, desc: shortDesc, slug }));
 
 const faqs = [
+{"question":"What makes a steel door a steel security door?","answer":"Construction, not colour: leaf gauge, frame gauge, core and locking points. Our steel security door builds use a 1.0 mm galvanized steel leaf, a 2.0 mm galvanized frame and multi-point locking, and are built to the Chinese Grade 4 security-door standard where specified. For steel-core armored construction, see the armored collection."},
 {"question":"Can you supply custom size steel doors as well as stock-range models?","answer":"Custom steel entry doors are reviewed against your opening dimensions and selected construction. Stock-range models require confirmation of current sizes, handing, finish and quantity. A construction-family maximum size is not a stock-size list."},
 {"question":"Is a wood-look steel front door made from solid timber?","answer":"No. Wood-look describes a decorative finish on the steel door. Compare the model photographs and approve the grain direction and finish sample before ordering."},
 {"question":"What should I send for a steel entry door quotation?","answer":"Provide the structural opening width and height, units, wall depth, finished floor level, project country and reference model. Note the leaf arrangement, opening direction, finish and any proposed glazing, sidelights or transom. Confirm the final frame dimensions on the project drawing."},
@@ -103,10 +105,9 @@ export default function SteelEntryDoorsPage() {
           <div className="container">
             <div className={shared.split}>
               <div>
-                <h1 className={styles.heroTitle}>Steel Front Doors in Custom Sizes</h1>
+                <h1 className={styles.heroTitle}>Steel Front Doors &amp; Steel Entry Doors</h1>
                 <p className={shared.lead}>
-                  Custom steel entry doors built around project dimensions, architectural requirements and custom
-                  finishes.
+                  Custom steel front doors and steel entry doors built around project dimensions — exterior steel doors in single, double and steel security door configurations, with custom finishes.
                 </p>
                 <p className={styles.heroAux}>Custom sizes · Steel systems · Glass options · Custom finishes</p>
                 <div className={shared.ctaActions}>
@@ -118,7 +119,7 @@ export default function SteelEntryDoorsPage() {
               <div className={shared.splitImage}>
                 <img
                   width={1200} height={896} src="/assets/images/products/hires/j-2009.webp"
-                  alt="Modern steel entry door" loading="eager" fetchPriority="high"
+                  alt="Modern steel front door — custom steel entry door in a dark finish" loading="eager" fetchPriority="high"
                 />
               </div>
             </div>

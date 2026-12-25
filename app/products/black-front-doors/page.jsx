@@ -12,7 +12,7 @@ export const metadata = createPageMetadata({
   title: "Black Front Doors | Modern Black Entry Doors in Steel & Aluminum",
   description:
     "Black front doors and black entry doors made to custom sizes: modern black pivot doors, black steel doors, black fluted designs and black doors with glass or sidelights. Exterior black doors from the JMR Habitat entrance door factory.",
-  keywords: ["black front doors", "black door", "black doors", "black entry doors", "black doors exterior", "black modern front door", "black steel doors", "black pivot door", "black glass front door", "black double doors", "matte black front door"],
+  keywords: ["black front door", "black front doors", "black front door with glass", "black front door with sidelights", "modern black front door", "black double front doors", "black front door with sidelights", "black door", "black doors", "black entry doors", "black doors exterior", "black modern front door", "black steel doors", "black pivot door", "black glass front door", "black double doors", "matte black front door"],
   path: "/products/black-front-doors"
 });
 
@@ -107,6 +107,7 @@ const stylesList = [
 ];
 
 const faqs = [
+  { question: "Can I order a black front door with glass or sidelights?", answer: "Yes. A black front door with glass can carry glass lites in the leaf, and a black front door with sidelights adds fixed glazed panels beside it; modern black front doors and black double front doors are also available. Glass type and layout are confirmed on the project drawing." },
   { question: "Are black front doors good for exterior use?", answer: "Yes. These black doors exterior designs are entrance doors built for outside exposure, with powder-coated finishes and exterior hardware confirmed on the project drawing. Tell us the exposure — covered porch, open facade or coastal air — so coating and hardware are specified for it." },
   { question: "Do black doors fade or get hot in the sun?", answer: "A black door front absorbs more solar heat than a pale one, and dark finishes show dust and fading sooner on an unshaded facade. Powder coating is the standard finish here; for a hot, sun-facing entrance consider a covered porch, a thermal-break construction, or a dark charcoal instead of pure black. See our guide on whether metal front doors get hot in summer." },
   { question: "Can I order a black front door in a custom size?", answer: "Yes. Black front doors are made to measured project dimensions — send the structural opening width and height, wall depth and preferred configuration. Common reference sizes such as 36x80 in can be used as a starting point, and the final size is confirmed on the drawing before production." },

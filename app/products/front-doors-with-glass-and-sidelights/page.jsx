@@ -13,10 +13,10 @@ import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema, collectionServiceSchema, faqPageSchema } from "@/lib/schema";
 
 export const metadata = createPageMetadata({
-  title: "Front Doors with Glass and Sidelights in Custom Designs",
+  title: "Glass Front Doors & Front Doors with Sidelights",
   description:
-    "Custom front doors with glass and sidelights. Compare frosted, fluted and reeded glass, door-panel glazing, one or two sidelights and transoms for light, privacy and project dimensions.",
-  keywords: ["front doors with glass and sidelights", "front doors with glass", "front doors with sidelights", "modern front doors with glass", "modern front door with sidelights", "frosted glass front door", "fluted glass front door", "reeded glass front door", "front door with one sidelight", "front door with two sidelights", "entry doors with sidelights", "front door with side panels", "aluminum front door with glass"],
+    "Glass front doors, entry doors with glass and front doors with sidelights or transoms, made to custom sizes. Compare frosted, fluted and reeded glass, one or two sidelights and exterior doors with glass.",
+  keywords: ["glass front door", "glass entry doors", "entry doors with glass", "exterior doors with glass", "front door with sidelights", "front door with sidelights and transom", "front doors with glass and sidelights", "front doors with glass", "front doors with sidelights", "modern front doors with glass", "modern front door with sidelights", "frosted glass front door", "fluted glass front door", "reeded glass front door", "front door with one sidelight", "front door with two sidelights", "entry doors with sidelights", "front door with side panels", "aluminum front door with glass"],
   path: "/products/front-doors-with-glass-and-sidelights"
 });
 
@@ -45,6 +45,10 @@ const designs = doorDesigns
   .map(({ name, img, altText, shortDesc, slug }) => ({ name, img, alt: altText, desc: shortDesc, slug }));
 
 const faqs = [
+  {
+    question: "What is the difference between a glass front door and a door with sidelights?",
+    answer: "In a glass front door the glazing sits inside the opening leaf. A sidelight is fixed glass beside the leaf, and a transom is fixed glass above it. Many entrances combine all three; the layout is confirmed on the project drawing."
+  },
   {
     question: "Can front doors with glass be custom sized?",
     answer: "Yes. Door dimensions and glass proportions can be built around the project opening."
@@ -108,9 +112,9 @@ export default function GlassAndSidelightFrontDoorsPage() {
           <div className="container">
             <div className={shared.split}>
               <div>
-                <h1 className={styles.heroTitle}>Front Doors with Glass and Sidelights</h1>
+                <h1 className={styles.heroTitle}>Glass Front Doors with Sidelights</h1>
                 <p className={shared.lead}>
-                  Custom front doors with glass and sidelights built to your opening dimensions. Compare glass in the
+                  Glass front doors, entry doors with glass and exterior doors with glass or sidelights, built to your opening dimensions. Compare glass in the
                   door leaf, one or two fixed sidelights, and transoms for natural light, privacy and architectural design.
                 </p>
                 <p className={styles.heroAux}>Custom sizes · Custom glass · Single or double sidelights · Aluminum and steel systems</p>

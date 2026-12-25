@@ -16,7 +16,7 @@ export const metadata = createPageMetadata({
   title: "Modern Front Doors & Aluminum Entry Doors",
   description:
     "Custom modern front doors and modern entry doors in aluminum and steel-core armored systems. Compare aluminum entry doors, contemporary front doors and armored front door options, made to project dimensions.",
-  keywords: ["modern front doors", "modern front door", "modern entry doors", "modern entry door", "aluminum entry doors", "aluminum front door", "aluminum front doors", "modern aluminum front doors", "contemporary front doors", "custom modern front doors", "modern front doors with glass", "modern double front doors", "armored front door", "armored door", "steel core armored doors", "modern armored door", "aluminium front doors", "wood look aluminum doors"],
+  keywords: ["modern front door", "modern front doors", "contemporary front door", "contemporary front doors", "mid century modern front door", "luxury front doors", "minimalist front door", "modern entrance doors", "modern front door", "modern entry doors", "modern entry door", "aluminum entry doors", "aluminum front door", "aluminum front doors", "modern aluminum front doors", "contemporary front doors", "custom modern front doors", "modern front doors with glass", "modern double front doors", "armored front door", "armored door", "steel core armored doors", "modern armored door", "aluminium front doors", "wood look aluminum doors"],
   path: "/products/modern-aluminum-front-doors"
 });
 
@@ -27,6 +27,7 @@ const configurations = [
   { title: "Modern Double Front Doors", text: "Double-door configurations for wider modern entrance openings.", href: "/products/double-entry-doors" },
   { title: "Custom Aluminum Entry Doors", text: "Project-specific aluminum entry doors built around size, finish and configuration requirements, including large single and double layouts." },
   { title: "Armored Front Doors", text: "Modern designs built as steel-core armored doors when security construction matters more than aluminum weight. See the armored collection for panelled and fluted designs.", href: "/products/steel-core-armored-doors" },
+  { title: "Contemporary & Mid-Century Modern Front Doors", text: "Contemporary front doors and mid-century modern front door designs use flat panels, vertical grooves, slim glass lites and long pulls; minimalist and luxury front door finishes are specified per project." },
   { title: "Black Modern Front Doors", text: "Matte black modern front doors in aluminum and steel, including the PZ-02 black pivot leaf and black fluted JT-6008.", href: "/products/black-front-doors" }
 ];
 
@@ -46,6 +47,10 @@ const designs = doorDesigns
   .map(({ name, img, altText, shortDesc, slug }) => ({ name, img, alt: altText, desc: shortDesc, slug }));
 
 const faqs = [
+  {
+    question: "What is the difference between modern and contemporary front doors?",
+    answer: "In practice the terms overlap: contemporary front doors, mid-century modern front doors and minimalist front doors all use flat panels, clean lines and slim glass. Choose by panel layout, material and finish rather than the label; each design here is built to project dimensions."
+  },
   {
     question: "Can modern front doors be custom sized?",
     answer: "Yes. Each modern entrance door is built to your opening dimensions."
