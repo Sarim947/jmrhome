@@ -532,6 +532,10 @@ h2, .page-heading { font-size: 2rem; margin-bottom: 2rem; border-left: 4px solid
 .article-figure {
     margin: 2rem 0;
 }
+.material-detail-comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin: 2rem 0; }
+.material-detail-comparison .article-figure { margin: 0; }
+.material-detail-comparison img { aspect-ratio: 4 / 5; object-fit: cover; }
+@media (max-width: 600px) { .material-detail-comparison { grid-template-columns: 1fr; } }
 
 .article-figure img,
 .article-image-placeholder {
