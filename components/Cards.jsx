@@ -50,7 +50,7 @@ export function DailyCard({ work, onClick }) {
 export function BlogCard({ post }) {
   const content = (
     <>
-      <img {...sizeAttrs(post.img)} src={post.img} alt={post.cardAlt ?? post.title} loading="lazy" />
+      {post.href === "/blog/custom-front-doors" ? <div className="custom-door-card-image"><img {...sizeAttrs(post.img)} src={post.img} alt={post.cardAlt ?? post.title} loading="lazy" /></div> : <img {...sizeAttrs(post.img)} src={post.img} alt={post.cardAlt ?? post.title} loading="lazy" />}
       <div className="blog-content">
         <h3>{post.title}</h3>
         <small>{blogCategories.find((c) => c.id === post.category)?.label} · {post.date}</small>
