@@ -3,8 +3,8 @@ import DoorGuideArticle,{GuideFigure} from "@/components/DoorGuideArticle";
 import measureStyles from "./page.module.css";
 import styles from "@/components/DoorGuideArticle.module.css";
 import {createPageMetadata} from "@/lib/metadata";
-const title="How to Measure an Entry Door";
-const description="Measure a front door by separating slab, overall frame, rough opening and jamb depth. Use the illustrated checklist to prepare your custom door inquiry.";
+const title="How to Measure an Entry Door: Slab, Frame and Rough Opening";
+const description="Follow an illustrated entry door measurement guide for the slab, frame, rough opening and wall depth, with a practical site checklist.";
 const path="/blog/how-to-measure-an-entry-door";
 export const metadata=createPageMetadata({title,description,path,image:"/assets/images/guides/measurement-opening-card-v2.webp",openGraph:{type:"article"}});
 export default function Page(){return <DoorGuideArticle section="guides" {...{title,description,path}} image="/assets/images/guides/measurement-opening-card-v2.webp">
@@ -71,6 +71,6 @@ export default function Page(){return <DoorGuideArticle section="guides" {...{ti
 </section>
 <h2>Send this measurement checklist</h2>
 <ul><li>Project country and reference door model.</li><li>Width readings W1–W3, height readings H1–H3 and wall-depth readings D1–D3, with units and photographs showing the tape endpoints.</li><li>Existing slab and frame dimensions, and whether the frame stays.</li><li>Wall depth, proposed frame depth and floor datum.</li><li>Opening direction, active leaf, fixed glass and any required clear passage.</li></ul>
-<p>Compare <Link href="/products/steel-entry-doors">steel front doors</Link> and <Link href="/products/modern-aluminum-front-doors">aluminum entry doors</Link>, then <Link href="/inquiry">send your measured sketch for a quotation</Link>. If you have selected a model, open its product page and use its inquiry button to include the reference.</p>
+<p>For materials, ordering, minimum quantities and lead times, see the <Link href="/blog/custom-front-doors">custom front door ordering guide</Link>. Compare <Link href="/products/steel-entry-doors">steel front doors</Link> and <Link href="/products/modern-aluminum-front-doors">aluminum entry doors</Link>, then <Link href="/inquiry">send your measured sketch for a quotation</Link>. If you have selected a model, open its product page and use its inquiry button to include the reference.</p>
 <h2>Measurement references</h2><p className={styles.sources}>For general terminology, see <a href="https://s3.amazonaws.com/thermatru-web-resources/learning/measuring.html">Therma-Tru’s measuring guide</a>. Its product-specific dimensions and installation details are not JMR manufacturing allowances. The measurement illustrations and inquiry checklist are prepared for this guide; the casing sections are from the supplied installation reference.</p>
 </DoorGuideArticle>}

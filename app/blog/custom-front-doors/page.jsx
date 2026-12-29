@@ -2,8 +2,10 @@ import markdown from "./article";
 import { createPageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import SiteShell from "@/components/SiteShell";
+import JsonLd from "@/components/JsonLd";
+import { blogPostingSchema, breadcrumbSchema } from "@/lib/schema";
 
-export const metadata = createPageMetadata({ title: "Custom Front Doors: A Guide to Made-to-Measure Entrance Doors", description: "A guide for US buyers to custom front door specifications, ordering, measurements and shipping.", keywords: ["custom front doors", "custom entry doors", "custom size front door", "made to measure front doors"], path: "/blog/custom-front-doors" });
+export const metadata = createPageMetadata({ title: "Custom Front Doors: Materials, Ordering, MOQ and Lead Times", description: "A US buyer’s guide to custom front door materials, design options, ordering, minimum quantities, lead times and shipping.", keywords: ["custom front doors", "custom entry doors", "custom size front door", "made to measure front doors"], path: "/blog/custom-front-doors" });
 
 const articleImages = [
   { file: "complete-entry", alt: "Custom front door with glazed panels and a sidelight in the workshop", caption: "A complete entrance assembly with glazed panels and a sidelight." },
@@ -23,7 +25,10 @@ function inline(text) {
 
 export default function CustomFrontDoorsPreview() {
   const blocks = markdown.split(/\n\s*\n/).filter(Boolean);
-  return <SiteShell><main><div className="container section"><article className="blog-article"><header className="article-header"><h1>Custom Front Doors: A Guide to Made-to-Measure Entrance Doors</h1><div className="article-tags"><span>Guides</span></div></header><div className="article-content">
+  return <SiteShell><JsonLd data={[
+    breadcrumbSchema([{name:"Home",path:"/"},{name:"Guides",path:"/blog?category=guides"},{name:"Custom Front Doors: Materials, Ordering, MOQ and Lead Times",path:"/blog/custom-front-doors"}]),
+    blogPostingSchema({headline:"Custom Front Doors: Materials, Ordering, MOQ and Lead Times",description:"A US buyer’s guide to custom front door materials, design options, ordering, minimum quantities, lead times and shipping.",path:"/blog/custom-front-doors",image:"/assets/images/blog/custom-front-doors/complete-entry.webp",datePublished:"2026-12-29",articleSection:"Guides"})
+  ]}/><main><div className="container section"><article className="blog-article"><header className="article-header"><h1>Custom Front Doors: Materials, Ordering, MOQ and Lead Times</h1><div className="article-tags"><span>Guides</span></div></header><div className="article-content">
     {blocks.filter((block) => !block.startsWith("# ") && !block.startsWith("**Category:")).map((block, i) => {
       if (block.startsWith("### ")) return <h3 key={i}>{block.slice(4)}</h3>;
       if (block.startsWith("## ")) return <h2 key={i}>{block.slice(3)}</h2>;
