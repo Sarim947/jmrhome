@@ -49,31 +49,11 @@ export function DailyCard({ work, onClick }) {
 
 const blogWideCards = {
   "/blog/how-to-measure-an-entry-door": "measure-user",
-  "/blog/entry-door-swing-and-handing": "swing",
-  "/blog/what-is-a-thermal-break-door": "thermal",
-  "/blog/best-front-door-material-coastal-homes": "coastal",
-  "/blog/steel-vs-all-aluminum-vs-thermal-break-doors": "steel-vs",
-  "/blog/what-is-a-pivot-door": "pivot-explained",
-  "/blog/front-door-sidelights-pros-and-cons": "sidelight",
-  "/blog/low-e-vs-tempered-vs-laminated-glass-front-door": "glass",
-  "/blog/most-secure-front-door-material": "secure",
-  "/blog/do-metal-front-doors-get-hot-in-summer": "summer",
-  "/blog/ul-10c-fire-doors-120-minute-steel": "fire",
-  "/blog/maximum-front-door-size": "maximum",
-  "/blog/large-pivot-front-door-sizes": "large-pivot",
-  "/blog/double-entrance-doors-guide": "double",
-  "/blog/steel-entrance-door-manufacturer-china": "steel-factory",
-  "/blog/arched-and-round-top-front-doors": "arched",
   "/blog/pivot-entry-door-cost-factors": "pivot-cost-user",
-  "/blog/aluminum-carved-ventilation-door-vs-wrought-iron": "ventilation",
-  "/blog/insulated-entry-door": "insulated",
 };
 const blogWideAlt = {
   "/blog/how-to-measure-an-entry-door": "Black front door with a vertical handle in a light stone entrance",
   "/blog/pivot-entry-door-cost-factors": "Wood-look pivot entry door with a glass sidelight",
-  "/blog/entry-door-swing-and-handing": "Hinged front door shown partly open",
-  "/blog/what-is-a-thermal-break-door": "Modern front door with a glass sidelight",
-  "/blog/best-front-door-material-coastal-homes": "Front door at a coastal home entrance",
 };
 
 export function BlogCard({ post }) {
