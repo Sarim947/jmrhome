@@ -302,3 +302,6 @@
 .photographicHero figcaption { color: #6b7280; font-size: .85rem; margin-top: .75rem; line-height: 1.6; }
 
 .designCard img.completeDoor { object-fit: contain; background: #fff; }
+
+.warmImageBackground { background: rgb(245, 245, 240); isolation: isolate; }
+.warmImageBackground img { mix-blend-mode: multiply; }

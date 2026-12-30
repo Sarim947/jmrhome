@@ -321,6 +321,7 @@ export default async function DoorDesignPage({ params }) {
             <div className={styles.designGrid}>
               {displayedRelated.map((item) => (
                 <Link key={item.slug} href={`/door-designs/${item.slug}`} className={styles.designCard}>
+                  <div className={item.slug.startsWith("sp-01-") || item.slug.startsWith("sp-02-") ? styles.warmImageBackground : undefined}>
                   <img
                     src={item.slug === "sp-01-aluminum-front-door-with-sidelights" ? "/assets/images/products/sp-01/sp-01-product-view.webp" : item.slug === "sp-02-black-aluminum-front-door-with-glass" ? "/assets/images/products/sp-02/sp-02-front-product-view.webp" : item.img}
                     className={item.slug.startsWith("sp-01-") || item.slug.startsWith("sp-02-") ? styles.completeDoor : undefined}
@@ -329,6 +330,7 @@ export default async function DoorDesignPage({ params }) {
                     height={imageSize(item.img)?.h}
                     loading="lazy"
                   />
+                  </div>
                   <strong>{item.name}</strong>
                   <span>{item.shortDesc}</span>
                 </Link>
