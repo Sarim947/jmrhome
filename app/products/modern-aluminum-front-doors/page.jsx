@@ -43,9 +43,40 @@ const customizations = [
 ];
 
 
+// Grey-background studio card images for this category page only;
+// detail-page hero images and door-designs cutouts stay unchanged.
+const greyCardImages = {
+  "j-0555-anthracite-aluminum-front-door-with-sidelight": {
+    img: "/assets/images/products/modern-aluminum/j-0555-modern-aluminum-card-grey.webp",
+    alt: "J-0555 modern aluminum front door with anthracite finish and glazed sidelight"
+  },
+  "j-4244-arched-aluminum-front-door-with-glass": {
+    img: "/assets/images/products/modern-aluminum/j-4244-modern-aluminum-card-grey.webp",
+    alt: "J-4244 arched modern aluminum front door with patterned glass"
+  },
+  "jt-6008-black-fluted-aluminum-front-door": {
+    img: "/assets/images/products/modern-aluminum/jt-6008-modern-aluminum-card-grey.webp",
+    alt: "JT-6008 black fluted modern aluminum front door"
+  },
+  "sp-01-aluminum-front-door-with-sidelights": {
+    img: "/assets/images/products/modern-aluminum/sp-01-modern-aluminum-card-grey.webp",
+    alt: "SP-01 modern aluminum front door with glazed sidelights"
+  },
+  "sp-02-black-aluminum-front-door-with-glass": {
+    img: "/assets/images/products/modern-aluminum/sp-02-modern-aluminum-card-grey.webp",
+    alt: "SP-02 black modern aluminum front door with glass"
+  }
+};
+
 const designs = doorDesigns
   .filter((design) => design.collections.includes("modern-front-doors") || design.collections.includes("aluminum-entry-doors"))
-  .map(({ name, img, altText, shortDesc, slug }) => ({ name, img, alt: altText, desc: shortDesc, slug }));
+  .map(({ name, img, altText, shortDesc, slug }) => ({
+    name,
+    img: greyCardImages[slug]?.img ?? img,
+    alt: greyCardImages[slug]?.alt ?? altText,
+    desc: shortDesc,
+    slug
+  }));
 
 const midCenturyFaqs = [
   {
