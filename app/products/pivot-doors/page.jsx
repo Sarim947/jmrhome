@@ -1,3 +1,4 @@
+import DoorBuyingSteps from "@/components/DoorBuyingSteps";
 import EntranceDoorGuide from "@/components/EntranceDoorGuide";
 import Link from "next/link";
 import { doorDesigns } from "@/lib/data";
@@ -121,8 +122,24 @@ export default function PivotDoorsPage() {
             </div>
           </div>
         </section>
+        <div className="container"><DoorBuyingSteps /><nav className="breadcrumb" aria-label="On this page"><a href="#door-designs">Designs</a><span>·</span><a href="#door-construction">Construction & specifications</a><span>·</span><a href="/inquiry">Sizes & drawings</a></nav></div>
+        <section id="door-designs" style={{scrollMarginTop:100}} className={shared.sectionBlock}>
+          <div className="container">
+            <span className={shared.eyebrow}>Designs</span>
+            <h2 className={shared.heading}>Modern Pivot Door Designs</h2>
+            <div className={styles.designGrid}>
+              {designs.map((item) => (
+                <Link key={item.name} href={`/door-designs/${item.slug}`} className={styles.designCard}>
+                  <img className={styles.designImage} {...sizeAttrs(item.img)} src={item.img} alt={item.alt} loading="lazy" />
+                  <h3 className={styles.designName}>{item.name}</h3>
+                  <p className={styles.designDesc}>{item.desc}</p>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
 
-        <SeriesEditorial series="pivot-doors" part="anatomy" />
+        <div id="door-construction" style={{scrollMarginTop:100}} /><SeriesEditorial series="pivot-doors" part="anatomy" />
         <section className={styles.sectionTight}>
           <div className="container">
             <span className={shared.eyebrow}>Pivot Hardware</span>
@@ -204,21 +221,7 @@ export default function PivotDoorsPage() {
 
         <ProcurementSpec series="pivot-doors" />
 
-        <section className={shared.sectionBlock}>
-          <div className="container">
-            <span className={shared.eyebrow}>Designs</span>
-            <h2 className={shared.heading}>Modern Pivot Door Designs</h2>
-            <div className={styles.designGrid}>
-              {designs.map((item) => (
-                <Link key={item.name} href={`/door-designs/${item.slug}`} className={styles.designCard}>
-                  <img className={styles.designImage} {...sizeAttrs(item.img)} src={item.img} alt={item.alt} loading="lazy" />
-                  <h3 className={styles.designName}>{item.name}</h3>
-                  <p className={styles.designDesc}>{item.desc}</p>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+
 
         <SeriesEditorial series="pivot-doors" part="specify" muted />
         <SeriesEditorial series="pivot-doors" part="install" />

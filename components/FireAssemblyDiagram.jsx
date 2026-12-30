@@ -1,11 +1,11 @@
 import styles from "./FireAssemblyDiagram.module.css";
 
 /**
- * Illustrative section of a rated entrance head.
+ * Section through a rated entrance head.
  *
  * Deliberately drawn, not photographed or scanned: it explains which parts make
  * up the tested set without reproducing a certificate, a label or a test report
- * number. The caption says so, because an illustration standing in for a
+ * number. The caption says so, because a drawing standing in for a
  * certificate is the kind of thing a buyer should be told about rather than
  * left to assume.
  */
@@ -74,7 +74,7 @@ export default function FireAssemblyDiagram() {
         </g>
       </svg>
       <figcaption className={styles.caption}>
-        Illustrative section, drawn to explain the assembly rather than to document it. It is not a
+        Drawn section to explain the assembly rather than to document it. It is not a
         certificate and it does not name the hardware schedule. The rating applies to the exact
         assembly in the test report issued for your project.
       </figcaption>

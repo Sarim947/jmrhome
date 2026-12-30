@@ -1,3 +1,4 @@
+import DoorBuyingSteps from "@/components/DoorBuyingSteps";
 import EntranceDoorGuide from "@/components/EntranceDoorGuide";
 import Link from "next/link";
 import { doorDesigns } from "@/lib/data";
@@ -41,11 +42,11 @@ const customizations = [
 const catalogImages = {
   "jmr-2662-unequal-double-steel-front-door": {
     "src": "/assets/images/products/catalog/jmr-2662-studio-v1.webp",
-    "alt": "J-2662 unequal double steel entrance door in a grey studio visualization with floor reflection"
+    "alt": "J-2662 unequal double steel entrance door in a grey studio"
   },
   "jt-27-steel-front-door-with-vertical-metallic-accent": {
     "src": "/assets/images/products/catalog/jt-27-studio-v1.webp",
-    "alt": "JT-27 steel entrance door in a grey studio visualization with floor reflection"
+    "alt": "JT-27 steel entrance door in a grey studio"
   }
 };
 
@@ -125,9 +126,25 @@ export default function SteelEntryDoorsPage() {
             </div>
           </div>
         </section>
+        <div className="container"><DoorBuyingSteps /><nav className="breadcrumb" aria-label="On this page"><a href="#door-designs">Designs</a><span>·</span><a href="#door-construction">Construction & specifications</a><span>·</span><a href="/inquiry">Sizes & drawings</a></nav></div>
+        <section id="door-designs" style={{scrollMarginTop:100}} className={shared.sectionBlock}>
+          <div className="container">
+            <span className={shared.eyebrow}>Designs</span>
+            <h2 className={shared.heading}>Steel Entry Door Designs</h2>
+            <div className={styles.designGrid}>
+              {designs.map((item) => (
+                <Link key={item.name} href={`/door-designs/${item.slug}`} className={styles.designCard}>
+                  <img className={styles.designImage} {...sizeAttrs(item.img)} src={item.img} alt={item.alt} loading="lazy" />
+                  <h3 className={styles.designName}>{item.name}</h3>
+                  <p className={styles.designDesc}>{item.desc}</p>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
 
         {/* SECTION 2 — Configurations */}
-        <SeriesEditorial series="steel-entry-doors" part="anatomy" />
+        <div id="door-construction" style={{scrollMarginTop:100}} /><SeriesEditorial series="steel-entry-doors" part="anatomy" />
         <section className={styles.sectionTight}>
           <div className="container">
             <span className={shared.eyebrow}>Configurations</span>
@@ -135,7 +152,7 @@ export default function SteelEntryDoorsPage() {
             <div className={styles.trioGrid}>
               {configurations.map((item) => (
                 <div className={styles.trioItem} key={item.title}>
-                  <h3>{item.title}</h3>
+                  <h3>{item.href ? <Link href={item.href}>{item.title}</Link> : item.title}</h3>
                   <p>{item.text}</p>
                 </div>
               ))}
@@ -169,21 +186,7 @@ export default function SteelEntryDoorsPage() {
 
         <ProcurementSpec series="steel-entry-doors" />
 
-        <section className={shared.sectionBlock}>
-          <div className="container">
-            <span className={shared.eyebrow}>Designs</span>
-            <h2 className={shared.heading}>Steel Entry Door Designs</h2>
-            <div className={styles.designGrid}>
-              {designs.map((item) => (
-                <Link key={item.name} href={`/door-designs/${item.slug}`} className={styles.designCard}>
-                  <img className={styles.designImage} {...sizeAttrs(item.img)} src={item.img} alt={item.alt} loading="lazy" />
-                  <h3 className={styles.designName}>{item.name}</h3>
-                  <p className={styles.designDesc}>{item.desc}</p>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+
 
         {/* SECTION 5 — FAQ */}
         <SeriesEditorial series="steel-entry-doors" part="specify" muted />

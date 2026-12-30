@@ -15,10 +15,13 @@ export default function DoorGuideArticle({title,description,path,image,published
   const category = blogCategories.find((c) => c.id === blogPosts.find((post) => post.href === path)?.category) ?? blogCategories.find((c) => c.id === "guides");
   const sectionPath = `/blog?category=${category.id}`;
   const sectionName = category.label;
-  const dateLabel = updated ? "Updated December 22, 2026" : published === "2026-12-12" ? "December 12, 2026" : published === "2026-12-10" ? "December 10, 2026" : "Updated December 12, 2026";
+  const formatDate = (value) => new Intl.DateTimeFormat("en-US", {
+    year: "numeric", month: "long", day: "numeric", timeZone: "UTC"
+  }).format(new Date(`${value}T00:00:00Z`));
+  const dateLabel = updated ? `Updated ${formatDate(updated)}` : formatDate(published);
   return <SiteShell><JsonLd data={[
     breadcrumbSchema([{name:"Home",path:"/"},{name:sectionName,path:sectionPath},{name:title,path}]),
-    blogPostingSchema({headline:title,description,path,image,datePublished:published,dateModified:updated || "2026-12-12",articleSection:category.label}),
+    blogPostingSchema({headline:title,description,path,image,datePublished:published,dateModified:updated || published,articleSection:category.label}),
     faqPageSchema(faqs)
   ].filter(Boolean)}/><main><div className="container section"><article className={`blog-article ${styles.article}`}>
     <header className="article-header"><h1>{title}</h1><p className={styles.meta}>JMR Habitat · {dateLabel}</p></header>

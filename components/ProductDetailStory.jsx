@@ -1,7 +1,7 @@
 import ProductImage from "@/components/ProductImage";
 import styles from "./ProductDetailStory.module.css";
 
-const labels = { visualization: "Design visualization", workshop: "Workshop photograph", photo: "Photographic reference", product: "Product view" };
+const labels = { visualization: "Design view", workshop: "Workshop photograph", photo: "Photographic reference", product: "Product view" };
 
 export default function ProductDetailStory({ story }) {
   const photos = [story.feature, ...story.details, story.scene].filter(Boolean);

@@ -1,3 +1,4 @@
+import DoorBuyingSteps from "@/components/DoorBuyingSteps";
 import EntranceDoorGuide from "@/components/EntranceDoorGuide";
 import Link from "next/link";
 import SiteShell from "@/components/SiteShell";
@@ -27,7 +28,7 @@ const configurations = [
   { title: "Modern Double Front Doors", text: "Double-door configurations for wider modern entrance openings.", href: "/products/double-entry-doors" },
   { title: "Custom Aluminum Entry Doors", text: "Project-specific aluminum entry doors built around size, finish and configuration requirements, including large single and double layouts." },
   { title: "Armored Front Doors", text: "Modern designs built as steel-core armored doors when security construction matters more than aluminum weight. See the armored collection for panelled and fluted designs.", href: "/products/steel-core-armored-doors" },
-  { title: "Contemporary & Mid-Century Modern Front Doors", text: "Contemporary front doors and mid-century modern front door designs use flat panels, vertical grooves, slim glass lites and long pulls; minimalist and luxury front door finishes are specified per project." },
+  { title: "Contemporary Front Doors", text: "Contemporary designs combine clean panels, slim glazing and restrained hardware, with finishes specified for each project." },
   { title: "Black Modern Front Doors", text: "Matte black modern front doors in aluminum and steel, including the PZ-02 black pivot leaf and black fluted JT-6008.", href: "/products/black-front-doors" }
 ];
 
@@ -46,10 +47,25 @@ const designs = doorDesigns
   .filter((design) => design.collections.includes("modern-front-doors") || design.collections.includes("aluminum-entry-doors"))
   .map(({ name, img, altText, shortDesc, slug }) => ({ name, img, alt: altText, desc: shortDesc, slug }));
 
+const midCenturyFaqs = [
+  {
+    "question": "What makes a front door mid-century modern?",
+    "answer": "A mid-century modern front door typically uses a flat or simply detailed panel, geometric glass or horizontal lines, and restrained hardware. Warm wood-look finishes and dark frames can complement the low, broad proportions of a ranch house."
+  },
+  {
+    "question": "Can a mid century modern front door have sidelights?",
+    "answer": "Yes. A fixed sidelight can add daylight beside the door. Show the sidelight width, glass type and total assembly dimensions on the project drawing; the layout depends on the selected door system and opening."
+  },
+  {
+    "question": "Is a wood-look mid century front door made of solid wood?",
+    "answer": "Not necessarily. JMR can use a wood-look finish on an aluminum or steel door. The finish creates the appearance of wood; the underlying door is the specified metal construction."
+  }
+];
+
 const faqs = [
   {
     question: "What is the difference between modern and contemporary front doors?",
-    answer: "In practice the terms overlap: contemporary front doors, mid-century modern front doors and minimalist front doors all use flat panels, clean lines and slim glass. Choose by panel layout, material and finish rather than the label; each design here is built to project dimensions."
+    answer: "In practice the terms overlap: contemporary and minimalist front doors all use flat panels, clean lines and slim glass. Choose by panel layout, material and finish rather than the label; each design here is built to project dimensions."
   },
   {
     question: "Can modern front doors be custom sized?",
@@ -117,7 +133,7 @@ const structuredData = [
       "Custom modern front doors and aluminum entry doors built to project dimensions, with clean architectural lines, custom finishes and aluminum, steel or steel-core armored entrance systems.",
     path: "/products/modern-aluminum-front-doors"
   }),
-  faqPageSchema(faqs)
+  faqPageSchema([...faqs, ...midCenturyFaqs])
 ];
 
 export default function ModernAluminumFrontDoorsPage() {
@@ -152,9 +168,41 @@ export default function ModernAluminumFrontDoorsPage() {
             </div>
           </div>
         </section>
+        <div className="container"><DoorBuyingSteps /><nav className="breadcrumb" aria-label="On this page"><a href="#door-designs">Designs</a><span>·</span><a href="#door-construction">Construction & specifications</a><span>·</span><a href="/inquiry">Sizes & drawings</a></nav></div>
+        <section id="door-designs" style={{scrollMarginTop:100}} className={shared.sectionBlock}>
+          <div className="container">
+            <span className={shared.eyebrow}>Designs</span>
+            <h2 className={shared.heading}>Modern Aluminum Front Door Designs</h2>
+            <div className={styles.designGrid}>
+              {designs.map((item) => (
+                <Link key={item.name} href={`/door-designs/${item.slug}`} className={styles.designCard}>
+                    <img className={styles.designImage} {...sizeAttrs(item.img)} src={item.img} alt={item.alt} loading="lazy" />
+                    <h3 className={styles.designName}>{item.name}</h3>
+                    <p className={styles.designDesc}>{item.desc}</p>
+                  </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="mid-century-modern-front-doors" className={shared.sectionBlock} style={{scrollMarginTop:100}}>
+          <div className="container">
+            <span className={shared.eyebrow}>Style guide</span>
+            <h2 className={shared.heading}>Mid-Century Modern Front Doors</h2>
+            <p className={shared.helper} style={{maxWidth:"54rem",marginTop:"1rem"}}>A mid century front door pairs a flat panel with horizontal lines or geometric glass, often combining a warm wood-look finish with a black frame. It suits ranch and mid-century modern homes. JMR makes custom aluminum and steel doors in this style, with wood-look finishes rather than solid wood.</p>
+            <p className={shared.helper} style={{maxWidth:"54rem",marginTop:"1rem"}}>The strongest mid-century designs start with simple geometry. Mid century modern entry doors can combine a smooth leaf, horizontal accents and a restrained frame without elaborate ornament. A wood-look surface can add warmth to a low, wide ranch-house facade, while black framing gives the opening a defined edge. Send a reference photo or drawing to show the panel layout and proportions you want.</p>
+            <p className={shared.helper} style={{maxWidth:"54rem",marginTop:"1rem"}}>Mid century modern front doors with glass bring daylight into the entry while preserving clean lines. Rectangular lites or a geometric glass arrangement can be incorporated into a door design; a fixed sidelight can bring additional light beside the leaf. Decide where privacy matters, then specify clear or privacy glass and show every glazed area on the drawing. Include sidelights in the overall entrance dimensions when planning the opening.</p>
+            <p className={shared.helper} style={{maxWidth:"54rem",marginTop:"1rem"}}>Mid century front door colors and hardware should support the facade, not compete with it. A warm wood-look panel with a black frame is one option; a single-color panel with contrasting hardware creates a more restrained appearance. Choose the handle shape, lock position and finish alongside the panel layout. For a project order, provide finish references and identify whether the interior and exterior faces should match.</p>
+            <p className={shared.helper} style={{maxWidth:"54rem",marginTop:"1rem"}}>Aluminum and steel can both carry a mid-century modern design, but they are different door systems. Aluminum does not rust like steel and can be specified with a wood-look finish. Steel offers a different construction and weight; its protective finish and maintenance matter when the entrance is exposed to weather. Compare the complete leaf, frame, glass, hardware and finish rather than the face material alone.</p>
+            <p className={shared.helper} style={{maxWidth:"54rem",marginTop:"1rem"}}>A wood-look finish is a surface appearance, not solid wood. The selected aluminum or steel door provides the underlying construction; the finish creates the wood-grain effect. Mid century modern double front doors can extend the same design language across a wider entrance. Review the finish reference and complete project drawing before approving production, especially when matching multiple doors across a development.</p>
+            <figure style={{border:"1px dashed #bbc7bd",borderRadius:12,padding:"2rem",margin:"2rem 0",color:"#758176"}}><figcaption>JMR project photograph · matching design and finish to be selected</figcaption></figure>
+            <div className={styles.faqList}>{midCenturyFaqs.map(item => <div className={styles.faqItem} key={item.question}><h3 className={styles.faqQuestion}>{item.question}</h3><p className={styles.faqAnswer}>{item.answer}</p></div>)}</div>
+            <p className={shared.helper} style={{marginTop:"1.5rem"}}>Send your reference photo or drawing for a project quotation, and read the <Link href="/blog/custom-front-doors" className={shared.inlineLink}>custom front door ordering guide</Link> for the information to prepare.</p>
+          </div>
+        </section>
 
         {/* SECTION 2 — Configurations */}
-        <SeriesEditorial series="modern-front-doors" part="anatomy" />
+        <div id="door-construction" style={{scrollMarginTop:100}} /><SeriesEditorial series="modern-front-doors" part="anatomy" />
         <SeriesEditorial series="aluminum-entry-doors" part="anatomy" />
         <section className={styles.sectionTight}>
           <div className="container">
@@ -239,21 +287,7 @@ export default function ModernAluminumFrontDoorsPage() {
 
         <ProcurementSpec series="modern-front-doors" />
 
-        <section className={shared.sectionBlock}>
-          <div className="container">
-            <span className={shared.eyebrow}>Designs</span>
-            <h2 className={shared.heading}>Modern Aluminum Front Door Designs</h2>
-            <div className={styles.designGrid}>
-              {designs.map((item) => (
-                <Link key={item.name} href={`/door-designs/${item.slug}`} className={styles.designCard}>
-                    <img className={styles.designImage} {...sizeAttrs(item.img)} src={item.img} alt={item.alt} loading="lazy" />
-                    <h3 className={styles.designName}>{item.name}</h3>
-                    <p className={styles.designDesc}>{item.desc}</p>
-                  </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+
 
         {/* SECTION 5 — FAQ */}
         <SeriesEditorial series="aluminum-entry-doors" part="specify" muted />

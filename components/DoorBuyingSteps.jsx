@@ -1,0 +1,3 @@
+import Link from "next/link";
+import styles from "./DoorBuyingSteps.module.css";
+export default function DoorBuyingSteps(){return <nav className={styles.steps} aria-label="Plan your entrance"><Link href="/door-designs"><small>01 / Choose a style</small><strong>Browse door designs ↗</strong><span>Compare finishes, proportions and glass layouts.</span></Link><Link href="/blog/how-to-measure-an-entry-door"><small>02 / Check your opening</small><strong>Measure your entrance ↗</strong><span>Record the opening, frame and wall depth separately.</span></Link><Link href="/inquiry"><small>03 / Plan your project</small><strong>Send drawings for review ↗</strong><span>Share your reference model, dimensions and destination.</span></Link></nav>}
