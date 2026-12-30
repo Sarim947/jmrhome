@@ -23,6 +23,7 @@ export const metadata = createPageMetadata({
  * editing when the range changes.
  */
 const indexImages = {
+  "j-5843-thermal-break-aluminum-door-with-sidelight": { src: "/assets/images/products/cutouts/fusion-5843.webp", w: 750, h: 1000, alt: "J-5843 wood-look aluminum front door with fluted glass sidelight" },
   "jt-6005-classic-two-panel-steel-front-door": { src: "/assets/images/products/jt-6005/index-jt-6005-white-cropped.webp", w: 726, h: 1600 },
   // Original single-door product view, as on this index before the grey
   // studio card was introduced for the pivot category page.
