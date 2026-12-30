@@ -23,6 +23,8 @@ export const metadata = createPageMetadata({
  * editing when the range changes.
  */
 const indexImages = {
+  "sp-02-black-aluminum-front-door-with-glass": { src: "/assets/images/products/sp-02/sp-02-front-product-view.webp", alt: "SP-02 black aluminum front door with three square glass openings" },
+  "sp-01-aluminum-front-door-with-sidelights": { src: "/assets/images/products/sp-01/sp-01-product-view.webp", alt: "SP-01 aluminum front door with two glazed sidelights" },
   "j-5843-thermal-break-aluminum-door-with-sidelight": { src: "/assets/images/products/cutouts/fusion-5843.webp", w: 750, h: 1000, alt: "J-5843 wood-look aluminum front door with fluted glass sidelight" },
   "jt-6005-classic-two-panel-steel-front-door": { src: "/assets/images/products/jt-6005/index-jt-6005-white-cropped.webp", w: 726, h: 1600 },
   // Original single-door product view, as on this index before the grey
