@@ -134,3 +134,7 @@
     font-size: 0.875rem;
   }
 }
+
+/* SP-01 source has a large white border; enlarge the photo while retaining the complete frame. */
+.sp01Thumb { overflow: hidden; }
+.sp01Thumb img { object-fit: cover; transform: scale(1.12); }
