@@ -136,5 +136,5 @@
 }
 
 /* SP-01 source has a large white border; enlarge the photo while retaining the complete frame. */
-.sp01Thumb { overflow: hidden; }
-.sp01Thumb img { object-fit: cover; transform: scale(1.12); }
+.sp01Thumb { overflow: visible; }
+.sp01Thumb img { object-fit: cover; transform: scale(1.19); clip-path: inset(4% 4%); }
