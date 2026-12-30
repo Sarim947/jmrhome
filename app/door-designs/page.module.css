@@ -138,3 +138,8 @@
 /* SP-01 source has a large white border; enlarge the photo while retaining the complete frame. */
 .sp01Thumb { overflow: visible; }
 .sp01Thumb img { object-fit: cover; transform: scale(1.19); clip-path: inset(4% 4%); }
+
+/* Align these existing product photos with their neighboring doors. */
+.jt02Thumb img { transform: translateY(0.6%) scale(1.075); }
+.jmr5801Thumb img { transform: translateY(-0.5%) scale(1.02); }
+.jmr3701Thumb img { transform: translateY(-0.5%) scale(1.005); }

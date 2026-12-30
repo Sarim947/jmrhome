@@ -139,7 +139,7 @@ export default function DoorDesignsIndexPage() {
           <div className={styles.designGrid}>
             {designs.map((design) => (
               <Link key={design.slug} href={design.href} className={styles.card}>
-                <span className={`${styles.thumb} ${design.model === "SP-01" ? styles.sp01Thumb : ""}`}>
+                <span className={`${styles.thumb} ${design.model === "SP-01" ? styles.sp01Thumb : ""} ${design.model === "JT-02" ? styles.jt02Thumb : ""} ${design.model === "JMR-5801" ? styles.jmr5801Thumb : ""} ${design.model === "JMR-3701" ? styles.jmr3701Thumb : ""}`}>
                   <img
                     src={design.img}
                     alt={design.altText}
